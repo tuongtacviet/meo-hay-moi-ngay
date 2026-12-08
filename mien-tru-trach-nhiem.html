@@ -7,11 +7,11 @@ body{margin:0;font-family:'Nunito Sans',Arial,Helvetica,sans-serif;color:var(--i
 a{color:#B31217;text-decoration:none}a:hover{text-decoration:underline}
 img{max-width:100%}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-.topbar{background:#160f04;color:#E8E8E8;font-size:13px}.topbar .wrap{max-width:1190px;margin:auto;padding:5px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.topbar .left{text-transform:uppercase;font-weight:700;letter-spacing:.3px}.topbar .sp{flex:1}.redbtn{background:#FF0000;color:#fff;font-weight:800;text-transform:uppercase;font-size:12px;padding:8px 10px;display:inline-block}.redbtn:hover{background:#a00}.soc{display:flex;gap:6px}.soc a{width:29px;height:29px;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:15px}.soc .fb{background:#1877F2}.soc .tt{background:#000}.soc .ml{background:#9ca3af}.soc .yt{background:#FF0000}.pill{background:#fff;border:1px solid #E5E5E5;border-radius:6px;padding:8px 12px;font-weight:700;font-size:13px;color:#333;white-space:nowrap}.pill i{color:#FF0000;font-style:normal;margin-right:5px}.sendpost{color:#666;font-weight:600;font-size:14px;white-space:nowrap}header.site{background:#fff}
+.topbar{background:#160f04;color:#E8E8E8;font-size:13px}.topbar .wrap{max-width:1190px;margin:auto;padding:5px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.topbar .left{text-transform:uppercase;font-weight:700;letter-spacing:.3px}.topbar .sp{flex:1}.redbtn{background:#FF0000;color:#fff;font-weight:800;text-transform:uppercase;font-size:12px;padding:8px 10px;display:inline-block}.redbtn:hover{background:#a00}.soc{display:flex;gap:6px}.soc a{width:29px;height:29px;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:15px}.soc .fb{background:#1877F2}.soc .tt{background:#000}.soc .ml{background:#9ca3af}.soc .yt{background:#FF0000}.pill{background:#fff;border:1px solid #E5E5E5;border-radius:6px;padding:8px 12px;font-weight:700;font-size:13px;color:#333;white-space:nowrap}.pill i{color:#FF0000;font-style:normal;margin-right:5px}.sendpost{color:#666;font-weight:600;font-size:14px;white-space:nowrap;flex-shrink:0}header.site{background:#fff}
 .hbar{max-width:1190px;margin:auto;padding:10px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .logo{font-size:30px;font-weight:900;line-height:1;color:#111;white-space:nowrap}.logo .o{color:#ED8A00}.logo .r{color:#B31217}.logo small{display:block;font-size:12px;color:#666;font-weight:600;margin-top:3px}.logo:hover{text-decoration:none}
 .hsearch{display:flex;min-width:200px;flex:1;max-width:285px}
-.hsearch input{flex:1;padding:9px 12px;border:0;background:#F0F0F0;border-radius:6px 0 0 6px;font-size:14px}
+.hsearch input{flex:1;min-width:0;padding:9px 12px;border:0;background:#F0F0F0;border-radius:6px 0 0 6px;font-size:14px}
 .hsearch button{padding:9px 14px;background:#F0F0F0;border:0;border-radius:0 6px 6px 0;cursor:pointer;font-size:15px}
 nav.menu{background:#B31217;position:sticky;top:0;z-index:30}
 nav.menu .wrap{max-width:1190px;margin:auto;padding:0 8px;display:flex;overflow-x:auto}
@@ -87,13 +87,13 @@ p.secsub{margin:0 0 22px;color:var(--ink2);font-size:16px}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:32px;align-items:start;padding-top:26px}
 article.post{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:var(--sh)}
 article.post h1{font-size:30px;line-height:1.35;margin:10px 0}
-article.post h2{font-size:22px;margin:26px 0 8px;color:var(--green-d);scroll-margin-top:130px}
+article.post h2{font-size:22px;margin:26px 0 8px;color:#B31217;scroll-margin-top:130px}
 article.post p{margin:0 0 14px}
 article.post img.heroimg{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;display:block;margin:6px 0 16px}
 .crumb{font-size:14px;color:var(--ink2);padding-top:18px}
 aside.side{position:sticky;top:128px;display:flex;flex-direction:column;gap:20px}
 .sidebox{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--sh)}
-.sidebox h3{margin:0 0 10px;font-size:17px;color:var(--green-d)}
+.sidebox h3{margin:0 0 10px;font-size:17px;color:#B31217}
 .sidebox ul{margin:0;padding-left:18px}.sidebox li{margin:7px 0;font-size:15px}
 .sidebox .mini{font-size:13px;color:var(--ink2)}
 .toc{background:var(--green-xl);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
@@ -119,7 +119,7 @@ aside.side{position:sticky;top:128px;display:flex;flex-direction:column;gap:20px
 .video-wrap{position:relative;padding-top:56.25%;margin:16px 0;border-radius:14px;overflow:hidden;background:#000}
 .video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .comments{border-top:2px solid #EEF2F0;margin-top:22px;padding-top:18px}
-.comments h3{margin:0 0 12px;font-size:19px;color:var(--green-d)}
+.comments h3{margin:0 0 12px;font-size:19px;color:#B31217}
 .c-item{border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-bottom:10px;background:#FBFCFB}
 .c-head{font-size:15px}.c-head span{color:var(--ink2);font-size:13.5px}
 .c-item p{margin:4px 0 0}
@@ -157,6 +157,6 @@ article.post{padding:20px 16px}article.post h1{font-size:24px}
 <p>Nội dung mục Sức khỏe &amp; Ăn uống chỉ là thông tin tham khảo về thói quen sinh hoạt, <b>không phải tư vấn y tế</b> và không thay thế việc khám chữa bệnh. Khi có triệu chứng bất thường, hãy đến cơ sở y tế.</p>
 <h2>Liên kết bên ngoài</h2>
 <p>Trang có thể chứa liên kết tới website khác (ví dụ gợi ý nơi mua dụng cụ). Chúng tôi không kiểm soát nội dung và chính sách của các trang đó; bạn nên đọc kỹ thông tin và đánh giá của người mua trước khi giao dịch.</p>
-</article></div></main><div class="wrap" style="text-align:center;padding:10px 16px 30px"><a href="index.html" style="display:inline-block;background:#0B7A43;color:#fff;font-weight:700;font-size:16px;padding:13px 28px;border-radius:12px;text-decoration:none">← Về trang chủ</a></div>
+</article></div></main><div class="wrap" style="text-align:center;padding:10px 16px 30px"><a href="index.html" style="display:inline-block;background:#B31217;color:#fff;font-weight:700;font-size:16px;padding:13px 28px;border-radius:12px;text-decoration:none">← Về trang chủ</a></div>
 <footer><div class="red-strip">Mẹo Hay Mỗi Ngày — mỗi ngày một mẹo nhỏ cho cuộc sống nhẹ nhàng hơn</div><div class="foot-body"><div class="wrap"><div><h3>💡 Mẹo Hay Mỗi Ngày</h3><p style="margin:0">Mẹo Hay Mỗi Ngày — mỗi ngày một mẹo nhỏ cho cuộc sống nhẹ nhàng hơn.</p><p style="margin:8px 0 0"><a href="index.html">🏠 Trang chủ</a> · <a href="gioi-thieu.html">Giới thiệu</a> · <a href="mien-tru-trach-nhiem.html">Miễn trừ trách nhiệm</a> · <a href="chinh-sach-bao-mat.html">Chính sách bảo mật</a> · <a href="lien-he.html">Liên hệ</a></p></div><div><h3>Chuyên mục</h3><a href="chuyen-muc-dien-thoai.html">📱 Điện thoại &amp; Công nghệ</a><a href="chuyen-muc-nha-cua.html">🏠 Nhà cửa &amp; Gia đình</a><a href="chuyen-muc-bep.html">🍳 Bếp &amp; Nấu Nướng</a><a href="chuyen-muc-tien-bac.html">💰 Tiền bạc &amp; Mua sắm</a><a href="chuyen-muc-suc-khoe.html">💪 Sức khỏe &amp; Ăn uống</a><a href="chuyen-muc-xe-co.html">🛵 Xe cộ &amp; Đi lại</a><a href="chuyen-muc-doi-song.html">🌱 Đời sống &amp; Mẹo vặt</a></div><div><h3>Hệ sinh thái</h3><a href="https://viettuongtac.com" target="_blank" rel="noopener">Việt Tương Tác — tăng tương tác MXH</a><a href="https://webkhoinguon.com" target="_blank" rel="noopener">Web Khởi Nguồn — làm website trọn gói</a></div></div></div></footer><section class="pixabay-credits" style="max-width:800px;margin:32px auto;padding:16px;background:#f7f3ea;border-radius:12px;font-size:14px;line-height:1.7"><h2 style="font-size:16px;margin:0 0 8px">Ảnh minh họa - Pixabay, dùng theo giấy phép Pixabay.</h2><p style="margin:0 0 8px">Ảnh hero và ảnh tiêu đề chuyên mục:</p><ul style="margin:0;padding-left:20px"><li><a href="https://pixabay.com/photos/interior-living-room-furniture-room-1961070/">hero</a> — ảnh: bedrck / Pixabay</li><li><a href="https://pixabay.com/photos/woman-hands-cutting-vegetables-1207952/">cat-bep</a> — ảnh: martinvorel_com / Pixabay</li><li><a href="https://pixabay.com/photos/iphone-hand-screen-smartphone-apps-410311/">cat-dien-thoai</a> — ảnh: JESHOOTS-com / Pixabay</li><li><a href="https://pixabay.com/photos/laundry-dry-hang-clothesline-963150/">cat-doi-song</a> — ảnh: wilhei / Pixabay</li><li><a href="https://pixabay.com/photos/furniture-living-room-modern-998265/">cat-nha-cua</a> — ảnh: newhouse / Pixabay</li><li><a href="https://pixabay.com/photos/running-woman-race-athlete-sport-4782722/">cat-suc-khoe</a> — ảnh: Fotorech / Pixabay</li><li><a href="https://pixabay.com/photos/jar-coins-currency-table-savings-2912135/">cat-tien-bac</a> — ảnh: mnplatypus / Pixabay</li><li><a href="https://pixabay.com/photos/road-luang-prabang-street-city-4878453/">cat-xe-co</a> — ảnh: anniiikaa / Pixabay</li></ul></section>
 </body></html>
