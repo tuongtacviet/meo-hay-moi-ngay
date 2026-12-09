@@ -106,6 +106,7 @@ footer .foot-body .wrap{padding:28px 16px;display:grid;grid-template-columns:1.4
 footer h3{color:#fff;margin:0 0 10px;text-transform:uppercase;font-size:15px} footer a{display:block;padding:3px 0;font-size:14px} footer a:hover{color:#fff}
 @media(max-width:900px){.hero,.layout,.two-col,.cat-links,.benefits,.eco,.news-under,footer .foot-body .wrap{grid-template-columns:1fr} .reels{grid-template-columns:repeat(2,1fr)} .qt-grid{grid-template-columns:1fr} .card,.hcard{flex-direction:column} .card img.cvr,.hcard img{width:100%;height:auto} .logo{font-size:24px} aside{position:static;max-height:none;overflow:visible}}
 </style>
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#c81e1e">
 </head>
 <body>
 <div class="topbar"><div class="wrap"><span class="left">💡 Mẹo mới mỗi ngày — đọc 3 phút, dùng được ngay</span><span class="sp"></span><a class="redbtn" href="https://www.tiktok.com/@meohay1391" target="_blank" rel="noopener">Xem trên Tiktok</a><a class="redbtn" href="https://www.youtube.com/" target="_blank" rel="noopener">Xem trên Youtube</a><a class="redbtn" href="https://www.facebook.com/" target="_blank" rel="noopener">Theo dõi Facebook</a><span class="soc"><a class="fb" href="https://www.facebook.com/" target="_blank" rel="noopener" title="Facebook">f</a><a class="tt" href="https://www.tiktok.com/@meohay1391" target="_blank" rel="noopener" title="TikTok">♪</a><a class="ml" href="lien-he.html" title="Liên hệ">✉</a><a class="yt" href="https://www.youtube.com/" target="_blank" rel="noopener" title="YouTube">▶</a></span></div></div>
@@ -180,6 +181,40 @@ function scrollStrip(d){var w=document.querySelector('.strip-wrap');if(w){normal
 (function(){var m=/[?&]q=([^&]+)/.exec(location.search);if(m){document.getElementById('q').value=decodeURIComponent(m[1].split('+').join(' '));_q=document.getElementById('q').value;refresh();document.getElementById('moi-nhat').scrollIntoView();}else{refresh();}})();
 var TIPS=[["📱", "Ảnh chụp màn hình trên iPhone: bấm đồng thời nút Nguồn + Tăng âm lượng, thả ra ngay — ảnh tự lưu vào thư viện."], ["🏠", "Khử mùi tủ lạnh: đặt một chén baking soda mở nắp trong ngăn mát, 2–3 tuần thay một lần."], ["💰", "Trước khi thanh toán online, thử tìm mã giảm giá bằng cách gõ tên sàn + 'voucher hôm nay' — mất 30 giây, đỡ được phí ship."], ["💪", "Đau mỏi vai gáy vì ngồi lâu: đứng dậy xoay vai 10 vòng mỗi chiều, mỗi giờ làm một lần."], ["🛵", "Lốp xe non làm tốn xăng và nặng lái — kiểm tra áp suất lốp 2 tuần/lần, bơm theo số in trên khung xe."], ["🌱", "Kẹo cao su dính quần áo: cho vào ngăn đá tủ lạnh 1 giờ, kẹo cứng lại bóc ra dễ dàng."], ["📱", "Điện thoại chậm: khởi động lại máy mỗi tuần một lần giúp giải phóng bộ nhớ tạm rõ rệt."], ["🏠", "Vòi sen yếu vì cặn: tháo đầu sen ngâm giấm trắng qua đêm, sáng hôm sau nước mạnh trở lại."], ["💰", "Mua đồ điện tử: chụp lại hóa đơn và thẻ bảo hành lưu vào một album riêng trên điện thoại — cần bảo hành là có ngay."], ["💪", "Khó ngủ vì chân lạnh: đi tất mỏng khi ngủ giúp vào giấc nhanh hơn đáng kể."], ["🛵", "Xe để qua đêm ngoài sương: phủ một tấm khăn lên yên và mặt đồng hồ, sáng ra khỏi lau chùi nhiều."], ["🌱", "Dao cùn tạm thời: liếc dao vài đường lên đáy cốc sứ (phần nhám) sẽ sắc hơn thấy rõ."]];var _ti=0;function nextTip(manual){_ti=(_ti+1)%TIPS.length;var a=document.getElementById("qt-ic"),b=document.getElementById("qt-text");a.textContent=TIPS[_ti][0];b.textContent=TIPS[_ti][1];[a,b].forEach(function(e){e.style.animation="none";void e.offsetWidth;e.style.animation="";});if(manual){clearInterval(_qtTimer);_qtTimer=setInterval(nextTip,3000);}}var _qtTimer=setInterval(nextTip,3000);
 window.subSignup=function(e){e.preventDefault();var em=document.getElementById("su-email").value.trim();var msg=document.getElementById("su-msg");if(!em)return false;msg.textContent="Đang gửi đăng ký...";fetch("https://formsubmit.co/ajax/hungcuonghnhm@gmail.com",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,_subject:"Dang ky nhan Meo Hay Moi Ngay - viettuongtac.cloud",message:"Khach dang ky nhan 1 meo hay moi ngay tu blog viettuongtac.cloud"})}).then(function(r){if(!r.ok)throw 0;msg.textContent="🎉 Cảm ơn bạn! Mẹo đầu tiên sẽ đến hộp thư vào sáng mai.";document.getElementById("su-email").value="";}).catch(function(){msg.textContent="Chưa gửi được, bạn thử lại sau ít phút nhé.";});return false;};
+</script>
+<script>
+(function () {
+  var PUSH_API = "https://meo-hay-push.hungcuonghnhm.workers.dev";
+  var isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent);
+  var standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  var btn = document.createElement("button");
+  btn.textContent = "🔔 Nhận tin mới";
+  btn.setAttribute("style", "position:fixed;right:12px;bottom:12px;z-index:9999;padding:9px 14px;" +
+    "border:0;border-radius:999px;background:#c81e1e;color:#fff;font:600 14px system-ui;cursor:pointer;" +
+    "box-shadow:0 2px 10px rgba(0,0,0,.25)");
+  function done(msg) { btn.textContent = msg; setTimeout(function () { btn.remove(); }, 4000); }
+  btn.onclick = async function () {
+    try {
+      if (isIOS && !standalone) { // iPhone: phải thêm vào màn hình chính trước
+        alert("Trên iPhone: bấm nút Chia sẻ ⬆️ ở thanh dưới Safari → chọn \"Thêm vào Màn hình chính\" → mở Mẹo Hay từ biểu tượng mới → bấm lại \"Nhận tin mới\".");
+        return;
+      }
+      if (!("serviceWorker" in navigator) || !("PushManager" in window)) { done("Máy chưa hỗ trợ"); return; }
+      var reg = await navigator.serviceWorker.register("/sw.js");
+      if ((await Notification.requestPermission()) !== "granted") { done("Chưa cho phép thông báo"); return; }
+      var key = (await (await fetch(PUSH_API + "/vapid-public-key")).json()).publicKey;
+      var raw = atob(key.replace(/-/g, "+").replace(/_/g, "/"));
+      var appKey = Uint8Array.from(raw, function (c) { return c.charCodeAt(0); });
+      var sub = await reg.pushManager.getSubscription() ||
+        await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: appKey });
+      var r = await fetch(PUSH_API + "/subscribe", {
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(sub),
+      });
+      done(r.ok ? "✅ Đã bật nhận tin" : "Chưa bật được, thử lại sau");
+    } catch (e) { done("Chưa bật được, thử lại sau"); }
+  };
+  document.body.appendChild(btn);
+})();
 </script>
 </body>
 </html>
