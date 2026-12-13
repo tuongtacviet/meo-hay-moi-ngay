@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 19:24:14 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 19:33:33 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không sinh ra để làm niềm tự hào của cha mẹ</title>
@@ -69,6 +69,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Nga đưa Sarmat tầm bắn 18.000km vào trực chiến</title>
+<link>https://viettuongtac.cloud/nga-sarmat-truc-chien-18000km.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/nga-sarmat-truc-chien-18000km.html</guid>
+<description>Putin ngày 13/12 nói Sarmat đã trực chiến từ vài tháng trước; tên lửa dài 35,5m, tầm bắn 18.000km và có thể vòng qua hai cực.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/nga-sarmat-truc-chien-18000km-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Điện thoại đang sạc phát nổ, bé 12 tuổi mất một mắt</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/phuong-my-chi-icontent-2026-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>600 xe buýt điện Việt Nam lên tàu sang Myanmar</title>
-<link>https://viettuongtac.cloud/kim-long-600-xe-buyt-dien-myanmar.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/kim-long-600-xe-buyt-dien-myanmar.html</guid>
-<description>Sáng 12/12, lô đầu trong hợp đồng 600 xe buýt điện Kim Long rời cảng Cát Lái sang Myanmar; 100 xe tiếp theo dự kiến xuống tàu trước 25/12.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/kim-long-600-xe-buyt-dien-myanmar-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
