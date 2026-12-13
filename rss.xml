@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 17:32:20 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 18:29:22 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không sinh ra để làm niềm tự hào của cha mẹ</title>
@@ -69,6 +69,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Trại giam hạnh phúc cán 300 tỷ, báo Mỹ gọi cú hit cuối năm</title>
+<link>https://viettuongtac.cloud/trai-giam-hanh-phuc-300-ty.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/trai-giam-hanh-phuc-300-ty.html</guid>
+<description>16h ngày 13/12, Trại giam hạnh phúc cán mốc 300 tỷ đồng, là phim Việt ăn khách thứ 3 năm 2026 và được Deadline của Mỹ gọi là cú hit cuối năm.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/trai-giam-hanh-phuc-300-ty-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Cà phê Tây Nguyên thủng 70.000 đồng/kg, thấp nhất 3 năm</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/cuop-tiem-vang-dong-nai-tron-500km-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Nổ nhà máy thuốc nổ Serbia, hơn 700 người bị thương</title>
-<link>https://viettuongtac.cloud/no-nha-may-thuoc-no-serbia-700-nguoi-bi-thuong.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/no-nha-may-thuoc-no-serbia-700-nguoi-bi-thuong.html</guid>
-<description>Nhà máy Prva Iskra ở Baric, ngoại ô Belgrade, nổ lúc 3h30 sáng 12/12: hơn 700 người bị thương, có người thiệt mạng, cả thị trấn 6.000 dân sơ tán.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/no-nha-may-thuoc-no-serbia-700-nguoi-bi-thuong-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
