@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 12:44:27 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 13:23:33 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Cày 3 việc cùng lúc, cố kiếm 60–70 triệu tiêu Tết</title>
@@ -51,6 +51,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Ghềnh đá Phan Thiết ken đặc vẹm xanh, bắt 30kg/2 giờ</title>
+<link>https://viettuongtac.cloud/vem-xanh-phan-thiet-ghenh-da.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/vem-xanh-phan-thiet-ghenh-da.html</guid>
+<description>Thủy triều rút, ghềnh đá Phan Thiết lộ mảng vẹm xanh bám dày. Gặp bãi nhiều, một người bắt 20-30kg trong 2 giờ, bán lẻ khoảng 25.000 đồng/kg.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/vem-xanh-phan-thiet-ghenh-da-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>UPRIZE 170 ngày tuổi đã làm concert 26 bài ở Mỹ Đình</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/lao-cai-phu-song-5g-75-dan-so-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Camera AI Hà Nội bắt 377 xe quá tốc độ, có xe tập lái</title>
-<link>https://viettuongtac.cloud/camera-ai-ha-noi-377-tai-xe.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/camera-ai-ha-noi-377-tai-xe.html</guid>
-<description>Chỉ 7 ngày, camera AI ở Hà Nội ghi nhận 377 xe chạy quá tốc độ, trong đó có cả ô tô tập lái, cùng 39 trường hợp vi phạm nghiêm trọng trên cao tốc.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/camera-ai-ha-noi-377-tai-xe-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
