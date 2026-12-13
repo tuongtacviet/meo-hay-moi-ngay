@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 19:33:33 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 20:23:45 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không sinh ra để làm niềm tự hào của cha mẹ</title>
@@ -69,6 +69,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Thẻ cà phê 365.000 đồng, mỗi ly chỉ 999 đồng</title>
+<link>https://viettuongtac.cloud/the-ca-phe-365k-thai-cong.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/the-ca-phe-365k-thai-cong.html</guid>
+<description>Thẻ 365.000 đồng cho một ly cà phê 999 đồng mỗi ngày đang gây bàn luận. Tính đủ tần suất ghé quán mới biết mình thật sự lời bao nhiêu.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/the-ca-phe-365k-thai-cong-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Nga đưa Sarmat tầm bắn 18.000km vào trực chiến</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/cau-vinh-tuy-tac-trien-lam-quoc-phong-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Phương Mỹ Chi, Ninh Dương Story thắng lớn iContent 2026</title>
-<link>https://viettuongtac.cloud/phuong-my-chi-icontent-2026.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/phuong-my-chi-icontent-2026.html</guid>
-<description>Phương Mỹ Chi thắng Âm nhạc truyền cảm hứng, Ninh Dương Story lập cú đúp tại Vietnam iContent Awards 2026; 15 giải thưởng được trao trong đêm gala.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/phuong-my-chi-icontent-2026-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
