@@ -5,8 +5,17 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 14:45:47 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 14:54:10 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Con không sinh ra để làm niềm tự hào của cha mẹ</title>
+<link>https://viettuongtac.cloud/tam-an-con-khong-phai-niem-tu-hao-cha-me.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/tam-an-con-khong-phai-niem-tu-hao-cha-me.html</guid>
+<description>Nhiều trẻ đủ đầy vật chất nhưng lớn lên trong áp lực phải ngoan, phải giỏi, phải hơn người. Điều con cần là được hiểu, được lắng nghe, được là chính mình.</description>
+<category>🪷 Tâm An</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/tam-an-con-khong-phai-niem-tu-hao-cha-me-cover.jpg" medium="image"/>
+</item>
 <item>
 <title>6 món canh hầm bổ dưỡng, ăn sao cho điều độ?</title>
 <link>https://viettuongtac.cloud/6-mon-canh-ham-bo-duong-can-an-dieu-do.html</link>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/ca-sau-song-chuong-lam-dong-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Hơn 100 người bỗng thành giám đốc doanh nghiệp ma</title>
-<link>https://viettuongtac.cloud/doanh-nghiep-ma-lo-thong-tin.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/doanh-nghiep-ma-lo-thong-tin.html</guid>
-<description>Hơn 100 người ở Hà Nội trình báo bị lộ thông tin, bị lập doanh nghiệp ma, nợ thuế, hoãn xuất cảnh. Cách tự tra cứu và việc cần làm ngay khi phát hiện.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/doanh-nghiep-ma-lo-thong-tin-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
