@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 08:58:22 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 09:04:12 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Đừng coi thường ai qua vẻ bề ngoài, cái giá rất đắt</title>
@@ -33,6 +33,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Dầu thế giới lao dốc 6%, xăng tuần tới chờ giảm</title>
+<link>https://viettuongtac.cloud/gia-xang-tuan-toi-cho-giam-dau-the-gioi-lao-doc.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/gia-xang-tuan-toi-cho-giam-dau-the-gioi-lao-doc.html</guid>
+<description>Sáng 13/12 dầu Brent giảm khoảng 6% xuống quanh 84,7 USD/thùng. Doanh nghiệp dự báo kỳ điều hành tới xăng có thể giảm 300–500 đồng/lít.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/gia-xang-tuan-toi-cho-giam-dau-the-gioi-lao-doc-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Chú rể Bắc Ninh mang 25 tráp, 50 người bê đi hỏi cưới</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/viet-nam-lan-dau-du-g20-cap-tong-bi-thu-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Trump thành đặc vụ FBI, đùa bỏ ghế tổng thống</title>
-<link>https://viettuongtac.cloud/trump-dac-vu-fbi-danh-du.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/trump-dac-vu-fbi-danh-du.html</guid>
-<description>Ngày 10/12, ông Trump được phong đặc vụ FBI danh dự tại Quantico, nhận huy hiệu đóng khung và đùa sẽ rời ghế tổng thống để làm nghề này.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/trump-dac-vu-fbi-danh-du-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
