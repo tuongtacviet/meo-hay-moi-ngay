@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 20:23:45 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 20:33:19 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không sinh ra để làm niềm tự hào của cha mẹ</title>
@@ -69,6 +69,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>BTS thu 771 triệu USD, dẫn đầu lưu diễn toàn cầu</title>
+<link>https://viettuongtac.cloud/bts-luu-dien-771-trieu-usd.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/bts-luu-dien-771-trieu-usd.html</guid>
+<description>62 đêm diễn, 3,82 triệu vé và 771,46 triệu USD đưa BTS lên số 1 lưu diễn toàn cầu 2026, vượt Bruno Mars dù diễn ít đêm hơn.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/bts-luu-dien-771-trieu-usd-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Thẻ cà phê 365.000 đồng, mỗi ly chỉ 999 đồng</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tang-duy-tan-cau-hon-bich-phuong-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Cầu Vĩnh Tuy tắc cả ngày, mai đi triển lãm tránh đâu?</title>
-<link>https://viettuongtac.cloud/cau-vinh-tuy-tac-trien-lam-quoc-phong.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/cau-vinh-tuy-tac-trien-lam-quoc-phong.html</guid>
-<description>Cầu Vĩnh Tuy, Cổ Linh, Nguyễn Văn Linh tắc kéo dài ngày 12/12 khi hơn 180.000 người đăng ký xem triển lãm quốc phòng; mai là ngày cuối mở miễn phí.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/cau-vinh-tuy-tac-trien-lam-quoc-phong-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
