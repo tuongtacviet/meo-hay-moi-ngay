@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 21:02:29 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 21:32:43 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không sinh ra để làm niềm tự hào của cha mẹ</title>
@@ -69,6 +69,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Hộ chiếu cũ qua autogate Tân Sơn Nhất chỉ 30-45 giây</title>
+<link>https://viettuongtac.cloud/tan-son-nhat-autogate-ho-chieu-cu.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/tan-son-nhat-autogate-ho-chieu-cu.html</guid>
+<description>Từ 13/12, hộ chiếu chưa gắn chip qua thẳng autogate mới ở Tân Sơn Nhất, không cần đăng ký trước, thủ tục nhập cảnh chỉ khoảng 30-45 giây.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/tan-son-nhat-autogate-ho-chieu-cu-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Nữ chính người thật, nam chính AI gây xôn xao</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/ha-tam-nhu-top-10-miss-grand-all-stars-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Quyết Chiến vào chung kết World Cup, đấu Blomdahl tối nay</title>
-<link>https://viettuongtac.cloud/quyet-chien-chung-ket-world-cup.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/quyet-chien-chung-ket-world-cup.html</guid>
-<description>Tối 12/12, Trần Quyết Chiến thắng Trần Thanh Lực 50-39 ở bán kết World Cup Hurghada, vào chung kết gặp huyền thoại Torbjorn Blomdahl lúc 21h.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/quyet-chien-chung-ket-world-cup-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
