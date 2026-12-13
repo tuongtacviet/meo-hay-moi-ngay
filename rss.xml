@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 14:54:10 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 15:02:46 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không sinh ra để làm niềm tự hào của cha mẹ</title>
@@ -69,6 +69,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Đêm nay mưa sao băng Geminids, có lúc hơn 100 vệt/giờ</title>
+<link>https://viettuongtac.cloud/mua-sao-bang-geminids-dem-nay.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/mua-sao-bang-geminids-dem-nay.html</guid>
+<description>Đêm 13, rạng sáng 14/12 là lúc mưa sao băng Geminids mạnh nhất, trăng lặn sớm, xem bằng mắt thường cũng được nếu trời quang và ít đèn.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/mua-sao-bang-geminids-dem-nay-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Gần 10.000 thương binh nhận quà 700 triệu–1 tỷ</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/gia-vang-chieu-12-12-sjc-136-trieu-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Cá sấu hàng chục ký sổng chuồng, cả xóm vây bắt</title>
-<link>https://viettuongtac.cloud/ca-sau-song-chuong-lam-dong.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/ca-sau-song-chuong-lam-dong.html</guid>
-<description>Sáng 12/12, cá sấu nuôi nặng hàng chục ký sổng chuồng ở Ninh Gia, Lâm Đồng. Công an và người dân vây bắt an toàn. Gặp thú dữ sổng chuồng nên làm gì?</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/ca-sau-song-chuong-lam-dong-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
