@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 16:41:05 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 17:32:20 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không sinh ra để làm niềm tự hào của cha mẹ</title>
@@ -69,6 +69,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Cà phê Tây Nguyên thủng 70.000 đồng/kg, thấp nhất 3 năm</title>
+<link>https://viettuongtac.cloud/ca-phe-tay-nguyen-thung-70000.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/ca-phe-tay-nguyen-thung-70000.html</guid>
+<description>Giá cà phê Tây Nguyên ngày 13/12 còn 69.000-70.000 đồng/kg, giảm 2.700-3.000 đồng trong một tuần, thấp nhất gần 3 năm.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/ca-phe-tay-nguyen-thung-70000-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Việt Nam lần 7 là Điểm đến Di sản hàng đầu thế giới</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/no-nha-may-thuoc-no-serbia-700-nguoi-bi-thuong-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Tên lửa Cổ Loa, đạn Tia Chớp lần đầu ra mắt</title>
-<link>https://viettuongtac.cloud/ten-lua-co-loa-tia-chop.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/ten-lua-co-loa-tia-chop.html</guid>
-<description>Tổ hợp Cổ Loa VSSL-01 dùng đạn Tia Chớp VSS-01 do Viettel phát triển lần đầu ra mắt ở Gia Lâm: tầm 30-70km, sai số không quá 15m, quản lý 48 đạn.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/ten-lua-co-loa-tia-chop-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
