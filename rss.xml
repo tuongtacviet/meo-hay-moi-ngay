@@ -5,8 +5,17 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 09:26:13 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 09:33:36 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Cày 3 việc cùng lúc, cố kiếm 60–70 triệu tiêu Tết</title>
+<link>https://viettuongtac.cloud/cay-3-viec-kiem-60-70-trieu-tieu-tet.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/cay-3-viec-kiem-60-70-trieu-tieu-tet.html</guid>
+<description>Nhiều người trẻ nhận thêm việc cuối năm để có tiền sắm Tết, lì xì người thân. Thu nhập tăng thật, nhưng cái giá là thiếu ngủ và kiệt sức nếu không tính kỹ.</description>
+<category>💰 Tiền bạc &amp; Mua sắm</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/cay-3-viec-kiem-60-70-trieu-tieu-tet-cover.jpg" medium="image"/>
+</item>
 <item>
 <title>Dạy con lễ phép với cha mẹ, phản biện vẫn văn minh</title>
 <link>https://viettuongtac.cloud/day-con-le-phep-voi-cha-me.html</link>
@@ -42,6 +51,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>PouYuen chi hơn 1.000 tỷ thưởng Tết công nhân</title>
+<link>https://viettuongtac.cloud/pouyuen-thuong-tet-1000-ty.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/pouyuen-thuong-tet-1000-ty.html</guid>
+<description>Gần 41.000 lao động PouYuen được thưởng Tết 1–2,2 tháng lương, tăng lương 500.000 đồng từ 1/1/2027 và lần đầu có lì xì đầu năm.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/pouyuen-thuong-tet-1000-ty-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Dầu thế giới lao dốc 6%, xăng tuần tới chờ giảm</title>
@@ -438,24 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/hugo-lloris-giai-nghe-tuoi-39-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Á quân V-League áp chót, bằng điểm đội bét bảng</title>
-<link>https://viettuongtac.cloud/the-cong-ap-chot-bang-diem-bet-bang.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/the-cong-ap-chot-bang-diem-bet-bang.html</guid>
-<description>Tiếp nối trận thua Hà Nội FC 0-3, đương kim á quân Thể Công đứng hạng 13 với 7 điểm, bằng đội bét bảng và có thể xuống cuối bảng tối 12/12.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/the-cong-ap-chot-bang-diem-bet-bang-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Vé Tết 20 triệu, cả nhà lái xe Nha Trang ra Hà Nội</title>
-<link>https://viettuongtac.cloud/ve-tet-20-trieu-lai-xe-nha-trang-ha-noi.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/ve-tet-20-trieu-lai-xe-nha-trang-ha-noi.html</guid>
-<description>Tiếp nối chuyện vé Tết đắt đỏ, một nhà ở Nha Trang tính 4 vé khứ hồi khoảng 20 triệu nên chuyển sang tự lái ô tô ra Hà Nội, dự toán 11,3-12,3 triệu.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/ve-tet-20-trieu-lai-xe-nha-trang-ha-noi-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
