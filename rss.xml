@@ -5,8 +5,17 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 05:44:27 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 06:16:35 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Một bữa cơm không điện thoại, nhà mình gần nhau hơn</title>
+<link>https://viettuongtac.cloud/tam-an-bua-com-khong-dien-thoai.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/tam-an-bua-com-khong-dien-thoai.html</guid>
+<description>Chỉ cần cất điện thoại trong một bữa cơm, cả nhà bỗng nghe được nhau nhiều hơn. Sống chậm bắt đầu từ những phút có mặt trọn vẹn bên người thân.</description>
+<category>🪷 Tâm An</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg" medium="image"/>
+</item>
 <item>
 <title>Mourinho phá kỷ lục, Real thắng Osasuna 5-0</title>
 <link>https://viettuongtac.cloud/mourinho-100-thang-la-liga-real-5-0-osasuna.html</link>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/lao-cai-sang-13-12-gia-vang-sjc-136-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Man City hòa Chelsea 3-3, hai bàn chờ VAR</title>
-<link>https://viettuongtac.cloud/man-city-chelsea-3-3-var.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/man-city-chelsea-3-3-var.html</guid>
-<description>Rạng sáng 13/12, Man City hòa Chelsea 3-3 ở Etihad sau 6 bàn thắng, hai lần VAR kiểm tra rất lâu và Haaland bỏ lỡ cơ hội cuối trận.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/man-city-chelsea-3-3-var-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>

@@ -2781,6 +2781,51 @@
   "local": "assets/bai/tan-son-nhat-autogate-ho-chieu-cu-cover.jpg"
  },
  {
+  "title": "Pencak silat Việt Nam giành 7 HCV, hạng ba thế giới",
+  "desc": "Đội pencak silat Việt Nam khép lại giải thế giới 2026 ở Uzbekistan với 7 HCV hệ vô địch, xếp hạng ba toàn đoàn và tổng cộng 25 huy chương.",
+  "date": "13/12/2026",
+  "cat": "📰 Tin tức",
+  "link": "pencak-silat-viet-nam-7-hcv-the-gioi.html",
+  "img": "assets/bai/pencak-silat-viet-nam-7-hcv-the-gioi-cover.jpg",
+  "local": "assets/bai/pencak-silat-viet-nam-7-hcv-the-gioi-cover.jpg"
+ },
+ {
+  "title": "Cô gái 25 tuổi làm trưởng thôn hơn 3.400 dân",
+  "desc": "Trần Anh Lan Như, 25 tuổi, được bầu làm trưởng thôn Khương Mỹ ở Đà Nẵng với 79,57% phiếu, phụ trách 1.007 hộ và khoảng 3.441 nhân khẩu.",
+  "date": "13/12/2026",
+  "cat": "📰 Tin tức",
+  "link": "co-gai-25-tuoi-truong-thon-3400-dan.html",
+  "img": "assets/bai/co-gai-25-tuoi-truong-thon-3400-dan-cover.jpg",
+  "local": "assets/bai/co-gai-25-tuoi-truong-thon-3400-dan-cover.jpg"
+ },
+ {
+  "title": "Khả Ngân, Nhan Phúc Vinh đón con gái đầu lòng Bora",
+  "desc": "Tối 13/12, Khả Ngân và Nhan Phúc Vinh báo tin đón con gái đầu lòng tên thân mật Bora, khép lại 3 năm yêu kín tiếng và nhận hàng chục nghìn lời chúc.",
+  "date": "13/12/2026",
+  "cat": "📰 Tin tức",
+  "link": "kha-ngan-nhan-phuc-vinh-don-con-gai-bora.html",
+  "img": "assets/bai/kha-ngan-nhan-phuc-vinh-don-con-gai-bora-cover.jpg",
+  "local": "assets/bai/kha-ngan-nhan-phuc-vinh-don-con-gai-bora-cover.jpg"
+ },
+ {
+  "title": "Thua đội bét bảng 1-2, MU chìm sâu đua trụ hạng",
+  "desc": "Rạng sáng 14/12, MU thua 1-2 trên sân Crystal Palace, đội bét bảng Ngoại hạng Anh, và chỉ còn hơn đối thủ nhờ hiệu số khi cùng có 11 điểm.",
+  "date": "14/12/2026",
+  "cat": "📰 Tin tức",
+  "link": "mu-thua-doi-bet-bang-crystal-palace-1-2.html",
+  "img": "assets/bai/mu-thua-doi-bet-bang-crystal-palace-1-2-cover.jpg",
+  "local": "assets/bai/mu-thua-doi-bet-bang-crystal-palace-1-2-cover.jpg"
+ },
+ {
+  "title": "Mourinho phá kỷ lục, Real thắng Osasuna 5-0",
+  "desc": "Rạng sáng 14/12, Real Madrid thắng Osasuna 5-0, giúp Mourinho đạt 100 trận thắng La Liga sau 131 trận, phá kỷ lục của Guardiola.",
+  "date": "14/12/2026",
+  "cat": "📰 Tin tức",
+  "link": "mourinho-100-thang-la-liga-real-5-0-osasuna.html",
+  "img": "assets/bai/mourinho-100-thang-la-liga-real-5-0-osasuna-cover.jpg",
+  "local": "assets/bai/mourinho-100-thang-la-liga-real-5-0-osasuna-cover.jpg"
+ },
+ {
   "title": "Giấm lau mặt bếp đá marble làm mờ đá",
   "desc": "Giấm lau mặt bếp đá marble làm mờ đá vì axit ăn mòn bề mặt: cách lau đúng bằng nước ấm, xà phòng trung tính, xử lý vết đổ axit và vết mờ đã có.",
   "date": "09/12/2026",
@@ -2914,5 +2959,14 @@
   "link": "tam-an-con-khong-phai-niem-tu-hao-cha-me.html",
   "img": "assets/bai/tam-an-con-khong-phai-niem-tu-hao-cha-me-cover.jpg",
   "local": "assets/bai/tam-an-con-khong-phai-niem-tu-hao-cha-me-cover.jpg"
+ },
+ {
+  "title": "Hôn nhân là bạn đồng hành tu tâm, không sở hữu nhau",
+  "desc": "Hôn nhân không chỉ để tìm hạnh phúc mà để học trưởng thành: vợ chồng là bạn đồng hành tu tâm, biết cho đi, bao dung và tôn trọng nhau.",
+  "date": "13/12/2026",
+  "cat": "🪷 Tâm An",
+  "link": "tam-an-hon-nhan-ban-dong-hanh-tu-tam.html",
+  "img": "assets/bai/tam-an-hon-nhan-ban-dong-hanh-tu-tam-cover.jpg",
+  "local": "assets/bai/tam-an-hon-nhan-ban-dong-hanh-tu-tam-cover.jpg"
  }
-,{"title": "Hôn nhân là bạn đồng hành tu tâm, không sở hữu nhau", "desc": "Hôn nhân không chỉ để tìm hạnh phúc mà để học trưởng thành: vợ chồng là bạn đồng hành tu tâm, biết cho đi, bao dung và tôn trọng nhau.", "date": "13/12/2026", "cat": "🪷 Tâm An", "link": "tam-an-hon-nhan-ban-dong-hanh-tu-tam.html", "img": "assets/bai/tam-an-hon-nhan-ban-dong-hanh-tu-tam-cover.jpg", "local": "assets/bai/tam-an-hon-nhan-ban-dong-hanh-tu-tam-cover.jpg"}]
+,{"title": "Một bữa cơm không điện thoại, nhà mình gần nhau hơn", "desc": "Chỉ cần cất điện thoại trong một bữa cơm, cả nhà bỗng nghe được nhau nhiều hơn. Sống chậm bắt đầu từ những phút có mặt trọn vẹn bên người thân.", "date": "14/12/2026", "cat": "🪷 Tâm An", "link": "tam-an-bua-com-khong-dien-thoai.html", "img": "assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg", "local": "assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg"}]
