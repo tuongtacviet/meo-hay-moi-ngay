@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 22:02:53 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 22:32:21 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Hôn nhân là bạn đồng hành tu tâm, không sở hữu nhau</title>
@@ -78,6 +78,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Cô gái 25 tuổi làm trưởng thôn hơn 3.400 dân</title>
+<link>https://viettuongtac.cloud/co-gai-25-tuoi-truong-thon-3400-dan.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/co-gai-25-tuoi-truong-thon-3400-dan.html</guid>
+<description>Trần Anh Lan Như, 25 tuổi, được bầu làm trưởng thôn Khương Mỹ ở Đà Nẵng với 79,57% phiếu, phụ trách 1.007 hộ và khoảng 3.441 nhân khẩu.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/co-gai-25-tuoi-truong-thon-3400-dan-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Pencak silat Việt Nam giành 7 HCV, hạng ba thế giới</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/quyet-chien-vo-dich-world-cup-hurghada-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Ninh Bình thắng Đồng Nai 3-2 nhờ bàn phản lưới phút 79</title>
-<link>https://viettuongtac.cloud/ninh-binh-thang-dong-nai-3-2.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/ninh-binh-thang-dong-nai-3-2.html</guid>
-<description>Tối 12/12, Ninh Bình hai lần bị Đồng Nai gỡ hòa nhưng thắng 3-2 ở vòng 11 V-League nhờ pha đánh đầu phản lưới của Bùi Tiến Dụng phút 79.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/ninh-binh-thang-dong-nai-3-2-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
