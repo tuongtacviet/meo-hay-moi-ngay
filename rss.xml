@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 15:02:46 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 15:32:47 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không sinh ra để làm niềm tự hào của cha mẹ</title>
@@ -69,6 +69,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Quốc Cường hóa thân 120kg, suýt bỏ vai vì áp lực</title>
+<link>https://viettuongtac.cloud/quoc-cuong-tao-hinh-120kg.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/quoc-cuong-tao-hinh-120kg.html</guid>
+<description>Quốc Cường xuất hiện với tạo hình 120kg trong phim mới, từng tắt điện thoại 10 ngày xin bỏ vai và chỉ quay lại sau cuộc gọi với Tăng Thanh Hà.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/quoc-cuong-tao-hinh-120kg-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Đêm nay mưa sao băng Geminids, có lúc hơn 100 vệt/giờ</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/dua-viet-nam-top-3-the-gioi-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Chiều 12/12: vàng SJC lên 136 triệu, nhẫn PNJ tăng 3 triệu</title>
-<link>https://viettuongtac.cloud/gia-vang-chieu-12-12-sjc-136-trieu.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/gia-vang-chieu-12-12-sjc-136-trieu.html</guid>
-<description>Chiều 12/12, vàng miếng SJC lên 132 – 136 triệu đồng/lượng, tăng 700.000 đồng; nhẫn PNJ tăng 3 triệu chiều bán ra. Ai định mua cần nhớ 3 điều này.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/gia-vang-chieu-12-12-sjc-136-trieu-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
