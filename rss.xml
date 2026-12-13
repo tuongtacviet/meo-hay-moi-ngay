@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 12:28:47 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 12:44:27 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Cày 3 việc cùng lúc, cố kiếm 60–70 triệu tiêu Tết</title>
@@ -51,6 +51,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>UPRIZE 170 ngày tuổi đã làm concert 26 bài ở Mỹ Đình</title>
+<link>https://viettuongtac.cloud/uprize-concert-170-ngay-26-bai-my-dinh.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/uprize-concert-170-ngay-26-bai-my-dinh.html</guid>
+<description>Chưa đầy nửa năm sau khi ra mắt, 7 chàng trai UPRIZE hát nhảy gần 3 tiếng với 26 ca khúc trong concert đầu tay ở Mỹ Đình.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/uprize-concert-170-ngay-26-bai-my-dinh-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Ngày của Phở: hết 500 gà, tô 350 nghìn còn 50 nghìn</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/camera-ai-ha-noi-377-tai-xe-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Hoàng Thùy Linh ra nhạc là thành trend, sao Việt nhập cuộc</title>
-<link>https://viettuongtac.cloud/hoang-thuy-linh-album-thuy-thanh-trend.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/hoang-thuy-linh-album-thuy-thanh-trend.html</guid>
-<description>Album THÙY của Hoàng Thùy Linh phủ sóng video ngắn: Nhún, Thầy Dùi và Hầu Quạt cùng thành trend, Diệu Nhi và nhiều sao Việt đua nhau quay clip hưởng ứng.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/hoang-thuy-linh-album-thuy-thanh-trend-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
