@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 10:04:41 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 10:33:17 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Cày 3 việc cùng lúc, cố kiếm 60–70 triệu tiêu Tết</title>
@@ -51,6 +51,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Đối tác nước ngoài muốn mua vũ khí Việt Nam</title>
+<link>https://viettuongtac.cloud/doi-tac-nuoc-ngoai-muon-mua-vu-khi-viet-nam.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/doi-tac-nuoc-ngoai-muon-mua-vu-khi-viet-nam.html</guid>
+<description>Tại triển lãm quốc phòng, đối tác nước ngoài bất ngờ trước vũ khí công nghệ cao của Việt Nam và bày tỏ muốn hợp tác, mua sản phẩm trong nước.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/doi-tac-nuoc-ngoai-muon-mua-vu-khi-viet-nam-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Quên Rolex 430 triệu ở sân bay, nhận lại nguyên vẹn</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/nvidia-mat-2700-ty-von-hoa-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Triển lãm Quốc phòng Gia Lâm mở miễn phí 2 ngày</title>
-<link>https://viettuongtac.cloud/trien-lam-quoc-phong-gia-lam-mien-phi.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/trien-lam-quoc-phong-gia-lam-mien-phi.html</guid>
-<description>Từ 9h hôm nay 12/12, Triển lãm Quốc phòng ở sân bay Gia Lâm mở miễn phí cho người dân, được lái MiG-21, xe tăng và tàu chiến mô phỏng.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/trien-lam-quoc-phong-gia-lam-mien-phi-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
