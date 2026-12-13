@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 19:18:22 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 19:24:14 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không sinh ra để làm niềm tự hào của cha mẹ</title>
@@ -69,6 +69,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Điện thoại đang sạc phát nổ, bé 12 tuổi mất một mắt</title>
+<link>https://viettuongtac.cloud/dien-thoai-sac-pin-phat-no-be-12-tuoi.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/dien-thoai-sac-pin-phat-no-be-12-tuoi.html</guid>
+<description>Bé trai 12 tuổi ở Lào Cai bị điện thoại đang sạc phát nổ chiều 12/12, mất nhãn cầu phải. Bác sĩ cảnh báo gia đình về sạc pin an toàn cho trẻ.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/dien-thoai-sac-pin-phat-no-be-12-tuoi-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Triển lãm quốc phòng ký hơn 1 tỷ USD hợp đồng</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/kim-long-600-xe-buyt-dien-myanmar-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Đồi cỏ Đà Lạt dựng biển cấm sau vụ drift cày nát</title>
-<link>https://viettuongtac.cloud/doi-co-da-lat-cam-vao-rung-sau-drift.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/doi-co-da-lat-cam-vao-rung-sau-drift.html</guid>
-<description>Sau clip bán tải drift cày nát đồi cỏ gần cây thông cô đơn, Vườn quốc gia Bidoup - Núi Bà đào rãnh, dựng biển cấm tự ý vào rừng từ 12/12.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/doi-co-da-lat-cam-vao-rung-sau-drift-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
