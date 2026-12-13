@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 20:33:19 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 21:02:29 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không sinh ra để làm niềm tự hào của cha mẹ</title>
@@ -69,6 +69,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Nữ chính người thật, nam chính AI gây xôn xao</title>
+<link>https://viettuongtac.cloud/nu-chinh-that-nam-chinh-ai.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/nu-chinh-that-nam-chinh-ai.html</guid>
+<description>Phim ngắn Dạ linh lung giữ nữ chính người thật nhưng thay nam chính bằng AI, khán giả khen điển trai rồi mới ngỡ ngàng khi biết sự thật.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/nu-chinh-that-nam-chinh-ai-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>BTS thu 771 triệu USD, dẫn đầu lưu diễn toàn cầu</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/quyet-chien-chung-ket-world-cup-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Tăng Duy Tân cầu hôn Bích Phương giữa núi tuyết Tây Tạng</title>
-<link>https://viettuongtac.cloud/tang-duy-tan-cau-hon-bich-phuong.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/tang-duy-tan-cau-hon-bich-phuong.html</guid>
-<description>Tối 12/12, Tăng Duy Tân khoe ảnh quỳ gối trao nhẫn cho Bích Phương ở Tây Tạng, hài hước nói cuối cùng đã có danh phận sau hai năm vướng tin đồn.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/tang-duy-tan-cau-hon-bich-phuong-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
