@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 10:33:17 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 11:04:52 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Cày 3 việc cùng lúc, cố kiếm 60–70 triệu tiêu Tết</title>
@@ -51,6 +51,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>AI ở Lào Cai giúp xã phường xử lý việc nhanh hơn 50%</title>
+<link>https://viettuongtac.cloud/ai-lao-cai-giam-50-thoi-gian-xu-ly-viec.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/ai-lao-cai-giam-50-thoi-gian-xu-ly-viec.html</guid>
+<description>Thí điểm AI tại phường Lào Cai và xã Trấn Yên giúp giảm 30–50% thời gian xử lý việc hành chính, năng suất tăng khoảng 35%, theo CMC.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/ai-lao-cai-giam-50-thoi-gian-xu-ly-viec-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Đối tác nước ngoài muốn mua vũ khí Việt Nam</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/nga-ukraine-ngung-ban-nam-moi-3404-tu-binh-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Nvidia mất hơn 2.700 tỷ USD vốn hóa từ đỉnh tháng 10</title>
-<link>https://viettuongtac.cloud/nvidia-mat-2700-ty-von-hoa.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/nvidia-mat-2700-ty-von-hoa.html</guid>
-<description>Không phải mất trong một phiên: từ đỉnh 6/10 tới 10/12, vốn hóa Nvidia giảm khoảng 2.750 tỷ USD, cổ phiếu còn 125,57 USD.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/nvidia-mat-2700-ty-von-hoa-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
