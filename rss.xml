@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 21:37:58 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 22:02:53 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Hôn nhân là bạn đồng hành tu tâm, không sở hữu nhau</title>
@@ -78,6 +78,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Pencak silat Việt Nam giành 7 HCV, hạng ba thế giới</title>
+<link>https://viettuongtac.cloud/pencak-silat-viet-nam-7-hcv-the-gioi.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/pencak-silat-viet-nam-7-hcv-the-gioi.html</guid>
+<description>Đội pencak silat Việt Nam khép lại giải thế giới 2026 ở Uzbekistan với 7 HCV hệ vô địch, xếp hạng ba toàn đoàn và tổng cộng 25 huy chương.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/pencak-silat-viet-nam-7-hcv-the-gioi-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Hộ chiếu cũ qua autogate Tân Sơn Nhất chỉ 30-45 giây</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/ninh-binh-thang-dong-nai-3-2-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Binz, SOOBIN lần đầu hát live Em trước chục nghìn fan</title>
-<link>https://viettuongtac.cloud/binz-soobin-hat-live-em-kosmik.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/binz-soobin-hat-live-em-kosmik.html</guid>
-<description>Tối 12/12 tại VEC Hà Nội, Binz và SOOBIN lần đầu cùng hát live Em trong KOSMIK kỷ niệm 15 năm SpaceSpeakers, trước hàng chục nghìn khán giả.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/binz-soobin-hat-live-em-kosmik-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
