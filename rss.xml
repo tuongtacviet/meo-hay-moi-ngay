@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 16:03:34 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 16:41:05 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không sinh ra để làm niềm tự hào của cha mẹ</title>
@@ -69,6 +69,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Việt Nam lần 7 là Điểm đến Di sản hàng đầu thế giới</title>
+<link>https://viettuongtac.cloud/viet-nam-di-san-hang-dau-the-gioi-lan-7.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/viet-nam-di-san-hang-dau-the-gioi-lan-7.html</guid>
+<description>Việt Nam lần thứ 7 được World Travel Awards vinh danh Điểm đến Di sản hàng đầu thế giới, Mộc Châu cũng thắng hạng mục thiên nhiên.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/viet-nam-di-san-hang-dau-the-gioi-lan-7-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>75 hộ Trà Vân nhận 32.625 cây sâm Ngọc Linh</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/ten-lua-co-loa-tia-chop-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Giá heo hơi 12/12: miền Bắc mất mốc 50.000 đồng/kg</title>
-<link>https://viettuongtac.cloud/gia-heo-hoi-12-12-mat-moc-50-nghin.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/gia-heo-hoi-12-12-mat-moc-50-nghin.html</guid>
-<description>Sáng 12/12, giá heo hơi miền Bắc quanh 49.000-50.000 đồng/kg, bình quân cả nước khoảng 50.500 đồng/kg, thấp hơn cùng kỳ khoảng 10.000 đồng/kg.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/gia-heo-hoi-12-12-mat-moc-50-nghin-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
