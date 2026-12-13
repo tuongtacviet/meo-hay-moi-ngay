@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 13:23:33 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 13:33:42 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Cày 3 việc cùng lúc, cố kiếm 60–70 triệu tiêu Tết</title>
@@ -51,6 +51,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>127 doanh nghiệp mở hơn 2.500 việc Tết cho sinh viên</title>
+<link>https://viettuongtac.cloud/viec-tet-sinh-vien-2500-co-hoi.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/viec-tet-sinh-vien-2500-co-hoi.html</guid>
+<description>Sáng 13/12, 127 doanh nghiệp mang hơn 2.000 việc bán thời gian dịp Tết và 500 chỗ thực tập tới sinh viên; Hà Nội cùng ngày có 1.269 chỉ tiêu tuyển dụng.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/viec-tet-sinh-vien-2500-co-hoi-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Ghềnh đá Phan Thiết ken đặc vẹm xanh, bắt 30kg/2 giờ</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/viet-kieu-ve-viet-nam-an-tam-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Lào Cai phủ sóng 5G tới 75% dân số vào cuối năm</title>
-<link>https://viettuongtac.cloud/lao-cai-phu-song-5g-75-dan-so.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/lao-cai-phu-song-5g-75-dan-so.html</guid>
-<description>Lào Cai đã vượt mục tiêu 5G năm 2026 với khoảng 74% dân số được phủ sóng, dự kiến lên 75% cuối tháng 12 và 100% thôn, bản đã có sóng di động.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/lao-cai-phu-song-5g-75-dan-so-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
