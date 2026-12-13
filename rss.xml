@@ -5,8 +5,17 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 13 Dec 2026 09:04:12 +0700</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 09:26:13 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Dạy con lễ phép với cha mẹ, phản biện vẫn văn minh</title>
+<link>https://viettuongtac.cloud/day-con-le-phep-voi-cha-me.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/day-con-le-phep-voi-cha-me.html</guid>
+<description>Con không đồng ý với cha mẹ là chuyện bình thường. Dạy con giữ thái độ ôn hòa, nói lời lễ phép và phản biện văn minh giúp nhà mình yên ấm hơn.</description>
+<category>🏠 Nhà cửa &amp; Gia đình</category>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/day-con-le-phep-voi-cha-me-cover.jpg" medium="image"/>
+</item>
 <item>
 <title>Đừng coi thường ai qua vẻ bề ngoài, cái giá rất đắt</title>
 <link>https://viettuongtac.cloud/tam-an-dung-coi-thuong-ve-be-ngoai.html</link>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/ve-tet-20-trieu-lai-xe-nha-trang-ha-noi-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Lần đầu Tổng Bí thư Việt Nam dự thượng đỉnh G20</title>
-<link>https://viettuongtac.cloud/viet-nam-lan-dau-du-g20-cap-tong-bi-thu.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/viet-nam-lan-dau-du-g20-cap-tong-bi-thu.html</guid>
-<description>Sáng 12/12, Tổng Bí thư, Chủ tịch nước Tô Lâm rời Hà Nội dự G20 tại Miami, Mỹ. Việt Nam là 1 trong 16 nước khách mời ngoài G20.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 12 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/viet-nam-lan-dau-du-g20-cap-tong-bi-thu-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
