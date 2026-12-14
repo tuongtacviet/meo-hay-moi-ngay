@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 11:14:56 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 13:47:26 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Về già, cha mẹ nên giả vờ 3 điều với con cái</title>
@@ -33,6 +33,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Nam Bộ nắng vượt 36°C, ngoài trời có nơi chạm 40°C</title>
+<link>https://viettuongtac.cloud/nam-bo-nang-nong-36-do.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/nam-bo-nang-nong-36-do.html</guid>
+<description>Giữa tháng 12, TP.HCM và Nam Bộ nắng nóng 34–36°C, có nơi trên 36°C, ngoài trời cảm nhận 38–40°C. Từ 15–19/12 nắng còn tăng, mưa dông chỉ còn cục bộ.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/nam-bo-nang-nong-36-do-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Cháy kho sợi bông Quảng Ninh, huy động 15 xe chữa cháy</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/uprize-concert-170-ngay-26-bai-my-dinh-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Ngày của Phở: hết 500 gà, tô 350 nghìn còn 50 nghìn</title>
-<link>https://viettuongtac.cloud/ngay-cua-pho-500-ga-50-nghin.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/ngay-cua-pho-500-ga-50-nghin.html</guid>
-<description>Sáng 13/12 Ngày của Phở còn đông hơn khai mạc: một gian hết hơn 500 gà trống thiến, phở vịt quay xếp hàng dài, tô phở khách sạn 350 nghìn chỉ còn 50 nghìn.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/ngay-cua-pho-500-ga-50-nghin-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
