@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 06:16:35 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 06:33:19 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một bữa cơm không điện thoại, nhà mình gần nhau hơn</title>
@@ -15,6 +15,24 @@
 <category>🪷 Tâm An</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Sáng 14/12: miền Bắc mưa rét, vàng SJC giữ 136 triệu</title>
+<link>https://viettuongtac.cloud/lao-cai-sang-14-12-khong-khi-lanh-vang-136.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/lao-cai-sang-14-12-khong-khi-lanh-vang-136.html</guid>
+<description>Sáng thứ Hai 14/12, không khí lạnh tăng cường khiến miền Bắc mưa rải rác, trời rét. Vàng miếng SJC lúc 4h00 giữ 132-136 triệu đồng/lượng.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/lao-cai-sang-14-12-khong-khi-lanh-vang-136-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>U17 Italy thắng Tây Ban Nha 3-1, lần đầu vô địch</title>
+<link>https://viettuongtac.cloud/u17-italy-vo-dich-world-cup-3-1-tay-ban-nha.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/u17-italy-vo-dich-world-cup-3-1-tay-ban-nha.html</guid>
+<description>Khuya 13/12, U17 Italy thắng Tây Ban Nha 3-1 ở chung kết tại Qatar, lần đầu vô địch U17 World Cup sau hành trình bất bại 8 trận.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/u17-italy-vo-dich-world-cup-3-1-tay-ban-nha-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Mourinho phá kỷ lục, Real thắng Osasuna 5-0</title>
@@ -438,24 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/uav-viettel-15-tan-bay-truong-sa-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Ronaldo ghi bàn 989, còn 11 bàn tới mốc 1.000</title>
-<link>https://viettuongtac.cloud/ronaldo-ban-989-con-11-ban-toi-1000.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/ronaldo-ban-989-con-11-ban-toi-1000.html</guid>
-<description>Đêm 12/12, Ronaldo ghi bàn thứ 989 và kiến tạo bàn quyết định, giúp Al Nassr thắng ngược Al Shabab 2-1, chỉ còn cách mốc 1.000 đúng 11 bàn.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/ronaldo-ban-989-con-11-ban-toi-1000-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Sáng 13/12: Lào Cai rét sáng, vàng SJC giữ 136 triệu</title>
-<link>https://viettuongtac.cloud/lao-cai-sang-13-12-gia-vang-sjc-136.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/lao-cai-sang-13-12-gia-vang-sjc-136.html</guid>
-<description>Sáng Chủ nhật 13/12, Tây Bắc Bộ rét đêm và sáng 17-20 độ, trưa chiều hửng nắng. Vàng miếng SJC lúc 5h00 giữ 132-136 triệu đồng/lượng.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/lao-cai-sang-13-12-gia-vang-sjc-136-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
