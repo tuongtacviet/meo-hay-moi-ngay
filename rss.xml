@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 16:03:55 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 16:34:22 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Về già, cha mẹ nên giả vờ 3 điều với con cái</title>
@@ -33,6 +33,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>VN-Index mất đà tăng, VIC đảo chiều giảm chiều 14/12</title>
+<link>https://viettuongtac.cloud/vn-index-vic-dao-chieu-chieu-1412.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/vn-index-vic-dao-chieu-chieu-1412.html</guid>
+<description>Sáng 14/12 VN-Index sát mốc 1.680 điểm, nhưng chiều VIC đảo chiều giảm khiến chỉ số đóng cửa chỉ còn tăng 0,12%, thanh khoản vẫn rất thấp.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/vn-index-vic-dao-chieu-chieu-1412-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Sơn Tùng bất ngờ hát ở Tomorrowland Thái Lan</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/nguoi-cao-tuoi-nhat-the-gioi-117-tuoi-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>127 doanh nghiệp mở hơn 2.500 việc Tết cho sinh viên</title>
-<link>https://viettuongtac.cloud/viec-tet-sinh-vien-2500-co-hoi.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/viec-tet-sinh-vien-2500-co-hoi.html</guid>
-<description>Sáng 13/12, 127 doanh nghiệp mang hơn 2.000 việc bán thời gian dịp Tết và 500 chỗ thực tập tới sinh viên; Hà Nội cùng ngày có 1.269 chỉ tiêu tuyển dụng.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/viec-tet-sinh-vien-2500-co-hoi-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
