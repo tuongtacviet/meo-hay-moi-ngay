@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 20:03:47 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 20:31:40 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Về già, cha mẹ nên giả vờ 3 điều với con cái</title>
@@ -42,6 +42,15 @@
 <category>🏠 Nhà cửa &amp; Gia đình</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tre-le-nghi-phep-tac-thanh-nguoi-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Phương Thanh, Hoài Lâm hát 0 đồng đãi cả xóm Mỹ Tho</title>
+<link>https://viettuongtac.cloud/phuong-thanh-hoai-lam-my-tho.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/phuong-thanh-hoai-lam-my-tho.html</guid>
+<description>Phương Thanh mang dép lê, Hoài Lâm vỗ tay phụ họa hát giữa đường Mỹ Tho tặng bà con thuê dàn loa cho đoàn phim, hơn 2.000 bình luận khen.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/phuong-thanh-hoai-lam-my-tho-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Mazda CX-5 mới 939 triệu, bán song song 12 phiên bản</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/ca-phe-tay-nguyen-thung-70000-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Việt Nam lần 7 là Điểm đến Di sản hàng đầu thế giới</title>
-<link>https://viettuongtac.cloud/viet-nam-di-san-hang-dau-the-gioi-lan-7.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/viet-nam-di-san-hang-dau-the-gioi-lan-7.html</guid>
-<description>Việt Nam lần thứ 7 được World Travel Awards vinh danh Điểm đến Di sản hàng đầu thế giới, Mộc Châu cũng thắng hạng mục thiên nhiên.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/viet-nam-di-san-hang-dau-the-gioi-lan-7-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
