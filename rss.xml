@@ -5,8 +5,17 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 09:06:19 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 09:24:00 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Giữ năng lượng nữ tính: đừng vội mở thân</title>
+<link>https://viettuongtac.cloud/tam-an-dung-voi-mo-than.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/tam-an-dung-voi-mo-than.html</guid>
+<description>Chậm lại không phải giữ giá. Giữ ranh giới, nhìn hành động và để người kia chứng minh nghiêm túc đủ lâu là cách người phụ nữ bảo vệ bình an của mình.</description>
+<category>🪷 Tâm An</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/tam-an-dung-voi-mo-than-cover.jpg" medium="image"/>
+</item>
 <item>
 <title>Một bữa cơm không điện thoại, nhà mình gần nhau hơn</title>
 <link>https://viettuongtac.cloud/tam-an-bua-com-khong-dien-thoai.html</link>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/pouyuen-thuong-tet-1000-ty-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Dầu thế giới lao dốc 6%, xăng tuần tới chờ giảm</title>
-<link>https://viettuongtac.cloud/gia-xang-tuan-toi-cho-giam-dau-the-gioi-lao-doc.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/gia-xang-tuan-toi-cho-giam-dau-the-gioi-lao-doc.html</guid>
-<description>Sáng 13/12 dầu Brent giảm khoảng 6% xuống quanh 84,7 USD/thùng. Doanh nghiệp dự báo kỳ điều hành tới xăng có thể giảm 300–500 đồng/lít.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/gia-xang-tuan-toi-cho-giam-dau-the-gioi-lao-doc-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
