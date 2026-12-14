@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 06:16:28 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 06:35:26 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Biết đủ không phải ngừng cố gắng, mà là bớt so sánh</title>
@@ -15,6 +15,24 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Tô Lâm phát biểu đầu tiên ở G20, nêu ba định hướng</title>
+<link>https://viettuongtac.cloud/to-lam-phat-bieu-dau-tien-g20-ba-dinh-huong.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/to-lam-phat-bieu-dau-tien-g20-ba-dinh-huong.html</guid>
+<description>Là nguyên thủ khách mời đầu tiên phát biểu tại G20 Miami, Tổng Bí thư, Chủ tịch nước Tô Lâm đề xuất ba định hướng chiến lược thúc đẩy tăng trưởng kinh tế.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/to-lam-phat-bieu-dau-tien-g20-ba-dinh-huong-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Sáng 15/12: Lào Cai mưa rét, vàng SJC mất mốc 136 triệu</title>
+<link>https://viettuongtac.cloud/lao-cai-sang-15-12-mua-ret-vang-mat-136.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/lao-cai-sang-15-12-mua-ret-vang-mat-136.html</guid>
+<description>Sáng thứ Ba 15/12, Tây Bắc Bộ mưa rải rác, đêm và sáng trời rét, có nơi dưới 12 độ C. Vàng miếng SJC giảm 500.000 đồng, còn 131,5-135,5 triệu đồng/lượng.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/lao-cai-sang-15-12-mua-ret-vang-mat-136-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>G20 Miami khai mạc, Việt Nam vào bàn thương mại và AI</title>
@@ -438,24 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/co-gai-25-tuoi-truong-thon-3400-dan-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Pencak silat Việt Nam giành 7 HCV, hạng ba thế giới</title>
-<link>https://viettuongtac.cloud/pencak-silat-viet-nam-7-hcv-the-gioi.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/pencak-silat-viet-nam-7-hcv-the-gioi.html</guid>
-<description>Đội pencak silat Việt Nam khép lại giải thế giới 2026 ở Uzbekistan với 7 HCV hệ vô địch, xếp hạng ba toàn đoàn và tổng cộng 25 huy chương.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/pencak-silat-viet-nam-7-hcv-the-gioi-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Hộ chiếu cũ qua autogate Tân Sơn Nhất chỉ 30-45 giây</title>
-<link>https://viettuongtac.cloud/tan-son-nhat-autogate-ho-chieu-cu.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/tan-son-nhat-autogate-ho-chieu-cu.html</guid>
-<description>Từ 13/12, hộ chiếu chưa gắn chip qua thẳng autogate mới ở Tân Sơn Nhất, không cần đăng ký trước, thủ tục nhập cảnh chỉ khoảng 30-45 giây.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/tan-son-nhat-autogate-ho-chieu-cu-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
