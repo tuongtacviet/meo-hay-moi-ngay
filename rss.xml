@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 09:32:46 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 10:04:55 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Giữ năng lượng nữ tính: đừng vội mở thân</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Hà Nội xén vỉa hè 7 tuyến phố, mở rộng lòng đường</title>
+<link>https://viettuongtac.cloud/ha-noi-xen-via-he-7-tuyen-pho.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/ha-noi-xen-via-he-7-tuyen-pho.html</guid>
+<description>Hà Nội đang xén vỉa hè, mở rộng lòng đường trên 7 tuyến phố phía tây để giảm ùn tắc cuối năm. Tuyến dài nhất hơn 3,1 km, có nơi mở thêm tới 7 m.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/ha-noi-xen-via-he-7-tuyen-pho-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Con dâu cũ tái hôn, bố mẹ chồng gả 100 mâm cỗ</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/doi-tac-nuoc-ngoai-muon-mua-vu-khi-viet-nam-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Quên Rolex 430 triệu ở sân bay, nhận lại nguyên vẹn</title>
-<link>https://viettuongtac.cloud/rolex-430-trieu-quen-san-bay.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/rolex-430-trieu-quen-san-bay.html</guid>
-<description>Máy bay vừa cất cánh mới nhớ quên Rolex 430 triệu ở khay soi chiếu Tân Sơn Nhất, nữ hành khách Nghệ An nhận tin tìm thấy chỉ sau hơn một giờ bay.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/rolex-430-trieu-quen-san-bay-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
