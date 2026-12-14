@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 20:31:40 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 21:03:05 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Về già, cha mẹ nên giả vờ 3 điều với con cái</title>
@@ -42,6 +42,15 @@
 <category>🏠 Nhà cửa &amp; Gia đình</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tre-le-nghi-phep-tac-thanh-nguoi-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Việt Nam giành 15 giải du lịch hàng đầu thế giới 2026</title>
+<link>https://viettuongtac.cloud/viet-nam-15-giai-du-lich-2026.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/viet-nam-15-giai-du-lich-2026.html</guid>
+<description>Việt Nam giành 15 giải tại World Travel Awards 2026: TP.HCM lần đầu là điểm đến thành phố hàng đầu, Mộc Châu lần thứ 4 thắng giải thiên nhiên.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/viet-nam-15-giai-du-lich-2026-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Phương Thanh, Hoài Lâm hát 0 đồng đãi cả xóm Mỹ Tho</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/trai-giam-hanh-phuc-300-ty-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Cà phê Tây Nguyên thủng 70.000 đồng/kg, thấp nhất 3 năm</title>
-<link>https://viettuongtac.cloud/ca-phe-tay-nguyen-thung-70000.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/ca-phe-tay-nguyen-thung-70000.html</guid>
-<description>Giá cà phê Tây Nguyên ngày 13/12 còn 69.000-70.000 đồng/kg, giảm 2.700-3.000 đồng trong một tuần, thấp nhất gần 3 năm.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/ca-phe-tay-nguyen-thung-70000-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
