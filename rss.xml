@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 10:24:28 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 10:51:25 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Về già, cha mẹ nên giả vờ 3 điều với con cái</title>
@@ -33,6 +33,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Động đất 5,8 độ ở Cam Túc: 39 người chết, 41 mắc kẹt</title>
+<link>https://viettuongtac.cloud/dong-dat-cam-tuc-58-do.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/dong-dat-cam-tuc-58-do.html</guid>
+<description>Động đất 5,8 độ rạng sáng 14/12 ở Hội Ninh, Cam Túc khiến ít nhất 39 người chết, 88 người bị thương, 41 người còn mắc kẹt giữa tuyết lạnh.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/dong-dat-cam-tuc-58-do-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Hà Nội xén vỉa hè 7 tuyến phố, mở rộng lòng đường</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/bien-che-giam-811-lao-cai-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>AI ở Lào Cai giúp xã phường xử lý việc nhanh hơn 50%</title>
-<link>https://viettuongtac.cloud/ai-lao-cai-giam-50-thoi-gian-xu-ly-viec.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/ai-lao-cai-giam-50-thoi-gian-xu-ly-viec.html</guid>
-<description>Thí điểm AI tại phường Lào Cai và xã Trấn Yên giúp giảm 30–50% thời gian xử lý việc hành chính, năng suất tăng khoảng 35%, theo CMC.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/ai-lao-cai-giam-50-thoi-gian-xu-ly-viec-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
