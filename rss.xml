@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 17:03:41 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 17:34:19 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Về già, cha mẹ nên giả vờ 3 điều với con cái</title>
@@ -33,6 +33,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Lãi suất tiết kiệm 10%, phải gửi 2.000 tỷ đồng</title>
+<link>https://viettuongtac.cloud/lai-suat-tiet-kiem-10-phan-tram.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/lai-suat-tiet-kiem-10-phan-tram.html</guid>
+<description>Ngày 14/12, lãi suất đặc biệt cao nhất chạm 10%/năm nhưng phải gửi từ 2.000 tỷ đồng; tại quầy, mức cao nhất cho người gửi thường là 6,9%/năm.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/lai-suat-tiet-kiem-10-phan-tram-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Cà Mau thưởng Tết 100 triệu, lương cao nhất 200 triệu</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/australia-keu-goi-chan-tan-cong-mang-toan-cau-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Trump nói Putin sẽ dự G20 Miami qua Zoom</title>
-<link>https://viettuongtac.cloud/putin-du-g20-qua-zoom-trump-xac-nhan.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/putin-du-g20-qua-zoom-trump-xac-nhan.html</guid>
-<description>Trump tối 12/12 nói Putin dự G20 Miami 14-15/12 qua Zoom, Lavrov tới trực tiếp; Zelensky không được mời vì Ukraine không phải thành viên G20.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/putin-du-g20-qua-zoom-trump-xac-nhan-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
