@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 07:29:01 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 07:42:10 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một bữa cơm không điện thoại, nhà mình gần nhau hơn</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Miami: Meta AI, Trump Tower và Boeing 19,5 tỷ USD</title>
+<link>https://viettuongtac.cloud/viet-nam-hoa-ky-miami-meta-trump-tower-boeing.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/viet-nam-hoa-ky-miami-meta-trump-tower-boeing.html</guid>
+<description>Rạng sáng 14/12 ở Miami, Việt Nam và Hoa Kỳ trao loạt văn kiện: Meta hợp tác AI, Trump Tower Hà Nội, Sun PhuQuoc mua tối đa 20 Boeing 777X.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/viet-nam-hoa-ky-miami-meta-trump-tower-boeing-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Việt Nam phá 2 kỷ lục Siêu trí nhớ thế giới 2026</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/to-lam-den-miami-g20-20-tieng-bay-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Barca thắng Malaga 6-0, phá kỷ lục 134 năm</title>
-<link>https://viettuongtac.cloud/barca-thang-malaga-6-0-ky-luc-134-nam.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/barca-thang-malaga-6-0-ky-luc-134-nam.html</guid>
-<description>Rạng sáng 13/12, Barca thắng Malaga 6-0, nối dài chuỗi 52 trận La Liga không hòa và phá kỷ lục của Aston Villa tồn tại từ năm 1892.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/barca-thang-malaga-6-0-ky-luc-134-nam-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
