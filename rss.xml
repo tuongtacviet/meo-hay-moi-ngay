@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 07:42:10 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 08:37:42 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một bữa cơm không điện thoại, nhà mình gần nhau hơn</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Arsenal thắng 4-1, Odegaard chạm mốc 50 bàn thắng</title>
+<link>https://viettuongtac.cloud/arsenal-thang-bournemouth-4-1-odegaard-50.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/arsenal-thang-bournemouth-4-1-odegaard-50.html</guid>
+<description>Arsenal thắng Bournemouth 4-1, nới cách biệt với Man City lên 6 điểm. Odegaard lập cú đúp, bàn thứ hai là bàn thắng thứ 50 cho Pháo thủ.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/arsenal-thang-bournemouth-4-1-odegaard-50-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Miami: Meta AI, Trump Tower và Boeing 19,5 tỷ USD</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/chu-re-bac-ninh-25-trap-le-hoi-cuoi-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Bay gần 20 tiếng, đoàn Việt Nam đã tới Miami dự G20</title>
-<link>https://viettuongtac.cloud/to-lam-den-miami-g20-20-tieng-bay.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/to-lam-den-miami-g20-20-tieng-bay.html</guid>
-<description>Rạng sáng 13/12 giờ Việt Nam, đoàn cấp cao Việt Nam tới Miami dự thượng đỉnh G20. Bốn trụ cột bàn thảo có AI, năng lượng và thương mại công bằng.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/to-lam-den-miami-g20-20-tieng-bay-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
