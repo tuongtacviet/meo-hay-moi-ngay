@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 23:01:34 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 23:31:42 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Về già, cha mẹ nên giả vờ 3 điều với con cái</title>
@@ -42,6 +42,15 @@
 <category>🏠 Nhà cửa &amp; Gia đình</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tre-le-nghi-phep-tac-thanh-nguoi-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Robot CES 2027: nhìn người làm là học được động tác</title>
+<link>https://viettuongtac.cloud/robot-ces-2027-hoc-dong-tac.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/robot-ces-2027-hoc-dong-tac.html</guid>
+<description>CES 2027 đặt AI vật lý làm tâm điểm: robot Galbot ET1 học động tác chỉ bằng cách nhìn người làm, xuất xưởng robot hình người tăng gần 300%.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/robot-ces-2027-hoc-dong-tac-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Phú Quốc đón hơn 10,6 triệu khách, lọt top Google</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/nga-sarmat-truc-chien-18000km-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Điện thoại đang sạc phát nổ, bé 12 tuổi mất một mắt</title>
-<link>https://viettuongtac.cloud/dien-thoai-sac-pin-phat-no-be-12-tuoi.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/dien-thoai-sac-pin-phat-no-be-12-tuoi.html</guid>
-<description>Bé trai 12 tuổi ở Lào Cai bị điện thoại đang sạc phát nổ chiều 12/12, mất nhãn cầu phải. Bác sĩ cảnh báo gia đình về sạc pin an toàn cho trẻ.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/dien-thoai-sac-pin-phat-no-be-12-tuoi-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
