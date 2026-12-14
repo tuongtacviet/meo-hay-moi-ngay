@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 17:34:19 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 18:02:55 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Về già, cha mẹ nên giả vờ 3 điều với con cái</title>
@@ -33,6 +33,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Axel Pons đi bộ chân trần qua Việt Nam, lạc ở Hà Tĩnh</title>
+<link>https://viettuongtac.cloud/axel-pons-di-bo-chan-tran.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/axel-pons-di-bo-chan-tran.html</guid>
+<description>Cựu tay đua Axel Pons cùng bạn gái đi bộ chân trần tới Hà Tĩnh, lạc đường và được người dân, công an giúp ăn nghỉ rồi chỉ đường đi tiếp.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/axel-pons-di-bo-chan-tran-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Lãi suất tiết kiệm 10%, phải gửi 2.000 tỷ đồng</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/vo-ha-tram-lo-dien-co-sao-ca-si-mat-na-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Australia kêu gọi G20 chung tay chặn tấn công mạng</title>
-<link>https://viettuongtac.cloud/australia-keu-goi-chan-tan-cong-mang-toan-cau.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/australia-keu-goi-chan-tan-cong-mang-toan-cau.html</guid>
-<description>Thủ tướng Albanese tới Miami dự G20, kêu gọi các tập đoàn công nghệ Mỹ và AI cùng chịu trách nhiệm trước làn sóng tấn công mạng toàn cầu ngày càng mạnh.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/australia-keu-goi-chan-tan-cong-mang-toan-cau-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
