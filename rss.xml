@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 06:33:19 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 07:29:01 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một bữa cơm không điện thoại, nhà mình gần nhau hơn</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Việt Nam phá 2 kỷ lục Siêu trí nhớ thế giới 2026</title>
+<link>https://viettuongtac.cloud/sieu-tri-nho-viet-nam-2-ky-luc-the-gioi.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/sieu-tri-nho-viet-nam-2-ky-luc-the-gioi.html</guid>
+<description>Hai tuyển thủ Việt Nam phá kỷ lục thế giới tại WMC 2026: nhớ 1.154 hình trong 15 phút và 364 từ ngẫu nhiên. Đội Việt Nam xếp hạng ba toàn đoàn.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/sieu-tri-nho-viet-nam-2-ky-luc-the-gioi-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Sáng 14/12: miền Bắc mưa rét, vàng SJC giữ 136 triệu</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/barca-thang-malaga-6-0-ky-luc-134-nam-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>UAV Viettel nặng 1,5 tấn từng bay ra Trường Sa</title>
-<link>https://viettuongtac.cloud/uav-viettel-15-tan-bay-truong-sa.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/uav-viettel-15-tan-bay-truong-sa.html</guid>
-<description>Ngày cuối Triển lãm Quốc phòng 13/12, UAV VTUAV-MALE do Viettel chế tạo gây chú ý: sải cánh 17m, nặng 1,5 tấn, bay hơn 12 giờ và từng bay ra Trường Sa.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/uav-viettel-15-tan-bay-truong-sa-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
