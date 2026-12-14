@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 18:02:55 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 18:33:43 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Về già, cha mẹ nên giả vờ 3 điều với con cái</title>
@@ -33,6 +33,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Sân Long An tháo dỡ sau 42 năm, đất 7,5 ha thành gì?</title>
+<link>https://viettuongtac.cloud/san-long-an-thao-do.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/san-long-an-thao-do.html</guid>
+<description>Ngày 14/12, sân vận động Long An chính thức tháo dỡ sau hơn 40 năm. Khu đất gần 7,5 ha giữa đô thị được tính chuyển thành công viên, quảng trường.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/san-long-an-thao-do-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Axel Pons đi bộ chân trần qua Việt Nam, lạc ở Hà Tĩnh</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/quy-thien-tam-9898-thuong-binh-tet-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Võ Hạ Trâm lộ diện Cô Sao, dừng chân Ca sĩ mặt nạ</title>
-<link>https://viettuongtac.cloud/vo-ha-tram-lo-dien-co-sao-ca-si-mat-na.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/vo-ha-tram-lo-dien-co-sao-ca-si-mat-na.html</guid>
-<description>Cô Sao nhận 17,27% bình chọn, thấp nhất tập 11 Ca sĩ mặt nạ và lộ diện là Võ Hạ Trâm. Cô hát tặng người cha đã xuất gia ngay sau khi tháo mặt nạ.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/vo-ha-tram-lo-dien-co-sao-ca-si-mat-na-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
