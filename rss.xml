@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 13:47:26 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 14:42:51 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Về già, cha mẹ nên giả vờ 3 điều với con cái</title>
@@ -33,6 +33,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Facebook, Instagram, Messenger sự cố toàn cầu</title>
+<link>https://viettuongtac.cloud/facebook-instagram-su-co-toan-cau.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/facebook-instagram-su-co-toan-cau.html</guid>
+<description>Ngày 14/12, Facebook, Instagram, Messenger và WhatsApp chập chờn toàn cầu, hàng chục nghìn báo cáo lỗi. Người dùng nên chờ, tránh đăng nhập lại nhiều lần.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/facebook-instagram-su-co-toan-cau-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Nam Bộ nắng vượt 36°C, ngoài trời có nơi chạm 40°C</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/vem-xanh-phan-thiet-ghenh-da-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>UPRIZE 170 ngày tuổi đã làm concert 26 bài ở Mỹ Đình</title>
-<link>https://viettuongtac.cloud/uprize-concert-170-ngay-26-bai-my-dinh.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/uprize-concert-170-ngay-26-bai-my-dinh.html</guid>
-<description>Chưa đầy nửa năm sau khi ra mắt, 7 chàng trai UPRIZE hát nhảy gần 3 tiếng với 26 ca khúc trong concert đầu tay ở Mỹ Đình.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/uprize-concert-170-ngay-26-bai-my-dinh-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
