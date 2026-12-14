@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 18:33:43 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 19:04:02 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Về già, cha mẹ nên giả vờ 3 điều với con cái</title>
@@ -33,6 +33,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>MrBeast mở kênh ẩm thực, tính nấu cho gấu 450 kg</title>
+<link>https://viettuongtac.cloud/mrbeast-tastebuds-kenh-am-thuc.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/mrbeast-tastebuds-kenh-am-thuc.html</guid>
+<description>MrBeast vừa mở Tastebuds, kênh ẩm thực không lấy anh làm nhân vật chính. Kế hoạch có nấu cho gấu khoảng 450 kg, rồi mở sang giải trí, thể hình, game.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/mrbeast-tastebuds-kenh-am-thuc-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Sân Long An tháo dỡ sau 42 năm, đất 7,5 ha thành gì?</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/mua-sao-bang-geminids-dem-nay-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Gần 10.000 thương binh nhận quà 700 triệu–1 tỷ</title>
-<link>https://viettuongtac.cloud/quy-thien-tam-9898-thuong-binh-tet.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/quy-thien-tam-9898-thuong-binh-tet.html</guid>
-<description>Quỹ Thiện Tâm đang trao quà 700 triệu đến 1 tỷ đồng cho 9.898 thương binh hạng 1/4, đặt mục tiêu hoàn thành trong tháng 1/2027, trước Tết Nguyên đán.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/quy-thien-tam-9898-thuong-binh-tet-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
