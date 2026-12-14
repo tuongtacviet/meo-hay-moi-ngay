@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 14 Dec 2026 08:37:42 +0700</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 09:06:19 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một bữa cơm không điện thoại, nhà mình gần nhau hơn</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-bua-com-khong-dien-thoai-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>UAV Việt Nam: 2-5 năm để vào chuỗi cung ứng toàn cầu</title>
+<link>https://viettuongtac.cloud/uav-viet-nam-chuoi-cung-ung-toan-cau.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/uav-viet-nam-chuoi-cung-ung-toan-cau.html</guid>
+<description>Chuyên gia nói Việt Nam chỉ còn 2-5 năm để vào chuỗi UAV toàn cầu, từ linh kiện, phần mềm tới kiểm thử. Có doanh nghiệp đã bán cho 300 khách ở 60 nước.</description>
+<category>📰 Tin tức</category>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/uav-viet-nam-chuoi-cung-ung-toan-cau-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Arsenal thắng 4-1, Odegaard chạm mốc 50 bàn thắng</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/gia-xang-tuan-toi-cho-giam-dau-the-gioi-lao-doc-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Chú rể Bắc Ninh mang 25 tráp, 50 người bê đi hỏi cưới</title>
-<link>https://viettuongtac.cloud/chu-re-bac-ninh-25-trap-le-hoi-cuoi.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/chu-re-bac-ninh-25-trap-le-hoi-cuoi.html</guid>
-<description>Lời hứa năm xưa thành 25 tráp lễ đúng tuổi cô dâu, có cả vợt cầu lông và trà sữa. Lễ thành hôn của cặp đôi Bắc Ninh diễn ra hôm nay 13/12.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/chu-re-bac-ninh-25-trap-le-hoi-cuoi-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
