@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 06:35:26 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 07:06:48 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Biết đủ không phải ngừng cố gắng, mà là bớt so sánh</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Lướt sóng nhà đất, nhiều người bán lỗ cả tỷ đồng</title>
+<link>https://viettuongtac.cloud/dau-co-bat-dong-san-ban-lo-ty-dong.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/dau-co-bat-dong-san-ban-lo-ty-dong.html</guid>
+<description>Mua căn hộ 6,2 tỷ, vay 4,6 tỷ, nay rao 5 tỷ vẫn khó bán. Lãi thả nổi 13-15% đang khiến giới lướt sóng bất động sản mắc kẹt.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/dau-co-bat-dong-san-ban-lo-ty-dong-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Tô Lâm phát biểu đầu tiên ở G20, nêu ba định hướng</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/kha-ngan-nhan-phuc-vinh-don-con-gai-bora-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Cô gái 25 tuổi làm trưởng thôn hơn 3.400 dân</title>
-<link>https://viettuongtac.cloud/co-gai-25-tuoi-truong-thon-3400-dan.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/co-gai-25-tuoi-truong-thon-3400-dan.html</guid>
-<description>Trần Anh Lan Như, 25 tuổi, được bầu làm trưởng thôn Khương Mỹ ở Đà Nẵng với 79,57% phiếu, phụ trách 1.007 hộ và khoảng 3.441 nhân khẩu.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/co-gai-25-tuoi-truong-thon-3400-dan-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
