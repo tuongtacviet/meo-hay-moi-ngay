@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 16:02:48 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 16:37:39 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không phải tài sản của cha mẹ</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Lùi tăng phí 3 cao tốc, Pháp Vân giữ giá cả 2027</title>
+<link>https://viettuongtac.cloud/lui-tang-phi-3-cao-toc.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/lui-tang-phi-3-cao-toc.html</guid>
+<description>Chiều 15/12, Cục Đường bộ chốt lùi tăng phí 3 cao tốc: Pháp Vân-Cầu Giẽ không tăng suốt 2027, Hà Nội-Hải Phòng lùi tới 1/4, Cam Lâm-Vĩnh Hảo tới 1/6.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/lui-tang-phi-3-cao-toc-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Dune 3 chưa chiếu sớm đã top 1 phòng vé Việt</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/chay-kho-soi-bong-quang-ninh-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Động đất 5,8 độ ở Cam Túc: 39 người chết, 41 mắc kẹt</title>
-<link>https://viettuongtac.cloud/dong-dat-cam-tuc-58-do.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/dong-dat-cam-tuc-58-do.html</guid>
-<description>Động đất 5,8 độ rạng sáng 14/12 ở Hội Ninh, Cam Túc khiến ít nhất 39 người chết, 88 người bị thương, 41 người còn mắc kẹt giữa tuyết lạnh.</description>
-<category>📰 Tin tức</category>
-<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/dong-dat-cam-tuc-58-do-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
