@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 09:48:03 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 10:06:17 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không phải tài sản của cha mẹ</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>EVN còn 17.500 tỷ chưa tính, giá điện có tăng?</title>
+<link>https://viettuongtac.cloud/evn-17500-ty-gia-dien.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/evn-17500-ty-gia-dien.html</guid>
+<description>EVN còn 17.506,6 tỷ đồng chi phí chưa hạch toán vào giá thành điện. Khoản này có bị cộng vào hóa đơn của mỗi nhà hay không, mốc nào quyết định?</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/evn-17500-ty-gia-dien-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Siri AI nói tiếng Việt từ hôm nay, máy nào dùng được?</title>
@@ -447,15 +456,6 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-con-khong-phai-niem-tu-hao-cha-me-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>6 món canh hầm bổ dưỡng, ăn sao cho điều độ?</title>
-<link>https://viettuongtac.cloud/6-mon-canh-ham-bo-duong-can-an-dieu-do.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/6-mon-canh-ham-bo-duong-can-an-dieu-do.html</guid>
-<description>Đuôi heo hầm đậu nành, gan nấu rau cải, gà hầm hạt sen… 6 món canh giàu đạm nhưng nội tạng nhiều cholesterol, purine. Ai nên ăn ít, ăn thế nào cho điều độ?</description>
-<category>💪 Sức khỏe &amp; Ăn uống</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/6-mon-canh-ham-bo-duong-can-an-dieu-do-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
