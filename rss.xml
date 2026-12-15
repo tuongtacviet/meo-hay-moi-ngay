@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 22:33:22 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 23:13:49 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Xã hội không nhẹ tay với trẻ thiếu lễ nghĩa</title>
@@ -33,6 +33,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Lễ hội cà phê Buôn Ma Thuột kéo dài gần 4 tháng</title>
+<link>https://viettuongtac.cloud/le-hoi-ca-phe-buon-ma-thuot.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/le-hoi-ca-phe-buon-ma-thuot.html</guid>
+<description>Lễ hội Cà phê Buôn Ma Thuột lần thứ 10 diễn ra từ 15/12/2026 đến 4/4/2027, kỳ vọng đón hơn 1,3 triệu lượt khách, nối cao nguyên với biển Tuy Hòa.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/le-hoi-ca-phe-buon-ma-thuot-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Metro số 4 hơn 204.000 tỷ, đề xuất xong sớm 3 năm</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/phuong-thanh-hoai-lam-my-tho-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Mazda CX-5 mới 939 triệu, bán song song 12 phiên bản</title>
-<link>https://viettuongtac.cloud/mazda-cx5-the-he-moi.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/mazda-cx5-the-he-moi.html</guid>
-<description>Mazda CX-5 thế hệ mới giá 939 triệu đến 1,269 tỷ, lần đầu có hybrid 5,86 lít/100 km và bán song song đời cũ thành 12 phiên bản.</description>
-<category>📰 Tin tức</category>
-<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/mazda-cx5-the-he-moi-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
