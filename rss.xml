@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 09:05:25 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 09:35:41 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Biết đủ không phải ngừng cố gắng, mà là bớt so sánh</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Siri AI nói tiếng Việt từ hôm nay, máy nào dùng được?</title>
+<link>https://viettuongtac.cloud/siri-ai-tieng-viet.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/siri-ai-tieng-viet.html</guid>
+<description>Sáng 15/12, iOS 27.3 đưa Siri AI tiếng Việt tới người dùng, huấn luyện cả giọng Bắc lẫn giọng Nam. Chỉ iPhone 15 Pro trở lên mới dùng được.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/siri-ai-tieng-viet-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Giá xăng 17/12 dự báo giảm, diesel giảm hơn 1.000đ</title>
@@ -447,15 +456,6 @@
 <category>💰 Tiền bạc &amp; Mua sắm</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/cay-3-viec-kiem-60-70-trieu-tieu-tet-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Dạy con lễ phép với cha mẹ, phản biện vẫn văn minh</title>
-<link>https://viettuongtac.cloud/day-con-le-phep-voi-cha-me.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/day-con-le-phep-voi-cha-me.html</guid>
-<description>Con không đồng ý với cha mẹ là chuyện bình thường. Dạy con giữ thái độ ôn hòa, nói lời lễ phép và phản biện văn minh giúp nhà mình yên ấm hơn.</description>
-<category>🏠 Nhà cửa &amp; Gia đình</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/day-con-le-phep-voi-cha-me-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
