@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 12:06:06 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:32:42 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không phải tài sản của cha mẹ</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Tàu SE2 trả 100,9 triệu và 2 hộ chiếu bỏ quên</title>
+<link>https://viettuongtac.cloud/tau-se2-tra-100-trieu-bo-quen.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/tau-se2-tra-100-trieu-bo-quen.html</guid>
+<description>Sáng 15/12, tiếp viên tàu SE2 phát hiện túi xách chứa 100,9 triệu đồng và 2 hộ chiếu bỏ quên, bàn giao nguyên vẹn cho người nhà tại ga Diêu Trì.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/tau-se2-tra-100-trieu-bo-quen-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Ông Park 10 trận bất bại, Thái Lan khen hết lời</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/lao-cai-sang-14-12-khong-khi-lanh-vang-136-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>U17 Italy thắng Tây Ban Nha 3-1, lần đầu vô địch</title>
-<link>https://viettuongtac.cloud/u17-italy-vo-dich-world-cup-3-1-tay-ban-nha.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/u17-italy-vo-dich-world-cup-3-1-tay-ban-nha.html</guid>
-<description>Khuya 13/12, U17 Italy thắng Tây Ban Nha 3-1 ở chung kết tại Qatar, lần đầu vô địch U17 World Cup sau hành trình bất bại 8 trận.</description>
-<category>📰 Tin tức</category>
-<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/u17-italy-vo-dich-world-cup-3-1-tay-ban-nha-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
