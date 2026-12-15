@@ -5,8 +5,17 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 20:32:30 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 21:08:31 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Xã hội không nhẹ tay với trẻ thiếu lễ nghĩa</title>
+<link>https://viettuongtac.cloud/tam-an-xa-hoi-khong-nhe-tay-thieu-le-nghia.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/tam-an-xa-hoi-khong-nhe-tay-thieu-le-nghia.html</guid>
+<description>Cha mẹ không dạy con lễ nghĩa, xã hội sẽ dạy thay bằng va chạm. Dạy con chào hỏi, cảm ơn, nhường nhịn từ mâm cơm để con được mọi người yêu mến.</description>
+<category>🪷 Tâm An</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/tam-an-xa-hoi-khong-nhe-tay-thieu-le-nghia-cover.jpg" medium="image"/>
+</item>
 <item>
 <title>Con không phải tài sản của cha mẹ</title>
 <link>https://viettuongtac.cloud/tam-an-con-khong-phai-tai-san-cha-me.html</link>
@@ -24,6 +33,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Techcombank chi 306 tỷ cho AI của TS Phạm Hy Hiếu</title>
+<link>https://viettuongtac.cloud/techcombank-chi-306-ty-ai-pham-hy-hieu.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/techcombank-chi-306-ty-ai-pham-hy-hieu.html</guid>
+<description>Techcombank duyệt hơn 306,6 tỷ đồng trong 5 năm cho One Nexus, công ty AI do TS Phạm Hy Hiếu làm CEO. Khách hàng được hưởng gì, cần lưu ý gì?</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/techcombank-chi-306-ty-ai-pham-hy-hieu-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Hai chiến sĩ lao xuống hồ sâu, cứu nữ sinh lớp 8</title>
@@ -438,24 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/mrbeast-tastebuds-kenh-am-thuc-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Sân Long An tháo dỡ sau 42 năm, đất 7,5 ha thành gì?</title>
-<link>https://viettuongtac.cloud/san-long-an-thao-do.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/san-long-an-thao-do.html</guid>
-<description>Ngày 14/12, sân vận động Long An chính thức tháo dỡ sau hơn 40 năm. Khu đất gần 7,5 ha giữa đô thị được tính chuyển thành công viên, quảng trường.</description>
-<category>📰 Tin tức</category>
-<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/san-long-an-thao-do-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Axel Pons đi bộ chân trần qua Việt Nam, lạc ở Hà Tĩnh</title>
-<link>https://viettuongtac.cloud/axel-pons-di-bo-chan-tran.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/axel-pons-di-bo-chan-tran.html</guid>
-<description>Cựu tay đua Axel Pons cùng bạn gái đi bộ chân trần tới Hà Tĩnh, lạc đường và được người dân, công an giúp ăn nghỉ rồi chỉ đường đi tiếp.</description>
-<category>📰 Tin tức</category>
-<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/axel-pons-di-bo-chan-tran-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
