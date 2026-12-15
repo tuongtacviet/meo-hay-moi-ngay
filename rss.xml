@@ -5,8 +5,17 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 09:35:41 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 09:48:03 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Con không phải tài sản của cha mẹ</title>
+<link>https://viettuongtac.cloud/tam-an-con-khong-phai-tai-san-cha-me.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/tam-an-con-khong-phai-tai-san-cha-me.html</guid>
+<description>Cha mẹ khổ nhiều khi vì chấp con là của ta. Gặp nhau là nhân duyên, con là sinh mệnh đồng hành; buông sở hữu, thương con sẽ nhẹ nhàng hơn.</description>
+<category>🪷 Tâm An</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/tam-an-con-khong-phai-tai-san-cha-me-cover.jpg" medium="image"/>
+</item>
 <item>
 <title>Biết đủ không phải ngừng cố gắng, mà là bớt so sánh</title>
 <link>https://viettuongtac.cloud/tam-an-biet-du-bot-so-sanh.html</link>
@@ -447,15 +456,6 @@
 <category>💪 Sức khỏe &amp; Ăn uống</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/6-mon-canh-ham-bo-duong-can-an-dieu-do-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Cày 3 việc cùng lúc, cố kiếm 60–70 triệu tiêu Tết</title>
-<link>https://viettuongtac.cloud/cay-3-viec-kiem-60-70-trieu-tieu-tet.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/cay-3-viec-kiem-60-70-trieu-tieu-tet.html</guid>
-<description>Nhiều người trẻ nhận thêm việc cuối năm để có tiền sắm Tết, lì xì người thân. Thu nhập tăng thật, nhưng cái giá là thiếu ngủ và kiệt sức nếu không tính kỹ.</description>
-<category>💰 Tiền bạc &amp; Mua sắm</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/cay-3-viec-kiem-60-70-trieu-tieu-tet-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
