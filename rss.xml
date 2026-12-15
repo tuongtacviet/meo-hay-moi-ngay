@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 19:36:29 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 19:41:42 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không phải tài sản của cha mẹ</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Mẹ giấu cả đời nuôi 3 con học thạc sĩ, tiến sĩ</title>
+<link>https://viettuongtac.cloud/me-giau-ca-doi-nuoi-3-con-thac-si-tien-si.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/me-giau-ca-doi-nuoi-3-con-thac-si-tien-si.html</guid>
+<description>Người mẹ 53 tuổi giấu công việc đầy rủi ro để nuôi ba con gái học cao. Căn nhà dưỡng già đã sẵn, chỉ tiếc các con chưa kịp đưa mẹ về nghỉ ngơi.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/me-giau-ca-doi-nuoi-3-con-thac-si-tien-si-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Asian Cup 2027 lùi gần 1 năm, Việt Nam thêm thời gian</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/ca-mau-thuong-tet-100-trieu-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>VN-Index mất đà tăng, VIC đảo chiều giảm chiều 14/12</title>
-<link>https://viettuongtac.cloud/vn-index-vic-dao-chieu-chieu-1412.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/vn-index-vic-dao-chieu-chieu-1412.html</guid>
-<description>Sáng 14/12 VN-Index sát mốc 1.680 điểm, nhưng chiều VIC đảo chiều giảm khiến chỉ số đóng cửa chỉ còn tăng 0,12%, thanh khoản vẫn rất thấp.</description>
-<category>📰 Tin tức</category>
-<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/vn-index-vic-dao-chieu-chieu-1412-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
