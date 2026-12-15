@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 21:08:31 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 22:33:22 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Xã hội không nhẹ tay với trẻ thiếu lễ nghĩa</title>
@@ -33,6 +33,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Metro số 4 hơn 204.000 tỷ, đề xuất xong sớm 3 năm</title>
+<link>https://viettuongtac.cloud/metro-so-4-204-nghin-ty.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/metro-so-4-204-nghin-ty.html</guid>
+<description>Metro số 4 Đông Thạnh - Hiệp Phước dài 45 km, 31 ga, vốn khoảng 204.299 tỷ đồng, được đề xuất làm 2027-2032, sớm 3 năm so với mục tiêu 2035.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/metro-so-4-204-nghin-ty-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Trần Quyết Chiến thắng ngược 35-33 ngày ra quân</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/mazda-cx5-the-he-moi-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Dừa Việt nắm 15% nước dừa toàn cầu, sắp có nhà máy 1.700 tỷ</title>
-<link>https://viettuongtac.cloud/dua-viet-nam-15-phan-tram-the-gioi.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/dua-viet-nam-15-phan-tram-the-gioi.html</guid>
-<description>Betrimex chiếm khoảng 15% thị phần xuất khẩu nước dừa toàn cầu năm 2025, nay đầu tư nhà máy 1.700 tỷ đồng ở Vĩnh Long để vươn lên số 1 thế giới.</description>
-<category>📰 Tin tức</category>
-<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/dua-viet-nam-15-phan-tram-the-gioi-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
