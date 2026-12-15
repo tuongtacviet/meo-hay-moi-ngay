@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 15:34:10 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 16:02:48 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không phải tài sản của cha mẹ</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Dune 3 chưa chiếu sớm đã top 1 phòng vé Việt</title>
+<link>https://viettuongtac.cloud/dune-3-top-1-phong-ve.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/dune-3-top-1-phong-ve.html</guid>
+<description>Sáng 15/12, Dune 3 dẫn đầu phòng vé Việt với hơn 1,2 tỷ đồng dù suất chiếu sớm 18h mới bắt đầu, bỏ xa phim đứng thứ hai hơn 300 triệu.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/dune-3-top-1-phong-ve-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Nga-Ukraine ngừng bắn 3 đợt dịp Giáng sinh, Năm mới</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/dong-dat-cam-tuc-58-do-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Hà Nội xén vỉa hè 7 tuyến phố, mở rộng lòng đường</title>
-<link>https://viettuongtac.cloud/ha-noi-xen-via-he-7-tuyen-pho.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/ha-noi-xen-via-he-7-tuyen-pho.html</guid>
-<description>Hà Nội đang xén vỉa hè, mở rộng lòng đường trên 7 tuyến phố phía tây để giảm ùn tắc cuối năm. Tuyến dài nhất hơn 3,1 km, có nơi mở thêm tới 7 m.</description>
-<category>📰 Tin tức</category>
-<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/ha-noi-xen-via-he-7-tuyen-pho-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
