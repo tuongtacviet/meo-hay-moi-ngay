@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 07:47:12 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 08:06:45 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Biết đủ không phải ngừng cố gắng, mà là bớt so sánh</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Hồ thủy điện thiếu 92 triệu m³ nước, lo căng điện</title>
+<link>https://viettuongtac.cloud/ho-thuy-dien-thieu-92-trieu-m3-nuoc.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/ho-thuy-dien-thieu-92-trieu-m3-nuoc.html</guid>
+<description>Hồ Đại Ninh mới tích khoảng 160/252 triệu m³, sản lượng điện tháng 12 thấp nhất gần 20 năm. Các nhà máy giảm phát để giữ nước cho mùa khô 2027.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/ho-thuy-dien-thieu-92-trieu-m3-nuoc-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Việt - Mỹ chốt đàm phán ART, thương mại 200,4 tỷ USD</title>
@@ -447,15 +456,6 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-thieu-gi-lo-ra-nay-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Nói chậm lại một chút, nhà mình yên hơn nhiều</title>
-<link>https://viettuongtac.cloud/tam-an-noi-cham-lai.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/tam-an-noi-cham-lai.html</guid>
-<description>Nhiều cuộc cãi nhau bắt đầu từ một câu nói vội. Chậm lại một nhịp, lắng nghe hết câu của người thân, lòng mình và lòng người đều nhẹ hơn.</description>
-<category>🪷 Tâm An</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/tam-an-noi-cham-lai-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
