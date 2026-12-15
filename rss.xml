@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 16:37:39 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 17:01:35 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không phải tài sản của cha mẹ</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Hà Nội chốt xong 5 cầu sông Hồng trước APEC 2027</title>
+<link>https://viettuongtac.cloud/ha-noi-5-cau-song-hong-apec-2027.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/ha-noi-5-cau-song-hong-apec-2027.html</guid>
+<description>Sáng 15/12, Hà Nội chốt hoàn thành 5 trong 7 cầu qua sông Hồng trước APEC 2027, 2 cầu còn lại xong trong 2027; cả 7 đã xong cọc trụ chính.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/ha-noi-5-cau-song-hong-apec-2027-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Lùi tăng phí 3 cao tốc, Pháp Vân giữ giá cả 2027</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/nam-bo-nang-nong-36-do-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Cháy kho sợi bông Quảng Ninh, huy động 15 xe chữa cháy</title>
-<link>https://viettuongtac.cloud/chay-kho-soi-bong-quang-ninh.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/chay-kho-soi-bong-quang-ninh.html</guid>
-<description>Rạng sáng 14/12, kho sợi bông ở Khu công nghiệp Hải Yên, Quảng Ninh bốc cháy. 15 xe chuyên dụng và 7 máy xúc được huy động, may mắn không ai bị thương.</description>
-<category>📰 Tin tức</category>
-<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/chay-kho-soi-bong-quang-ninh-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
