@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 12:32:42 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 13:04:27 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không phải tài sản của cha mẹ</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Di chúc Buffett: vợ 100 triệu USD, nhân viên cũng có phần</title>
+<link>https://viettuongtac.cloud/di-chuc-warren-buffett.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/di-chuc-warren-buffett.html</guid>
+<description>Di chúc Buffett công khai 15/12: vợ 100 triệu USD, mỗi con 20 triệu, nhân viên ít nhất 100.000 USD, hơn 153 tỷ USD cổ phiếu làm từ thiện.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/di-chuc-warren-buffett-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Tàu SE2 trả 100,9 triệu và 2 hộ chiếu bỏ quên</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/sieu-tri-nho-viet-nam-2-ky-luc-the-gioi-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Sáng 14/12: miền Bắc mưa rét, vàng SJC giữ 136 triệu</title>
-<link>https://viettuongtac.cloud/lao-cai-sang-14-12-khong-khi-lanh-vang-136.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/lao-cai-sang-14-12-khong-khi-lanh-vang-136.html</guid>
-<description>Sáng thứ Hai 14/12, không khí lạnh tăng cường khiến miền Bắc mưa rải rác, trời rét. Vàng miếng SJC lúc 4h00 giữ 132-136 triệu đồng/lượng.</description>
-<category>📰 Tin tức</category>
-<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/lao-cai-sang-14-12-khong-khi-lanh-vang-136-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
