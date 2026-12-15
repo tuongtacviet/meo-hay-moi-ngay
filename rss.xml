@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 13:32:10 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 14:04:01 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không phải tài sản của cha mẹ</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Tràng An lên trailer phim Suzy, Kim Seon Ho</title>
+<link>https://viettuongtac.cloud/trang-an-trailer-suzy-kim-seon-ho.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/trang-an-trailer-suzy-kim-seon-ho.html</guid>
+<description>Trailer Portraits of Delusion tung sáng 15/12 khiến dân mạng Việt soi ra Tràng An, Ninh Bình giữa phim Suzy và Kim Seon Ho, lên sóng 6/1/2027.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/trang-an-trailer-suzy-kim-seon-ho-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Đà Nẵng 2050: 30 đô thị, 13 dự án 136.000 tỷ</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/arsenal-thang-bournemouth-4-1-odegaard-50-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Miami: Meta AI, Trump Tower và Boeing 19,5 tỷ USD</title>
-<link>https://viettuongtac.cloud/viet-nam-hoa-ky-miami-meta-trump-tower-boeing.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/viet-nam-hoa-ky-miami-meta-trump-tower-boeing.html</guid>
-<description>Rạng sáng 14/12 ở Miami, Việt Nam và Hoa Kỳ trao loạt văn kiện: Meta hợp tác AI, Trump Tower Hà Nội, Sun PhuQuoc mua tối đa 20 Boeing 777X.</description>
-<category>📰 Tin tức</category>
-<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/viet-nam-hoa-ky-miami-meta-trump-tower-boeing-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
