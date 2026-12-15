@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 15:02:29 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 15:34:10 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không phải tài sản của cha mẹ</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Nga-Ukraine ngừng bắn 3 đợt dịp Giáng sinh, Năm mới</title>
+<link>https://viettuongtac.cloud/nga-ukraine-ngung-ban-giang-sinh.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/nga-ukraine-ngung-ban-giang-sinh.html</guid>
+<description>Ngày 15/12, Nga và Ukraine được thông báo nhất trí 3 đợt ngừng bắn cuối năm, kèm kế hoạch trao đổi 3.404 tù binh. Đây chưa phải hòa bình.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/nga-ukraine-ngung-ban-giang-sinh-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Sân bay Gia Bình có 8 tuyến sắt, 4 ga ngầm</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/ha-noi-xen-via-he-7-tuyen-pho-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Con dâu cũ tái hôn, bố mẹ chồng gả 100 mâm cỗ</title>
-<link>https://viettuongtac.cloud/con-dau-cu-tai-hon-phu-tho.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/con-dau-cu-tai-hon-phu-tho.html</guid>
-<description>Ở Phú Thọ, bố mẹ chồng cũ đứng ra gả con dâu đi bước nữa với hơn 100 mâm cỗ, tặng ô tô, xe máy và vàng. Lá thư mẹ chồng nhờ MC đọc khiến hôn trường khóc.</description>
-<category>📰 Tin tức</category>
-<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/con-dau-cu-tai-hon-phu-tho-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
