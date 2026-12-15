@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 20:03:05 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 20:32:30 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không phải tài sản của cha mẹ</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Hai chiến sĩ lao xuống hồ sâu, cứu nữ sinh lớp 8</title>
+<link>https://viettuongtac.cloud/cuu-nu-sinh-ho-tau-voi.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/cuu-nu-sinh-ho-tau-voi.html</guid>
+<description>Sáng 15/12, hai chiến sĩ công an ở Hà Tĩnh lao xuống hồ Tàu Voi cứu nữ sinh lớp 8 trượt chân. Hồ sâu hơn 5m, phụ huynh cần nhắc con điều gì?</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/cuu-nu-sinh-ho-tau-voi-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Thái Lan thu 450 baht khách nước ngoài, Việt đi sao?</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/axel-pons-di-bo-chan-tran-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Lãi suất tiết kiệm 10%, phải gửi 2.000 tỷ đồng</title>
-<link>https://viettuongtac.cloud/lai-suat-tiet-kiem-10-phan-tram.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/lai-suat-tiet-kiem-10-phan-tram.html</guid>
-<description>Ngày 14/12, lãi suất đặc biệt cao nhất chạm 10%/năm nhưng phải gửi từ 2.000 tỷ đồng; tại quầy, mức cao nhất cho người gửi thường là 6,9%/năm.</description>
-<category>📰 Tin tức</category>
-<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/lai-suat-tiet-kiem-10-phan-tram-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
