@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 14:04:01 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 14:34:16 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Con không phải tài sản của cha mẹ</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Học sinh lớp 1-12 thi robot, AI, drone toàn quốc</title>
+<link>https://viettuongtac.cloud/vsar-aimo-stem-ai-robotics-2026.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/vsar-aimo-stem-ai-robotics-2026.html</guid>
+<description>Chiều 15/12, VSAR và AIMO 2026-2027 phát động tại Bách khoa Hà Nội: học sinh lớp 1-12 thi robotics, drone, AI và Toán châu Á.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/vsar-aimo-stem-ai-robotics-2026-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Tràng An lên trailer phim Suzy, Kim Seon Ho</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/uav-viet-nam-chuoi-cung-ung-toan-cau-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Arsenal thắng 4-1, Odegaard chạm mốc 50 bàn thắng</title>
-<link>https://viettuongtac.cloud/arsenal-thang-bournemouth-4-1-odegaard-50.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/arsenal-thang-bournemouth-4-1-odegaard-50.html</guid>
-<description>Arsenal thắng Bournemouth 4-1, nới cách biệt với Man City lên 6 điểm. Odegaard lập cú đúp, bàn thứ hai là bàn thắng thứ 50 cho Pháo thủ.</description>
-<category>📰 Tin tức</category>
-<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/arsenal-thang-bournemouth-4-1-odegaard-50-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
