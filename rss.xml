@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 08:35:26 +0700</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 09:05:25 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Biết đủ không phải ngừng cố gắng, mà là bớt so sánh</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-biet-du-bot-so-sanh-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Giá xăng 17/12 dự báo giảm, diesel giảm hơn 1.000đ</title>
+<link>https://viettuongtac.cloud/gia-xang-du-bao-giam-17-12.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/gia-xang-du-bao-giam-17-12.html</guid>
+<description>Sáng 15/12, thương nhân đầu mối dự báo kỳ điều hành 17/12 giá xăng giảm khoảng 500 đồng/lít, dầu diesel giảm hơn 1.000 đồng/lít nếu không dùng quỹ bình ổn.</description>
+<category>📰 Tin tức</category>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/gia-xang-du-bao-giam-17-12-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Hull City thắng Tottenham 2-0, đội mới lên hạng vào top 6</title>
@@ -447,15 +456,6 @@
 <category>🏠 Nhà cửa &amp; Gia đình</category>
 <pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/day-con-le-phep-voi-cha-me-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Đừng coi thường ai qua vẻ bề ngoài, cái giá rất đắt</title>
-<link>https://viettuongtac.cloud/tam-an-dung-coi-thuong-ve-be-ngoai.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/tam-an-dung-coi-thuong-ve-be-ngoai.html</guid>
-<description>Áo rách chưa chắc là người kém, xe sang chưa chắc là người tử tế. Coi thường người khác qua vẻ bề ngoài, cái giá phải trả thường đến rất nhanh.</description>
-<category>🪷 Tâm An</category>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/tam-an-dung-coi-thuong-ve-be-ngoai-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
