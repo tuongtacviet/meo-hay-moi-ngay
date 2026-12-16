@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Wed, 16 Dec 2026 10:08:11 +0700</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 11:52:42 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Tám đạo lý thức tỉnh, hiểu sớm đỡ đi đường vòng</title>
@@ -33,6 +33,15 @@
 <category>💪 Sức khỏe &amp; Ăn uống</category>
 <pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/5-chi-so-suc-khoe-sau-tuoi-40-50-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Bé sơ sinh Văn Bàn được cứu, đại úy mang sữa mẹ tới</title>
+<link>https://viettuongtac.cloud/be-gai-so-sinh-van-ban-duoc-cuu-mua-lanh.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/be-gai-so-sinh-van-ban-duoc-cuu-mua-lanh.html</guid>
+<description>Bé gái 2-3 ngày tuổi trong túi xách hồng ven quốc lộ 279, Văn Bàn, được đưa đi chăm sóc kịp thời; một đại úy về nhà lấy sữa mẹ của vợ mang tới cho bé.</description>
+<category>📰 Tin tức</category>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/be-gai-so-sinh-van-ban-duoc-cuu-mua-lanh-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Xăng dầu cắt khâu trung gian, giữ giá ổn định dịp Tết</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/g20-miami-khai-mac-viet-nam-thuong-mai-ai-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>AI tấn công gần 80 cơ quan Mỹ, NASA bị lộ hộp thư</title>
-<link>https://viettuongtac.cloud/ai-tan-cong-80-co-quan-my-nasa.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/ai-tan-cong-80-co-quan-my-nasa.html</guid>
-<description>Tin tặc dùng AI khai thác lỗ hổng Microsoft IIS, xâm nhập gần 80 cơ quan Mỹ gồm NASA. Mục tiêu tiềm năng vượt 300, tốc độ tấn công nhanh gấp 100 lần.</description>
-<category>📰 Tin tức</category>
-<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/ai-tan-cong-80-co-quan-my-nasa-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
