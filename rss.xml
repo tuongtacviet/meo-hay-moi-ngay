@@ -5,8 +5,17 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Wed, 16 Dec 2026 07:09:35 +0700</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 07:40:45 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Tám đạo lý thức tỉnh, hiểu sớm đỡ đi đường vòng</title>
+<link>https://viettuongtac.cloud/tam-an-tam-dao-ly-thuc-tinh.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/tam-an-tam-dao-ly-thuc-tinh.html</guid>
+<description>Biết đủ, biết dừng, không cưỡng cầu thay đổi ai, buông điều ngoài tầm tay: tám đạo lý giúp lòng nhẹ, sống làm chủ chính mình từ hôm nay.</description>
+<category>🪷 Tâm An</category>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/tam-an-tam-dao-ly-thuc-tinh-cover.jpg" medium="image"/>
+</item>
 <item>
 <title>Về nhà rồi, để mệt mỏi lại ngoài cửa</title>
 <link>https://viettuongtac.cloud/tam-an-de-met-moi-ngoai-cua.html</link>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tay-ninh-phao-hoa-tet-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Robot CES 2027: nhìn người làm là học được động tác</title>
-<link>https://viettuongtac.cloud/robot-ces-2027-hoc-dong-tac.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/robot-ces-2027-hoc-dong-tac.html</guid>
-<description>CES 2027 đặt AI vật lý làm tâm điểm: robot Galbot ET1 học động tác chỉ bằng cách nhìn người làm, xuất xưởng robot hình người tăng gần 300%.</description>
-<category>📰 Tin tức</category>
-<pubDate>Mon, 14 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/robot-ces-2027-hoc-dong-tac-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
