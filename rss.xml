@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Thu, 17 Dec 2026 19:33:22 +0700</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 20:34:00 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Lời nói ra một lành một dữ, ông bà xưa dặn không sai</title>
@@ -24,6 +24,24 @@
 <category>🪷 Tâm An</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-lang-nghe-het-cau-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>11.627 máy chủ Việt chưa vá lỗ hổng NemesIIS 9,8/10</title>
+<link>https://viettuongtac.cloud/11627-may-chu-viet-chua-va-lo-hong-nemesiis.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/11627-may-chu-viet-chua-va-lo-hong-nemesiis.html</guid>
+<description>Chiều 17/12, Bkav cảnh báo ít nhất 11.627 máy chủ web ASP.NET ở Việt Nam chưa vá NemesIIS, lỗ hổng 9,8/10 cho phép chiếm quyền từ xa không cần đăng nhập.</description>
+<category>📰 Tin tức</category>
+<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/11627-may-chu-viet-chua-va-lo-hong-nemesiis-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Audi thử tựa đầu đọc sóng não, xe tự chỉnh đèn và ghế</title>
+<link>https://viettuongtac.cloud/audi-tua-dau-doc-song-nao-tu-chinh-den-ghe.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/audi-tua-dau-doc-song-nao-tu-chinh-den-ghe.html</guid>
+<description>Ngày 17/12, VietnamNet dẫn hồ sơ sáng chế Audi: cảm biến EEG trên tựa đầu kết hợp camera nhận biết buồn ngủ, căng thẳng để xe tự chỉnh đèn, ghế, nhạc.</description>
+<category>📰 Tin tức</category>
+<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/audi-tua-dau-doc-song-nao-tu-chinh-den-ghe-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Cột cờ Thu Lũm 54m, cờ 54m² nơi sông Đà vào đất Việt</title>
@@ -438,24 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/rua-dau-to-mai-vang-bach-ma-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Núi Bà Đen tặng 6 chỉ vàng cho khách thứ 6 triệu</title>
-<link>https://viettuongtac.cloud/nui-ba-den-khach-6-trieu-6-chi-vang.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/nui-ba-den-khach-6-trieu-6-chi-vang.html</guid>
-<description>Núi Bà Đen sắp đón khách cáp treo thứ 6 triệu năm 2026: người may mắn nhận 6 chỉ vàng 9999, kèm Countdown pháo hoa và 4 phiên Chợ Lá đổi lá lấy món ăn.</description>
-<category>📰 Tin tức</category>
-<pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/nui-ba-den-khach-6-trieu-6-chi-vang-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Nông sản Việt hướng mốc xuất khẩu 80 tỷ USD năm 2027</title>
-<link>https://viettuongtac.cloud/nong-san-viet-xuat-khau-80-ty-usd-2027.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/nong-san-viet-xuat-khau-80-ty-usd-2027.html</guid>
-<description>Chiều 16/12, Thủ tướng giao ngành nông nghiệp tăng trưởng từ 4% và xuất khẩu nông, lâm, thủy sản đạt 78–80 tỷ USD năm 2027, cao hơn mục tiêu 77,2 tỷ USD.</description>
-<category>📰 Tin tức</category>
-<pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/nong-san-viet-xuat-khau-80-ty-usd-2027-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>

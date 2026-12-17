@@ -4014,6 +4014,24 @@
   "local": "assets/bai/cot-co-thu-lum-54m-song-da-lai-chau-cover.jpg"
  },
  {
+  "title": "Audi thử tựa đầu đọc sóng não, xe tự chỉnh đèn và ghế",
+  "desc": "Ngày 17/12, VietnamNet dẫn hồ sơ sáng chế Audi: cảm biến EEG trên tựa đầu kết hợp camera nhận biết buồn ngủ, căng thẳng để xe tự chỉnh đèn, ghế, nhạc.",
+  "date": "17/12/2026",
+  "cat": "📰 Tin tức",
+  "link": "audi-tua-dau-doc-song-nao-tu-chinh-den-ghe.html",
+  "img": "assets/bai/audi-tua-dau-doc-song-nao-tu-chinh-den-ghe-cover.jpg",
+  "local": "assets/bai/audi-tua-dau-doc-song-nao-tu-chinh-den-ghe-cover.jpg"
+ },
+ {
+  "title": "11.627 máy chủ Việt chưa vá lỗ hổng NemesIIS 9,8/10",
+  "desc": "Chiều 17/12, Bkav cảnh báo ít nhất 11.627 máy chủ web ASP.NET ở Việt Nam chưa vá NemesIIS, lỗ hổng 9,8/10 cho phép chiếm quyền từ xa không cần đăng nhập.",
+  "date": "17/12/2026",
+  "cat": "📰 Tin tức",
+  "link": "11627-may-chu-viet-chua-va-lo-hong-nemesiis.html",
+  "img": "assets/bai/11627-may-chu-viet-chua-va-lo-hong-nemesiis-cover.jpg",
+  "local": "assets/bai/11627-may-chu-viet-chua-va-lo-hong-nemesiis-cover.jpg"
+ },
+ {
   "title": "Giấm lau mặt bếp đá marble làm mờ đá",
   "desc": "Giấm lau mặt bếp đá marble làm mờ đá vì axit ăn mòn bề mặt: cách lau đúng bằng nước ấm, xà phòng trung tính, xử lý vết đổ axit và vết mờ đã có.",
   "date": "09/12/2026",
