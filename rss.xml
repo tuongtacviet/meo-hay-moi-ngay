@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Thu, 17 Dec 2026 21:05:12 +0700</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:35:07 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Lời nói ra một lành một dữ, ông bà xưa dặn không sai</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-lang-nghe-het-cau-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Cụ ông 86, cụ bà 88 ở Đà Nẵng đi đăng ký kết hôn</title>
+<link>https://viettuongtac.cloud/cu-ong-86-cu-ba-88-dang-ky-ket-hon-da-nang.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/cu-ong-86-cu-ba-88-dang-ky-ket-hon-da-nang.html</guid>
+<description>Chung sống nhiều năm, có con chung, cụ ông 86 tuổi và cụ bà 88 tuổi ở Duy Nghĩa, Đà Nẵng vừa hoàn tất đăng ký kết hôn sau gần một tuần làm hồ sơ.</description>
+<category>📰 Tin tức</category>
+<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/cu-ong-86-cu-ba-88-dang-ky-ket-hon-da-nang-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Huế có nhà máy pin 130 triệu USD, công nghệ BYD</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/chuong-trinh-pho-thong-giam-tai-10-4-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Việt Nam–Mỹ chốt đàm phán ART, thuế kỳ vọng 20%</title>
-<link>https://viettuongtac.cloud/viet-nam-my-chot-dam-phan-art-thue-20.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/viet-nam-my-chot-dam-phan-art-thue-20.html</guid>
-<description>Rạng sáng 16/12, lãnh đạo Việt Nam và Mỹ nhất trí sớm ký ART. Thuế chính thức chưa công bố, nhưng kịch bản 20% thay vì 35% đang được kỳ vọng.</description>
-<category>📰 Tin tức</category>
-<pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/viet-nam-my-chot-dam-phan-art-thue-20-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
