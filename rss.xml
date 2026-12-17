@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Thu, 17 Dec 2026 23:32:12 +0700</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 00:02:31 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Lời nói ra một lành một dữ, ông bà xưa dặn không sai</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-lang-nghe-het-cau-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>TP.HCM nhất toàn đoàn sau 24 năm, 554 huy chương</title>
+<link>https://viettuongtac.cloud/tphcm-nhat-toan-doan-24-nam-554-huy-chuong.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/tphcm-nhat-toan-doan-24-nam-554-huy-chuong.html</guid>
+<description>Tối 17/12, TP.HCM vinh danh đoàn thể thao giành 554 huy chương, trong đó 197 huy chương vàng, trở lại ngôi nhất toàn đoàn sau 24 năm chờ đợi.</description>
+<category>📰 Tin tức</category>
+<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/tphcm-nhat-toan-doan-24-nam-554-huy-chuong-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Đồng Tháp làm đại lộ 10 làn, rộng 100 m, 12.764 tỷ</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/chay-tieu-canh-giang-sinh-diamond-plaza-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Nhà thờ Tân Định 150 tuổi, biển người xem 3D Mapping</title>
-<link>https://viettuongtac.cloud/nha-tho-tan-dinh-150-tuoi-bien-nguoi-3d-mapping.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/nha-tho-tan-dinh-150-tuoi-bien-nguoi-3d-mapping.html</guid>
-<description>Tối 16/12, hàng nghìn người chen kín trước nhà thờ Tân Định xem 3D Mapping và pháo hoa mừng ngôi nhà thờ hồng tròn 150 tuổi.</description>
-<category>📰 Tin tức</category>
-<pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/nha-tho-tan-dinh-150-tuoi-bien-nguoi-3d-mapping-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
