@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Thu, 17 Dec 2026 22:03:09 +0700</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 22:33:29 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Lời nói ra một lành một dữ, ông bà xưa dặn không sai</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-lang-nghe-het-cau-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Chung cư Hà Nội giảm 13%, người mua vẫn đứng ngoài</title>
+<link>https://viettuongtac.cloud/chung-cu-ha-noi-giam-13-phan-tram-nguoi-mua-dung-ngoai.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/chung-cu-ha-noi-giam-13-phan-tram-nguoi-mua-dung-ngoai.html</guid>
+<description>Chung cư thứ cấp Hà Nội còn khoảng 83 triệu đồng/m², thấp hơn đỉnh khoảng 13%, nhưng lãi vay thả nổi 12–16% khiến nhiều người vẫn chưa dám xuống tiền.</description>
+<category>📰 Tin tức</category>
+<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/chung-cu-ha-noi-giam-13-phan-tram-nguoi-mua-dung-ngoai-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Ngọc Mỹ chạm bóng đầu đã giật gót, Ninh Bình thắng 1-0</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/diem-cong-tuyen-sinh-dai-hoc-2027-giam-0-5-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Nhà cổ Hà Nội thành điểm chụp Tết, chủ nhà kêu cứu</title>
-<link>https://viettuongtac.cloud/nha-co-ha-noi-diem-chup-tet-chu-nha-keu-cuu.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/nha-co-ha-noi-diem-chup-tet-chu-nha-keu-cuu.html</guid>
-<description>Hai căn nhà cổ ở Hà Nội thành điểm chụp áo dài Tết, ê-kíp và xe cộ chắn kín cửa khiến gia chủ phải lên tiếng xin lại sự yên tĩnh.</description>
-<category>📰 Tin tức</category>
-<pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/nha-co-ha-noi-diem-chup-tet-chu-nha-keu-cuu-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
