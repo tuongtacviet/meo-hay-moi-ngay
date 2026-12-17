@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Thu, 17 Dec 2026 22:33:29 +0700</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 23:04:14 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Lời nói ra một lành một dữ, ông bà xưa dặn không sai</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-lang-nghe-het-cau-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Đình Bắc ghi bàn phút 85, CAHN thắng Hải Phòng 3-1</title>
+<link>https://viettuongtac.cloud/dinh-bac-ghi-ban-phut-85-cahn-thang-hai-phong-3-1.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/dinh-bac-ghi-ban-phut-85-cahn-thang-hai-phong-3-1.html</guid>
+<description>Đúng 1 tháng sau chấn thương ở tuyển Việt Nam, Đình Bắc vào sân hiệp hai và ghi bàn phút 85, giúp Công An Hà Nội thắng Hải Phòng 3-1 tối 17/12.</description>
+<category>📰 Tin tức</category>
+<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/dinh-bac-ghi-ban-phut-85-cahn-thang-hai-phong-3-1-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Chung cư Hà Nội giảm 13%, người mua vẫn đứng ngoài</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/van-toan-thu-ao-cuoi-an-hoi-17-12-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Điểm cộng đại học 2027 giảm từ 3 xuống còn 0,5</title>
-<link>https://viettuongtac.cloud/diem-cong-tuyen-sinh-dai-hoc-2027-giam-0-5.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/diem-cong-tuyen-sinh-dai-hoc-2027-giam-0-5.html</guid>
-<description>Từ 2027 điểm cộng xét tuyển đại học tối đa chỉ còn 0,5 trên thang 30, thay vì 3 điểm như năm 2026, và sẽ bỏ hẳn từ năm 2028.</description>
-<category>📰 Tin tức</category>
-<pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/diem-cong-tuyen-sinh-dai-hoc-2027-giam-0-5-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
