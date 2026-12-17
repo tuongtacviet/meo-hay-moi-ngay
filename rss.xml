@@ -5,8 +5,17 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Thu, 17 Dec 2026 02:02:46 +0700</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 03:33:15 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>PSG thắng 2-0, vô địch Intercontinental Cup lần 2</title>
+<link>https://viettuongtac.cloud/psg-thang-2-0-vo-dich-intercontinental-cup.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/psg-thang-2-0-vo-dich-intercontinental-cup.html</guid>
+<description>Rạng sáng 17/12 giờ Việt Nam, PSG thắng Mamelodi Sundowns 2-0 ở Doha, bảo vệ cúp Intercontinental và giành danh hiệu thứ 5 trong năm 2026.</description>
+<category>📰 Tin tức</category>
+<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/psg-thang-2-0-vo-dich-intercontinental-cup-cover.jpg" medium="image"/>
+</item>
 <item>
 <title>Vàng thế giới giảm 90 USD, SJC vẫn 135,5 triệu</title>
 <link>https://viettuongtac.cloud/vang-the-gioi-giam-90-usd-dem-17-12.html</link>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/thai-lan-phi-nhap-canh-450-baht-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Mẹ giấu cả đời nuôi 3 con học thạc sĩ, tiến sĩ</title>
-<link>https://viettuongtac.cloud/me-giau-ca-doi-nuoi-3-con-thac-si-tien-si.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/me-giau-ca-doi-nuoi-3-con-thac-si-tien-si.html</guid>
-<description>Người mẹ 53 tuổi giấu công việc đầy rủi ro để nuôi ba con gái học cao. Căn nhà dưỡng già đã sẵn, chỉ tiếc các con chưa kịp đưa mẹ về nghỉ ngơi.</description>
-<category>📰 Tin tức</category>
-<pubDate>Tue, 15 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/me-giau-ca-doi-nuoi-3-con-thac-si-tien-si-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
