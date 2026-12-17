@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Thu, 17 Dec 2026 23:04:14 +0700</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 23:32:12 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Lời nói ra một lành một dữ, ông bà xưa dặn không sai</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-lang-nghe-het-cau-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Đồng Tháp làm đại lộ 10 làn, rộng 100 m, 12.764 tỷ</title>
+<link>https://viettuongtac.cloud/dai-lo-hung-vuong-dong-thap-10-lan-12764-ty.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/dai-lo-hung-vuong-dong-thap-10-lan-12764-ty.html</guid>
+<description>Đại lộ Hùng Vương dài 9,2 km nối trung tâm Mỹ Tho với cao tốc TP.HCM - Trung Lương, rộng tới 100 m, 10 làn xe, vốn hơn 12.764 tỷ đồng, khởi công năm 2027.</description>
+<category>📰 Tin tức</category>
+<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/dai-lo-hung-vuong-dong-thap-10-lan-12764-ty-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Đình Bắc ghi bàn phút 85, CAHN thắng Hải Phòng 3-1</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/nha-tho-tan-dinh-150-tuoi-bien-nguoi-3d-mapping-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Văn Toàn thử áo dài trắng kem, mai ăn hỏi ở Cần Đước</title>
-<link>https://viettuongtac.cloud/van-toan-thu-ao-cuoi-an-hoi-17-12.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/van-toan-thu-ao-cuoi-an-hoi-17-12.html</guid>
-<description>Tối 16/12, Văn Toàn thử áo dài trắng kem ở TP.HCM trước lễ ăn hỏi dự kiến sáng 17/12 tại Cần Đước, khép lại những lần làm phụ rể.</description>
-<category>📰 Tin tức</category>
-<pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/van-toan-thu-ao-cuoi-an-hoi-17-12-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
