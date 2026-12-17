@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Thu, 17 Dec 2026 20:34:00 +0700</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:05:12 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Lời nói ra một lành một dữ, ông bà xưa dặn không sai</title>
@@ -24,6 +24,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-lang-nghe-het-cau-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Huế có nhà máy pin 130 triệu USD, công nghệ BYD</title>
+<link>https://viettuongtac.cloud/hue-nha-may-pin-130-trieu-usd-cong-nghe-byd.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/hue-nha-may-pin-130-trieu-usd-cong-nghe-byd.html</guid>
+<description>Sáng 17/12, nhà máy pin 130 triệu USD ở Huế vận hành sau 11 tháng, công suất đầu 3 GWh/năm, dùng công nghệ BYD lần đầu chuyển ra ngoài Trung Quốc.</description>
+<category>📰 Tin tức</category>
+<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/hue-nha-may-pin-130-trieu-usd-cong-nghe-byd-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>11.627 máy chủ Việt chưa vá lỗ hổng NemesIIS 9,8/10</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/viet-nam-my-chot-dam-phan-art-thue-20-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Rùa đầu to mai vàng 5cm xuất hiện ở Bạch Mã</title>
-<link>https://viettuongtac.cloud/rua-dau-to-mai-vang-bach-ma.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/rua-dau-to-mai-vang-bach-ma.html</guid>
-<description>Một chú rùa đầu to còn non, mai vàng đốm đen dài khoảng 5cm, vừa được ghi nhận bên suối rừng Bạch Mã — loài cực kỳ nguy cấp, vị trí được giữ kín để bảo vệ.</description>
-<category>📰 Tin tức</category>
-<pubDate>Wed, 16 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/rua-dau-to-mai-vang-bach-ma-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
