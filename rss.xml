@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Fri, 18 Dec 2026 15:04:37 +0700</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 15:35:09 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Chăm một chậu cây, học kiên nhẫn với chính mình</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-cham-chau-cay-hoc-kien-nhan-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Chiều 18/12: vàng SJC lấy lại 136 triệu/lượng</title>
+<link>https://viettuongtac.cloud/gia-vang-chieu-18-12-sjc-lay-lai-136-trieu.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/gia-vang-chieu-18-12-sjc-lay-lai-136-trieu.html</guid>
+<description>Chiều 18/12, vàng miếng SJC lên 132–136 triệu đồng/lượng, tăng 500.000 đồng so với sáng; nhẫn PNJ tăng tới 1,5 triệu, vàng thế giới lại giảm.</description>
+<category>📰 Tin tức</category>
+<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/gia-vang-chieu-18-12-sjc-lay-lai-136-trieu-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>10 triệu lao động sẽ học AI cơ bản đến 2030</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/samsung-viet-nam-tang-hai-con-so-von-24-ty-usd-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Apple có thể ra 6 mẫu iPhone trong năm 2027</title>
-<link>https://viettuongtac.cloud/apple-co-the-ra-6-mau-iphone-trong-nam-2027.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/apple-co-the-ra-6-mau-iphone-trong-nam-2027.html</guid>
-<description>Tin đăng 17/12: Apple có thể ra tới 6 mẫu iPhone năm 2027, từ iPhone 18, Air 2 tới iPhone 20 Pro kính cong 4 cạnh. Ai định đổi máy nên chờ hay mua ngay?</description>
-<category>📰 Tin tức</category>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/apple-co-the-ra-6-mau-iphone-trong-nam-2027-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
