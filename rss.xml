@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Fri, 18 Dec 2026 21:02:45 +0700</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 21:33:56 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Chăm một chậu cây, học kiên nhẫn với chính mình</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-cham-chau-cay-hoc-kien-nhan-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Thất lạc 7 năm, cậu bé vượt 1.000 km về với mẹ</title>
+<link>https://viettuongtac.cloud/cau-be-that-lac-7-nam-vuot-1000km-ve-voi-me.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/cau-be-that-lac-7-nam-vuot-1000km-ve-voi-me.html</guid>
+<description>Sau 7 năm lưu lạc ở Quảng Ngãi, cậu bé 14 tuổi được đưa vượt hơn 1.000 km về Thái Nguyên đoàn tụ mẹ ruột ngày 18/12.</description>
+<category>📰 Tin tức</category>
+<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/cau-be-that-lac-7-nam-vuot-1000km-ve-voi-me-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Nhật Bản chi 411 tỷ USD quốc phòng trong 5 năm</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/cot-co-thu-lum-54m-song-da-lai-chau-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Yết Kiêu YK-15C: ngầm 145 kg mang 35 kg thuốc nổ</title>
-<link>https://viettuongtac.cloud/yet-kieu-yk-15c-phuong-tien-ngam-145kg.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/yet-kieu-yk-15c-phuong-tien-ngam-145kg.html</guid>
-<description>Ngày 17/12, VnExpress giới thiệu YK-15C do kỹ sư Việt Nam chế tạo: nặng 145 kg, dài 3,4 m, mang 35 kg thuốc nổ, lặn sâu 20 m, đi xa tối đa 15 km.</description>
-<category>📰 Tin tức</category>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/yet-kieu-yk-15c-phuong-tien-ngam-145kg-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
