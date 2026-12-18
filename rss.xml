@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Fri, 18 Dec 2026 23:05:56 +0700</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 23:36:07 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Chăm một chậu cây, học kiên nhẫn với chính mình</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-cham-chau-cay-hoc-kien-nhan-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>1.808 sinh viên sư phạm phải trả lại 80,7 tỷ đồng</title>
+<link>https://viettuongtac.cloud/1808-sinh-vien-su-pham-tra-lai-80-7-ty.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/1808-sinh-vien-su-pham-tra-lai-80-7-ty.html</guid>
+<description>1.808 sinh viên sư phạm thuộc diện trả lại khoảng 80,7 tỷ đồng học phí và sinh hoạt phí, mới thu hồi 34%. Nhận hỗ trợ rồi, vì sao vẫn phải bồi hoàn?</description>
+<category>📰 Tin tức</category>
+<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/1808-sinh-vien-su-pham-tra-lai-80-7-ty-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Động đất 7,2 rung Hokkaido, Nhật không báo sóng thần</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/cu-ong-86-cu-ba-88-dang-ky-ket-hon-da-nang-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Huế có nhà máy pin 130 triệu USD, công nghệ BYD</title>
-<link>https://viettuongtac.cloud/hue-nha-may-pin-130-trieu-usd-cong-nghe-byd.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/hue-nha-may-pin-130-trieu-usd-cong-nghe-byd.html</guid>
-<description>Sáng 17/12, nhà máy pin 130 triệu USD ở Huế vận hành sau 11 tháng, công suất đầu 3 GWh/năm, dùng công nghệ BYD lần đầu chuyển ra ngoài Trung Quốc.</description>
-<category>📰 Tin tức</category>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/hue-nha-may-pin-130-trieu-usd-cong-nghe-byd-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
