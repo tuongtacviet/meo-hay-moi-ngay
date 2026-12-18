@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Fri, 18 Dec 2026 17:56:48 +0700</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 18:13:47 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Chăm một chậu cây, học kiên nhẫn với chính mình</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-cham-chau-cay-hoc-kien-nhan-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Môn Văn giữ 6 tác phẩm, cho dùng AI từ lớp 9</title>
+<link>https://viettuongtac.cloud/mon-van-giu-6-tac-pham-cho-dung-ai-tu-lop-9.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/mon-van-giu-6-tac-pham-cho-dung-ai-tu-lop-9.html</guid>
+<description>Dự thảo môn Ngữ văn giữ 6 tác phẩm bắt buộc, giảm 185 văn bản đọc thêm và cho học sinh lớp 9 dùng AI khi giáo viên cho phép, phải nêu rõ phần AI gợi ý.</description>
+<category>📰 Tin tức</category>
+<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/mon-van-giu-6-tac-pham-cho-dung-ai-tu-lop-9-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>VN-Index giảm phiên thứ 4, khối ngoại mua ròng 143 tỷ</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/hoc-sinh-tphcm-nghi-tet-2027-10-ngay-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Xăng giảm 689 đồng, diesel giảm 1.617 đồng từ 15h</title>
-<link>https://viettuongtac.cloud/gia-xang-giam-689-dong-diesel-giam-1617-17-12.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/gia-xang-giam-689-dong-diesel-giam-1617-17-12.html</guid>
-<description>Từ 15h 17/12, xăng E10 RON95-III còn 18.044 đồng/lít, E5 RON92 còn 17.342 đồng, dầu diesel giảm mạnh 1.617 đồng xuống 22.188 đồng/lít.</description>
-<category>📰 Tin tức</category>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/gia-xang-giam-689-dong-diesel-giam-1617-17-12-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
