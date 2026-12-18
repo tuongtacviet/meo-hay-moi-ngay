@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Fri, 18 Dec 2026 20:34:59 +0700</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 21:02:45 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Chăm một chậu cây, học kiên nhẫn với chính mình</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-cham-chau-cay-hoc-kien-nhan-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Nhật Bản chi 411 tỷ USD quốc phòng trong 5 năm</title>
+<link>https://viettuongtac.cloud/nhat-ban-chi-411-ty-usd-quoc-phong-5-nam.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/nhat-ban-chi-411-ty-usd-quoc-phong-5-nam.html</guid>
+<description>Chiều 18/12, Nhật Bản thông qua kế hoạch chi 66.300 tỷ yen, hơn 411 tỷ USD cho quốc phòng 5 năm tới, gấp 1,5 lần kế hoạch cũ, dồn vào drone và AI.</description>
+<category>📰 Tin tức</category>
+<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/nhat-ban-chi-411-ty-usd-quoc-phong-5-nam-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Cao Bằng mở lối thông quan, xe mía đầu tiên qua biên</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/yet-kieu-yk-15c-phuong-tien-ngam-145kg-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Long Thành 2.250ha, tháp 102 tầng, 280.000 dân</title>
-<link>https://viettuongtac.cloud/khu-do-thi-long-thanh-2250-ha-thap-102-tang.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/khu-do-thi-long-thanh-2250-ha-thap-102-tang.html</guid>
-<description>Khu đô thị hỗn hợp Long Thành gần 2.250ha dự kiến đón 280.000 dân vào 2050, có tháp biểu tượng 102 tầng, metro và hơn 6,7km mặt sông Đồng Nai.</description>
-<category>📰 Tin tức</category>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/khu-do-thi-long-thanh-2250-ha-thap-102-tang-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
