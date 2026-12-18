@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Fri, 18 Dec 2026 17:04:27 +0700</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 17:21:48 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Chăm một chậu cây, học kiên nhẫn với chính mình</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-cham-chau-cay-hoc-kien-nhan-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Cốc Cốc về sở hữu Việt Nam sau 11 năm, chung nhà VETC</title>
+<link>https://viettuongtac.cloud/coc-coc-ve-so-huu-viet-nam-sau-11-nam-tasco.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/coc-coc-ve-so-huu-viet-nam-sau-11-nam-tasco.html</guid>
+<description>Tasco qua Lotus Digital Platform nắm 100% vốn Cốc Cốc và VTII ngày 18/12: trình duyệt 30 triệu người dùng về chung nhà với VETC, dịch vụ giữ nguyên.</description>
+<category>📰 Tin tức</category>
+<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/coc-coc-ve-so-huu-viet-nam-sau-11-nam-tasco-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Ga Hà Nội vẫn đón khách, bỏ ga tạm Phú Xuyên</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/hd-securities-ipo-ky-luc-5-nam-16078-ty-dong-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Văn Toàn ăn hỏi Khánh Linh, Tiến Linh bê tráp gây sốt</title>
-<link>https://viettuongtac.cloud/van-toan-an-hoi-khanh-linh-tien-linh-be-trap.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/van-toan-an-hoi-khanh-linh-tien-linh-be-trap.html</guid>
-<description>Sáng 17/12, Văn Toàn làm lễ ăn hỏi với Hoàng Khánh Linh tại Cần Đước, Tây Ninh. Tiến Linh bê tráp, Hòa Minzy đến chúc phúc, sính lễ có cả đồ công nghệ.</description>
-<category>📰 Tin tức</category>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/van-toan-an-hoi-khanh-linh-tien-linh-be-trap-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
