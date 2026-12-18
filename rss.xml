@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Fri, 18 Dec 2026 08:03:34 +0700</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 08:27:58 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Chăm một chậu cây, học kiên nhẫn với chính mình</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-cham-chau-cay-hoc-kien-nhan-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Hứa Minh Đạt, Quách Ngọc Tuyên, Hiếu Hiền bị bắt</title>
+<link>https://viettuongtac.cloud/hua-minh-dat-quach-ngoc-tuyen-hieu-hien-bi-bat-phim-ban-va-be.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/hua-minh-dat-quach-ngoc-tuyen-hieu-hien-bi-bat-phim-ban-va-be.html</guid>
+<description>Ba diễn viên cùng 5 người bị khởi tố, bắt tạm giam vì phim ca nhạc Bạn và Bè nhiều cảnh bạo lực. Vụ việc nói lên ranh giới nào khi làm nội dung mạng?</description>
+<category>📰 Tin tức</category>
+<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/hua-minh-dat-quach-ngoc-tuyen-hieu-hien-bi-bat-phim-ban-va-be-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Ăn trưa mẫu giáo tăng lên 360.000 đồng/tháng</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/ronaldo-cu-dup-al-nassr-991-ban-thang-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Sáng 17/12: Lào Cai 16–20 độ, vàng 135,5, xăng chờ giảm</title>
-<link>https://viettuongtac.cloud/lao-cai-sang-17-12-ret-am-vang-135-5-xang-cho-giam.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/lao-cai-sang-17-12-ret-am-vang-135-5-xang-cho-giam.html</guid>
-<description>Sáng 17/12 Lào Cai nhiều mây 16–20 độ C, ẩm 99%. Vàng SJC giữ 131,5–135,5 triệu/lượng; chiều nay xăng dầu dự báo giảm 600–1.600 đồng/lít.</description>
-<category>📰 Tin tức</category>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/lao-cai-sang-17-12-ret-am-vang-135-5-xang-cho-giam-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
