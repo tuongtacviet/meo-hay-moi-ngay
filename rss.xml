@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Fri, 18 Dec 2026 23:36:07 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:04:46 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Chăm một chậu cây, học kiên nhẫn với chính mình</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-cham-chau-cay-hoc-kien-nhan-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Sân bay Long Thành lùi khai thác tới tháng 10/2027</title>
+<link>https://viettuongtac.cloud/san-bay-long-thanh-lui-khai-thac-thang-10-2027.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/san-bay-long-thanh-lui-khai-thac-thang-10-2027.html</guid>
+<description>Sân bay Long Thành được đề xuất lùi khai thác thương mại từ 24/12/2026 sang tháng 10/2027. Vì sao phải chờ thêm gần một năm nữa?</description>
+<category>📰 Tin tức</category>
+<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/san-bay-long-thanh-lui-khai-thac-thang-10-2027-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>1.808 sinh viên sư phạm phải trả lại 80,7 tỷ đồng</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/ngoc-my-cham-bong-dau-giat-got-ninh-binh-thang-ha-tinh-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Cụ ông 86, cụ bà 88 ở Đà Nẵng đi đăng ký kết hôn</title>
-<link>https://viettuongtac.cloud/cu-ong-86-cu-ba-88-dang-ky-ket-hon-da-nang.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/cu-ong-86-cu-ba-88-dang-ky-ket-hon-da-nang.html</guid>
-<description>Chung sống nhiều năm, có con chung, cụ ông 86 tuổi và cụ bà 88 tuổi ở Duy Nghĩa, Đà Nẵng vừa hoàn tất đăng ký kết hôn sau gần một tuần làm hồ sơ.</description>
-<category>📰 Tin tức</category>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/cu-ong-86-cu-ba-88-dang-ky-ket-hon-da-nang-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
