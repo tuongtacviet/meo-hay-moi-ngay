@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Fri, 18 Dec 2026 11:31:06 +0700</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 12:07:28 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Chăm một chậu cây, học kiên nhẫn với chính mình</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-cham-chau-cay-hoc-kien-nhan-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Việt Nam lần đầu vượt mốc 1.000 tỷ USD thương mại</title>
+<link>https://viettuongtac.cloud/xuat-nhap-khau-viet-nam-vuot-1000-ty-usd.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/xuat-nhap-khau-viet-nam-vuot-1000-ty-usd.html</guid>
+<description>Xuất nhập khẩu Việt Nam lần đầu vượt 1.000 tỷ USD, 11 tháng đạt 1.137,2 tỷ. Con số này nói gì về việc làm, giá cả và doanh nghiệp nhỏ?</description>
+<category>📰 Tin tức</category>
+<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/xuat-nhap-khau-viet-nam-vuot-1000-ty-usd-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Vietravel Airlines đổi tên thành Phượng Hoàng Việt</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/lao-cai-220-ty-duong-cam-nhan-ham-yen-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Cổ phiếu ngân hàng sang tay nghìn tỷ: tiền ở đâu?</title>
-<link>https://viettuongtac.cloud/co-phieu-ngan-hang-sang-tay-nghin-ty-stb-msb-lpb.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/co-phieu-ngan-hang-sang-tay-nghin-ty-stb-msb-lpb.html</guid>
-<description>Sáng 17/12, STB, MSB, LPB gây chú ý khi hàng nghìn tỷ đồng cổ phiếu ngân hàng sang tay qua thỏa thuận, riêng LPB hơn 42.000 tỷ từ tháng 7.</description>
-<category>📰 Tin tức</category>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/co-phieu-ngan-hang-sang-tay-nghin-ty-stb-msb-lpb-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
