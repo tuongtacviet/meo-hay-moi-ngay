@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Fri, 18 Dec 2026 10:05:45 +0700</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 10:33:13 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Chăm một chậu cây, học kiên nhẫn với chính mình</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-cham-chau-cay-hoc-kien-nhan-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Noo Phước Thịnh tung MV 0h đúng sinh nhật, không teaser</title>
+<link>https://viettuongtac.cloud/noo-phuoc-thinh-tung-mv-mo-kim-day-be-sinh-nhat.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/noo-phuoc-thinh-tung-mv-mo-kim-day-be-sinh-nhat.html</guid>
+<description>Đúng 0h 18/12, Noo Phước Thịnh bất ngờ ra MV ballad Mò Kim Đáy Bể nhân sinh nhật, không teaser. Vì sao cách ra mắt này lại gây chú ý?</description>
+<category>📰 Tin tức</category>
+<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/noo-phuoc-thinh-tung-mv-mo-kim-day-be-sinh-nhat-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Iran đánh 8 tàu dầu, Brent vọt lên 89,66 USD</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/hyundai-santa-fe-2027-hybrid-242-ma-luc-erev-966km-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>TSMC chi 22,6 tỷ USD xây nhà máy chip 2nm ở Texas</title>
-<link>https://viettuongtac.cloud/tsmc-22-6-ty-usd-nha-may-chip-2nm-texas.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/tsmc-22-6-ty-usd-nha-may-chip-2nm-texas.html</guid>
-<description>Ngày 17/12, TSMC chính thức công bố nhà máy chip 2nm ở hạt Brazos, Texas, vốn khoảng 22,6 tỷ USD, hơn 2.000 việc làm công nghệ cao.</description>
-<category>📰 Tin tức</category>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/tsmc-22-6-ty-usd-nha-may-chip-2nm-texas-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
