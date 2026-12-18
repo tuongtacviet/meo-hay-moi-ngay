@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Fri, 18 Dec 2026 19:34:04 +0700</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 20:05:15 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Chăm một chậu cây, học kiên nhẫn với chính mình</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-cham-chau-cay-hoc-kien-nhan-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Cháy kho phế liệu Hưng Yên, khói đen cao hàng chục mét</title>
+<link>https://viettuongtac.cloud/chay-kho-phe-lieu-hung-yen-khoi-den-hang-chuc-met.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/chay-kho-phe-lieu-hung-yen-khoi-den-hang-chuc-met.html</guid>
+<description>Kho phế liệu ở Khu công nghiệp Phúc Khánh cháy chiều 18/12, khói đen cao hàng chục mét, khống chế lúc 16h30, không thiệt hại về người.</description>
+<category>📰 Tin tức</category>
+<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/chay-kho-phe-lieu-hung-yen-khoi-den-hang-chuc-met-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Cầu Crimea bị tập kích, tàu chậm hơn 3,5 giờ</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/viet-nam-gdp-10-phan-tram-2027-apec-kpi-can-bo-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Mỹ cấm xe Trung Quốc tới 2042, còn chờ Hạ viện</title>
-<link>https://viettuongtac.cloud/my-cam-xe-trung-quoc-den-2042.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/my-cam-xe-trung-quoc-den-2042.html</guid>
-<description>Thượng viện Mỹ nhất trí cấm nhập, sản xuất và bán ô tô liên hệ Trung Quốc ít nhất tới 2042; bản sửa đổi còn chờ Hạ viện bỏ phiếu lại và Tổng thống ký.</description>
-<category>📰 Tin tức</category>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/my-cam-xe-trung-quoc-den-2042-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
