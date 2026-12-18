@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Fri, 18 Dec 2026 20:05:15 +0700</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 20:34:59 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Chăm một chậu cây, học kiên nhẫn với chính mình</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-cham-chau-cay-hoc-kien-nhan-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Cao Bằng mở lối thông quan, xe mía đầu tiên qua biên</title>
+<link>https://viettuongtac.cloud/cao-bang-thong-quan-ban-khoong-xe-mia-dau-tien.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/cao-bang-thong-quan-ban-khoong-xe-mia-dau-tien.html</guid>
+<description>Sáng 18/12, lối thông quan Bản Khoòng - Nham Ứng ở Cao Bằng chính thức vận hành, 12 xe hai nước qua lại, chuyến mía đầu tiên xuất sang Trung Quốc.</description>
+<category>📰 Tin tức</category>
+<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/cao-bang-thong-quan-ban-khoong-xe-mia-dau-tien-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Cháy kho phế liệu Hưng Yên, khói đen cao hàng chục mét</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/khu-do-thi-long-thanh-2250-ha-thap-102-tang-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Việt Nam nhắm GDP 10% năm 2027, đăng cai APEC</title>
-<link>https://viettuongtac.cloud/viet-nam-gdp-10-phan-tram-2027-apec-kpi-can-bo.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/viet-nam-gdp-10-phan-tram-2027-apec-kpi-can-bo.html</guid>
-<description>Năm 2027 Việt Nam phấn đấu GDP tăng từ 10%, đăng cai APEC và đánh giá KPI tới từng cán bộ từ 1/1/2027; thước đo cuối cùng là đời sống người dân.</description>
-<category>📰 Tin tức</category>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/viet-nam-gdp-10-phan-tram-2027-apec-kpi-can-bo-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
