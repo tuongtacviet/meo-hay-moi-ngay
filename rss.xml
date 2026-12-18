@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Fri, 18 Dec 2026 12:07:28 +0700</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 12:50:21 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Chăm một chậu cây, học kiên nhẫn với chính mình</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-cham-chau-cay-hoc-kien-nhan-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Vay tiêu dùng có thể lên 400 triệu, gấp 4 lần hiện nay</title>
+<link>https://viettuongtac.cloud/vay-tieu-dung-cong-ty-tai-chinh-400-trieu.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/vay-tieu-dung-cong-ty-tai-chinh-400-trieu.html</guid>
+<description>Trần vay tiêu dùng tại công ty tài chính có thể tăng từ 100 lên 400 triệu đồng một khách hàng. Ai được hưởng, và cần kiểm tra gì trước khi ký?</description>
+<category>📰 Tin tức</category>
+<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/vay-tieu-dung-cong-ty-tai-chinh-400-trieu-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Việt Nam lần đầu vượt mốc 1.000 tỷ USD thương mại</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/hon-1-trieu-giao-vien-ra-soat-xep-bac-luong-2027-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Lào Cai chi 220 tỷ nối Cảm Nhân sang Hàm Yên</title>
-<link>https://viettuongtac.cloud/lao-cai-220-ty-duong-cam-nhan-ham-yen.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/lao-cai-220-ty-duong-cam-nhan-ham-yen.html</guid>
-<description>Sáng 17/12, Lào Cai phê duyệt 220 tỷ đồng làm đường 9,97 km nối Cảm Nhân với Hàm Yên (Tuyên Quang), thực hiện 2026-2029, mặt đường thảm nhựa.</description>
-<category>📰 Tin tức</category>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/lao-cai-220-ty-duong-cam-nhan-ham-yen-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
