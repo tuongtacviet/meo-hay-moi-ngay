@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Fri, 18 Dec 2026 22:42:20 +0700</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 23:05:56 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Chăm một chậu cây, học kiên nhẫn với chính mình</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-cham-chau-cay-hoc-kien-nhan-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Động đất 7,2 rung Hokkaido, Nhật không báo sóng thần</title>
+<link>https://viettuongtac.cloud/dong-dat-7-2-hokkaido-nhat-ban-toi-18-12.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/dong-dat-7-2-hokkaido-nhat-ban-toi-18-12.html</guid>
+<description>Tối 18/12, động đất 7,2 ngoài khơi Hokkaido rung tới cấp 5 mạnh, Nhật Bản không phát cảnh báo sóng thần. Người Việt ở Nhật cần lưu ý gì đêm nay?</description>
+<category>📰 Tin tức</category>
+<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/dong-dat-7-2-hokkaido-nhat-ban-toi-18-12-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>32 nhân tài AI Việt từ Google, Nvidia về chung mạng</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/hue-nha-may-pin-130-trieu-usd-cong-nghe-byd-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>11.627 máy chủ Việt chưa vá lỗ hổng NemesIIS 9,8/10</title>
-<link>https://viettuongtac.cloud/11627-may-chu-viet-chua-va-lo-hong-nemesiis.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/11627-may-chu-viet-chua-va-lo-hong-nemesiis.html</guid>
-<description>Chiều 17/12, Bkav cảnh báo ít nhất 11.627 máy chủ web ASP.NET ở Việt Nam chưa vá NemesIIS, lỗ hổng 9,8/10 cho phép chiếm quyền từ xa không cần đăng nhập.</description>
-<category>📰 Tin tức</category>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/11627-may-chu-viet-chua-va-lo-hong-nemesiis-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
