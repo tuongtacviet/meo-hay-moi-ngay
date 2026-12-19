@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 10:36:19 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 11:12:51 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Thu Huyền bóng chuyền ăn hỏi cuối tháng 12</title>
+<link>https://viettuongtac.cloud/thu-huyen-bong-chuyen-an-hoi-cuoi-thang-12.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/thu-huyen-bong-chuyen-an-hoi-cuoi-thang-12.html</guid>
+<description>Đặng Thu Huyền vừa làm lễ dạm ngõ, chuẩn bị ăn hỏi cuối tháng 12/2026 với bạn trai đồng nghiệp Nguyễn Đăng Chí Bách, cùng sinh năm 2002.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/thu-huyen-bong-chuyen-an-hoi-cuoi-thang-12-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Thái Dương cưới Ngọc Ánh, khán giả từng tưởng diễn</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/lao-cai-sang-18-12-17-21-do-vang-135-5-chieu-mua-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Viettel gặp HAGL 19h15: chung kết ngược trụ hạng</title>
-<link>https://viettuongtac.cloud/the-cong-viettel-hagl-chung-ket-nguoc-19h15.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/the-cong-viettel-hagl-chung-ket-nguoc-19h15.html</guid>
-<description>19h15 tối 18/12 tại Hàng Đẫy, Thể Công Viettel 7 điểm tiếp HAGL 9 điểm. Hai cựu vương quyết đấu, đội thua chìm sâu vào nhóm xuống hạng.</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/the-cong-viettel-hagl-chung-ket-nguoc-19h15-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
