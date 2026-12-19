@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 11:12:51 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 11:38:38 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Gửi tiết kiệm cuối năm: nơi nào lãi 7,6%/năm?</title>
+<link>https://viettuongtac.cloud/gui-tiet-kiem-cuoi-nam-lai-7-6-phan-tram.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/gui-tiet-kiem-cuoi-nam-lai-7-6-phan-tram.html</guid>
+<description>Lãi tiết kiệm online cuối năm lên tới 7,6%/năm ở kỳ hạn 6–12 tháng, trong khi gửi tại quầy Big4 chỉ 5,4%. Gói 8,9% lại không dành cho mọi người.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/gui-tiet-kiem-cuoi-nam-lai-7-6-phan-tram-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Thu Huyền bóng chuyền ăn hỏi cuối tháng 12</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/real-madrid-thang-avila-3-1-vinicius-endrick-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Sáng 18/12: Lào Cai 17–21 độ, vàng 135,5, chiều mưa</title>
-<link>https://viettuongtac.cloud/lao-cai-sang-18-12-17-21-do-vang-135-5-chieu-mua.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/lao-cai-sang-18-12-17-21-do-vang-135-5-chieu-mua.html</guid>
-<description>Sáng 18/12 Lào Cai nhiều mây 17–21 độ C, ẩm 98%, chiều mưa rào. Vàng SJC giữ 131,5–135,5 triệu/lượng; xăng E10 còn 18.044 đồng/lít.</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/lao-cai-sang-18-12-17-21-do-vang-135-5-chieu-mua-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
