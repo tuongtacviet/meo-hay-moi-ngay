@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 16:33:55 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 17:05:51 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Tò he lên sàn số, một xã Hà Nội thu 820 tỷ online</title>
+<link>https://viettuongtac.cloud/lang-nghe-phuong-duc-len-san-so-820-ty.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/lang-nghe-phuong-duc-len-san-so-820-ty.html</guid>
+<description>Xã Phượng Dực (Hà Nội) đưa tò he, cỏ tế, hương lên TikTok Shop, livestream chốt đơn tại triển lãm. Doanh thu online năm 2026 ước đạt 820 tỷ đồng.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/lang-nghe-phuong-duc-len-san-so-820-ty-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>CA TP.HCM về sân Thống Nhất, 26/12 gặp Đồng Nai</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/sovico-solana-token-hoa-tai-san-thuc-viet-nam-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Bạn bè, nghệ sĩ tiễn biệt Hậu Hoàng</title>
-<link>https://viettuongtac.cloud/ban-be-nghe-si-tien-biet-hau-hoang.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/ban-be-nghe-si-tien-biet-hau-hoang.html</guid>
-<description>Trấn Thành, Diệu Nhi, Dương Hoàng Yến cùng nhiều nghệ sĩ tiễn biệt Hậu Hoàng. Tang lễ 19/12 tại Hà Nội, gia đình xin riêng tư, không quay chụp.</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/ban-be-nghe-si-tien-biet-hau-hoang-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
