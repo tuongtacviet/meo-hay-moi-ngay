@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 15:39:29 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 16:04:08 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,24 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Vietjet nhận 14 máy bay trong 2 tuần, có A330neo</title>
+<link>https://viettuongtac.cloud/vietjet-nhan-14-may-bay-2-tuan-a330neo.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/vietjet-nhan-14-may-bay-2-tuan-a330neo.html</guid>
+<description>Vietjet dự kiến nhận 14 máy bay mới trong 2 tuần, gồm 2 A330neo thân rộng, 6 A321neo và 6 Boeing 737-8; chiếc đầu tiên đã bay từ Pháp về Việt Nam.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/vietjet-nhan-14-may-bay-2-tuan-a330neo-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Không đội mũ lần đầu: đề xuất cảnh cáo, chưa phạt tiền</title>
+<link>https://viettuongtac.cloud/de-xuat-canh-cao-khong-doi-mu-bao-hiem-lan-dau.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/de-xuat-canh-cao-khong-doi-mu-bao-hiem-lan-dau.html</guid>
+<description>Cục CSGT đề xuất lần đầu không đội mũ bảo hiểm chỉ cảnh cáo, học và kiểm tra trực tuyến miễn phí; hiện vẫn phạt 400.000-600.000 đồng.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/de-xuat-canh-cao-khong-doi-mu-bao-hiem-lan-dau-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Hà Nội thêm 57 xe buýt điện, 6 tuyến bỏ hẳn diesel</title>
@@ -438,24 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/vay-tieu-dung-cong-ty-tai-chinh-400-trieu-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Việt Nam lần đầu vượt mốc 1.000 tỷ USD thương mại</title>
-<link>https://viettuongtac.cloud/xuat-nhap-khau-viet-nam-vuot-1000-ty-usd.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/xuat-nhap-khau-viet-nam-vuot-1000-ty-usd.html</guid>
-<description>Xuất nhập khẩu Việt Nam lần đầu vượt 1.000 tỷ USD, 11 tháng đạt 1.137,2 tỷ. Con số này nói gì về việc làm, giá cả và doanh nghiệp nhỏ?</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/xuat-nhap-khau-viet-nam-vuot-1000-ty-usd-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Vietravel Airlines đổi tên thành Phượng Hoàng Việt</title>
-<link>https://viettuongtac.cloud/vietravel-airlines-doi-ten-phuong-hoang-viet.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/vietravel-airlines-doi-ten-phuong-hoang-viet.html</guid>
-<description>Vietravel Airlines chính thức thành Hàng không Phượng Hoàng Việt, vốn 4.250 tỷ đồng. Khách đã mua vé cần kiểm tra điều gì trong lúc website còn tên cũ?</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/vietravel-airlines-doi-ten-phuong-hoang-viet-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
