@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 19:36:12 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 20:03:49 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Việt Hương livestream tặng áo bà ba mặc một lần</title>
+<link>https://viettuongtac.cloud/viet-huong-livestream-tang-ao-ba-ba.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/viet-huong-livestream-tang-ao-ba-ba.html</guid>
+<description>Trưa 19/12, Việt Hương mở livestream khoảng một tiếng, tặng áo bà ba và váy đầm mới mặc một lần, nhiều lần nhấn mạnh tặng chứ không bán.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/viet-huong-livestream-tang-ao-ba-ba-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Duy Phương gây tranh luận, con trai xin lỗi thay</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/ga-ha-noi-giu-don-tra-khach-bo-ga-tam-phu-xuyen-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Chiều 18/12: vàng SJC lấy lại 136 triệu/lượng</title>
-<link>https://viettuongtac.cloud/gia-vang-chieu-18-12-sjc-lay-lai-136-trieu.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/gia-vang-chieu-18-12-sjc-lay-lai-136-trieu.html</guid>
-<description>Chiều 18/12, vàng miếng SJC lên 132–136 triệu đồng/lượng, tăng 500.000 đồng so với sáng; nhẫn PNJ tăng tới 1,5 triệu, vàng thế giới lại giảm.</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/gia-vang-chieu-18-12-sjc-lay-lai-136-trieu-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
