@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 11:38:38 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 12:08:34 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Đèn kéo quân cao hơn 13m rực sáng Thanh Hóa</title>
+<link>https://viettuongtac.cloud/den-keo-quan-13m-thanh-hoa-giang-sinh.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/den-keo-quan-13m-thanh-hoa-giang-sinh.html</guid>
+<description>Đèn kéo quân cao hơn 13m, rộng hơn 10m giữa hồ nước trước Nhà thờ Chính tòa Thanh Hóa đang hút người dân tới ngắm, chụp ảnh dịp Giáng sinh.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/den-keo-quan-13m-thanh-hoa-giang-sinh-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Gửi tiết kiệm cuối năm: nơi nào lãi 7,6%/năm?</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/hau-hoang-qua-doi-ung-thu-mau-vi-sao-dien-tien-nhanh-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Real Madrid thắng 3-1 Ávila, Vinicius và Endrick tỏa sáng</title>
-<link>https://viettuongtac.cloud/real-madrid-thang-avila-3-1-vinicius-endrick.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/real-madrid-thang-avila-3-1-vinicius-endrick.html</guid>
-<description>Rạng sáng 18/12, Real Madrid thắng Real Ávila 3-1 ở Cúp Nhà vua: Dumfries, Espí, Vinicius ghi bàn, Endrick kiến tạo, chủ nhà có bàn danh dự phút 90+1.</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/real-madrid-thang-avila-3-1-vinicius-endrick-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
