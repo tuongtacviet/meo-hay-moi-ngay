@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 15:34:43 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:39:29 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Hà Nội thêm 57 xe buýt điện, 6 tuyến bỏ hẳn diesel</title>
+<link>https://viettuongtac.cloud/ha-noi-57-xe-buyt-dien-6-tuyen.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/ha-noi-57-xe-buyt-dien-6-tuyen.html</guid>
+<description>Từ 19/12, Hà Nội đưa 57 xe buýt điện 30 chỗ vào 6 tuyến 13, 23, 97, 104, 105, 106, thay toàn bộ xe diesel, sàn thấp hỗ trợ người khuyết tật.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/ha-noi-57-xe-buyt-dien-6-tuyen-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Chiều 19/12: vàng SJC mất mốc 136 triệu/lượng</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/vietravel-airlines-doi-ten-phuong-hoang-viet-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Noo Phước Thịnh tung MV 0h đúng sinh nhật, không teaser</title>
-<link>https://viettuongtac.cloud/noo-phuoc-thinh-tung-mv-mo-kim-day-be-sinh-nhat.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/noo-phuoc-thinh-tung-mv-mo-kim-day-be-sinh-nhat.html</guid>
-<description>Đúng 0h 18/12, Noo Phước Thịnh bất ngờ ra MV ballad Mò Kim Đáy Bể nhân sinh nhật, không teaser. Vì sao cách ra mắt này lại gây chú ý?</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/noo-phuoc-thinh-tung-mv-mo-kim-day-be-sinh-nhat-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
