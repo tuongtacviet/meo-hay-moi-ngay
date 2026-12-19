@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 22:08:58 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 22:36:03 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Khánh Vân bầu 4 tháng, bế bụng đi thảm đỏ The Face</title>
+<link>https://viettuongtac.cloud/khanh-van-bau-4-thang-tham-do-the-face.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/khanh-van-bau-4-thang-tham-do-the-face.html</guid>
+<description>Tối 19/12, Hoa hậu Khánh Vân diện đầm ôm sát khoe bụng bầu khoảng 4 tháng, sánh đôi cùng ông xã trên thảm đỏ chung kết The Face Vietnam 2026.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/khanh-van-bau-4-thang-tham-do-the-face-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Điện thoại pin 11.000mAh, dùng tới 3 ngày mới sạc</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/vietnam-airlines-them-90000-ghe-tet-gia-666-nghin-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Miền Trung mưa lớn trên 200mm từ đêm 19/12</title>
-<link>https://viettuongtac.cloud/mien-trung-mua-lon-tren-200mm-dem-19-12.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/mien-trung-mua-lon-tren-200mm-dem-19-12.html</guid>
-<description>Từ đêm 19/12 đến 21/12, Hà Tĩnh đến Đông Gia Lai mưa lớn, tổng lượng phổ biến 50-110mm, có nơi trên 200mm, nguy cơ ngập úng, lũ quét và sạt lở.</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/mien-trung-mua-lon-tren-200mm-dem-19-12-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
