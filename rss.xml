@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 17:05:51 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 17:36:21 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Đà Lạt mở đường vành đai 7,5km qua rừng thông</title>
+<link>https://viettuongtac.cloud/duong-vanh-dai-da-lat-7-5km-qua-rung-thong.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/duong-vanh-dai-da-lat-7-5km-qua-rung-thong.html</guid>
+<description>Sáng 19/12, Đà Lạt khánh thành đường vành đai 7,5km, 4 làn xe, vốn 870 tỷ đồng qua rừng thông và hồ Tuyền Lâm, kịp dịp Festival Hoa.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/duong-vanh-dai-da-lat-7-5km-qua-rung-thong-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Tò he lên sàn số, một xã Hà Nội thu 820 tỷ online</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/nhat-ban-nang-lai-suat-1-5-cao-nhat-31-nam-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Sovico bắt tay Solana số hóa tài sản Việt Nam</title>
-<link>https://viettuongtac.cloud/sovico-solana-token-hoa-tai-san-thuc-viet-nam.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/sovico-solana-token-hoa-tai-san-thuc-viet-nam.html</guid>
-<description>Sovico và Solana Foundation nghiên cứu token hóa tài sản thực tại Trung tâm Tài chính Quốc tế Việt Nam. Hiểu đúng để không nhầm với tiền mã hóa.</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/sovico-solana-token-hoa-tai-san-thuc-viet-nam-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
