@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 19:05:19 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 19:36:12 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Duy Phương gây tranh luận, con trai xin lỗi thay</title>
+<link>https://viettuongtac.cloud/duy-phuong-gay-tranh-luan-con-trai-xin-loi-thay.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/duy-phuong-gay-tranh-luan-con-trai-xin-loi-thay.html</guid>
+<description>Duy Phước xin lỗi khán giả sau đoạn video cha mình góp ý liên tục với ban nhạc. Câu chuyện chia khán giả thành hai phía về tuổi già và phép lịch sự.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/duy-phuong-gay-tranh-luan-con-trai-xin-loi-thay-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Đề xuất 20 tuổi thi bằng C, tài xế khách tới 62</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/gia-vang-chieu-18-12-sjc-lay-lai-136-trieu-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>10 triệu lao động sẽ học AI cơ bản đến 2030</title>
-<link>https://viettuongtac.cloud/10-trieu-lao-dong-hoc-ai-co-ban-den-2030.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/10-trieu-lao-dong-hoc-ai-co-ban-den-2030.html</guid>
-<description>Sáng 18/12, chuyên gia bàn cách sống chung với AI: mục tiêu 10 triệu lao động học kỹ năng AI cơ bản đến 2030, chậm ứng dụng dễ mất cạnh tranh.</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/10-trieu-lao-dong-hoc-ai-co-ban-den-2030-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
