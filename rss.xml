@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 08:35:25 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 09:04:03 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>2 ảnh chìa khóa, AI dựng bản in 3D mở được khóa</title>
+<link>https://viettuongtac.cloud/ai-2-anh-dung-chia-khoa-in-3d-mo-duoc-khoa.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/ai-2-anh-dung-chia-khoa-in-3d-mo-duoc-khoa.html</guid>
+<description>Một video 16 giây cho thấy AI dựng mô hình chìa khóa từ 2 ảnh, in nhựa xanh và vặn mở lõi khóa thật. Nhà mình cần rà lại ảnh chìa khóa đã đăng.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/ai-2-anh-dung-chia-khoa-in-3d-mo-duoc-khoa-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Bầu Thụy làm Phó Chủ tịch Olympic Việt Nam</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/hai-nam-mien-visa-30-ngay-81-nuoc-viet-nam-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Hà Nội xuống 9 độ, miền Bắc rét đậm từ đêm nay</title>
-<link>https://viettuongtac.cloud/ha-noi-xuong-9-do-mien-bac-ret-dam-tu-dem-nay.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/ha-noi-xuong-9-do-mien-bac-ret-dam-tu-dem-nay.html</guid>
-<description>Không khí lạnh mạnh tràn xuống từ đêm 18/12, Hà Nội thấp nhất 9–11 độ, vùng núi cao dưới 6 độ có thể băng giá, rét đậm kéo dài 19–22/12.</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/ha-noi-xuong-9-do-mien-bac-ret-dam-tu-dem-nay-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
