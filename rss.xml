@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 21:37:22 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 22:08:58 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Điện thoại pin 11.000mAh, dùng tới 3 ngày mới sạc</title>
+<link>https://viettuongtac.cloud/honor-x9e-pro-pin-11000mah-dung-3-ngay.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/honor-x9e-pro-pin-11000mah-dung-3-ngay.html</guid>
+<description>HONOR X9e Pro ra mắt tại Việt Nam sáng 19/12 với pin 11.000mAh, hãng nói dùng tới 3 ngày, rơi 3 mét, giá ưu đãi từ 12,99 triệu đồng.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/honor-x9e-pro-pin-11000mah-dung-3-ngay-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Thái Nguyên khởi công 1.296 căn nhà ở xã hội</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/mien-trung-mua-lon-tren-200mm-dem-19-12-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Môn Văn giữ 6 tác phẩm, cho dùng AI từ lớp 9</title>
-<link>https://viettuongtac.cloud/mon-van-giu-6-tac-pham-cho-dung-ai-tu-lop-9.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/mon-van-giu-6-tac-pham-cho-dung-ai-tu-lop-9.html</guid>
-<description>Dự thảo môn Ngữ văn giữ 6 tác phẩm bắt buộc, giảm 185 văn bản đọc thêm và cho học sinh lớp 9 dùng AI khi giáo viên cho phép, phải nêu rõ phần AI gợi ý.</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/mon-van-giu-6-tac-pham-cho-dung-ai-tu-lop-9-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
