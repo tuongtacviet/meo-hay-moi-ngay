@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 14:11:52 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 14:53:11 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Anthropic vượt 2.000 tỷ USD, qua mặt Meta và TSMC</title>
+<link>https://viettuongtac.cloud/anthropic-vuot-2000-ty-usd-qua-mat-meta-tsmc.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/anthropic-vuot-2000-ty-usd-qua-mat-meta-tsmc.html</guid>
+<description>Cổ phiếu Anthropic tăng 12,78% lên 155,07 USD, đưa vốn hóa công ty mẹ Claude lên khoảng 2.070 tỷ USD chỉ sau một tháng niêm yết.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/anthropic-vuot-2000-ty-usd-qua-mat-meta-tsmc-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Cháy Cần Thơ: tìm thấy 5 người trong một gia đình</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/honda-vuot-toyota-xe-dang-tin-cay-nhat-64-63-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Chữ ký số VNeID miễn phí: 2028 ai cũng được cấp?</title>
-<link>https://viettuongtac.cloud/chu-ky-so-vneid-mien-phi-2028-toan-dan-muc-2.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/chu-ky-so-vneid-mien-phi-2028-toan-dan-muc-2.html</guid>
-<description>Người dân sẽ được cấp chữ ký số cá nhân miễn phí trên VNeID. Lộ trình 2027-2030 ra sao, ai được cấp trước và cần chuẩn bị gì từ bây giờ?</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/chu-ky-so-vneid-mien-phi-2028-toan-dan-muc-2-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
