@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:08:34 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 12:42:05 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Gia Lai chi 500 tỷ hỗ trợ doanh nghiệp làm robot</title>
+<link>https://viettuongtac.cloud/gia-lai-500-ty-ho-tro-robot-tu-dong-hoa.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/gia-lai-500-ty-ho-tro-robot-tu-dong-hoa.html</guid>
+<description>Gia Lai dự kiến bố trí khoảng 500 tỷ đồng giai đoạn 2027-2030 hỗ trợ doanh nghiệp đầu tư dây chuyền robot, tự động hóa, tối đa 3 tỷ đồng mỗi dự án.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/gia-lai-500-ty-ho-tro-robot-tu-dong-hoa-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Đèn kéo quân cao hơn 13m rực sáng Thanh Hóa</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/nvidia-bat-11-75-nasdaq-tang-4-14-chip-ai-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Hậu Hoàng qua đời: vì sao ung thư máu diễn tiến nhanh</title>
-<link>https://viettuongtac.cloud/hau-hoang-qua-doi-ung-thu-mau-vi-sao-dien-tien-nhanh.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/hau-hoang-qua-doi-ung-thu-mau-vi-sao-dien-tien-nhanh.html</guid>
-<description>Hậu Hoàng ra đi sau hơn 20 ngày điều trị ung thư máu. Vì sao bệnh này có thể diễn tiến rất nhanh và dấu hiệu nào cần đi khám sớm?</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/hau-hoang-qua-doi-ung-thu-mau-vi-sao-dien-tien-nhanh-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
