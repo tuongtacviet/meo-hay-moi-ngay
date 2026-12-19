@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 13:06:28 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:41:58 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Haaland hóa ông già Noel, trêu fan nhí Man Utd</title>
+<link>https://viettuongtac.cloud/haaland-hoa-ong-gia-noel-treu-fan-nhi-man-utd.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/haaland-hoa-ong-gia-noel-treu-fan-nhi-man-utd.html</guid>
+<description>Haaland hóa ông già Noel phát quà, gặp fan nhí Man Utd liền trêu đội này dạo này bết bát, rồi tháo râu giả khiến cậu bé sững sờ.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/haaland-hoa-ong-gia-noel-treu-fan-nhi-man-utd-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Việt Nam hạ thủy tàu buồm chở hàng dài 81,8 m</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/hua-minh-dat-quach-ngoc-tuyen-hieu-hien-bi-bat-phim-ban-va-be-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Ăn trưa mẫu giáo tăng lên 360.000 đồng/tháng</title>
-<link>https://viettuongtac.cloud/an-trua-mau-giao-tang-360-nghin-tu-2027.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/an-trua-mau-giao-tang-360-nghin-tu-2027.html</guid>
-<description>Từ 1/2/2027, trẻ mẫu giáo thuộc diện chính sách được hỗ trợ ăn trưa 360.000 đồng/tháng, hơn gấp đôi mức cũ. Ai được hưởng và tiền chi trả thế nào?</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/an-trua-mau-giao-tang-360-nghin-tu-2027-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
