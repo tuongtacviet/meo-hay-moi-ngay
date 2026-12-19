@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 17:36:21 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 18:06:15 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>BTS hát Singapore tối nay, album lọt top 34 NME</title>
+<link>https://viettuongtac.cloud/bts-singapore-toi-nay-album-top-34-nme.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/bts-singapore-toi-nay-album-top-34-nme.html</guid>
+<description>Tối 19/12, BTS diễn ở Singapore trong chuỗi 4 đêm cháy vé, đúng lúc album ARIRANG xếp hạng 34 trong 50 album hay nhất 2026 của NME.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/bts-singapore-toi-nay-album-top-34-nme-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Đà Lạt mở đường vành đai 7,5km qua rừng thông</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/sieu-trang-giang-sinh-2026-sang-nhat-tu-2018-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Nhật Bản nâng lãi suất 1,5%, cao nhất 31 năm</title>
-<link>https://viettuongtac.cloud/nhat-ban-nang-lai-suat-1-5-cao-nhat-31-nam.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/nhat-ban-nang-lai-suat-1-5-cao-nhat-31-nam.html</guid>
-<description>BOJ nâng lãi suất lên 1,5%, cao nhất từ 1995, lần tăng thứ ba trong năm 2026. Đồng yen, người Việt ở Nhật và người gửi tiền về nước cần chú ý gì?</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/nhat-ban-nang-lai-suat-1-5-cao-nhat-31-nam-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
