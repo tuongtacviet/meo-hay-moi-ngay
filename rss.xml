@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 16:04:08 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 16:33:55 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>CA TP.HCM về sân Thống Nhất, 26/12 gặp Đồng Nai</title>
+<link>https://viettuongtac.cloud/ca-tp-hcm-ve-san-thong-nhat-v-league-26-12.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/ca-tp-hcm-ve-san-thong-nhat-v-league-26-12.html</guid>
+<description>VPF chấp thuận CA TP.HCM đổi sân nhà từ Bình Dương về Thống Nhất. Trận V.League đầu tiên trở lại là gặp Đồng Nai lúc 19h15 ngày 26/12.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/ca-tp-hcm-ve-san-thong-nhat-v-league-26-12-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Vietjet nhận 14 máy bay trong 2 tuần, có A330neo</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/ban-be-nghe-si-tien-biet-hau-hoang-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Vay tiêu dùng có thể lên 400 triệu, gấp 4 lần hiện nay</title>
-<link>https://viettuongtac.cloud/vay-tieu-dung-cong-ty-tai-chinh-400-trieu.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/vay-tieu-dung-cong-ty-tai-chinh-400-trieu.html</guid>
-<description>Trần vay tiêu dùng tại công ty tài chính có thể tăng từ 100 lên 400 triệu đồng một khách hàng. Ai được hưởng, và cần kiểm tra gì trước khi ký?</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/vay-tieu-dung-cong-ty-tai-chinh-400-trieu-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
