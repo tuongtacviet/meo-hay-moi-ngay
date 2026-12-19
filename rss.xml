@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 15:10:33 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:34:43 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Chiều 19/12: vàng SJC mất mốc 136 triệu/lượng</title>
+<link>https://viettuongtac.cloud/chieu-19-12-vang-sjc-mat-moc-136-trieu.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/chieu-19-12-vang-sjc-mat-moc-136-trieu.html</guid>
+<description>Chiều 19/12, vàng miếng SJC còn 131,5–135,5 triệu/lượng, giảm 500.000 đồng; nhẫn PNJ ở 125,5–130 triệu, thấp hơn nhẫn SJC 5,3 triệu chiều bán.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/chieu-19-12-vang-sjc-mat-moc-136-trieu-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Tối nay Sơn Tùng ở Đà Nẵng, Tùng Dương hát Mỹ Đình</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/noo-phuoc-thinh-tung-mv-mo-kim-day-be-sinh-nhat-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Iran đánh 8 tàu dầu, Brent vọt lên 89,66 USD</title>
-<link>https://viettuongtac.cloud/iran-danh-8-tau-dau-hormuz-brent-89-66.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/iran-danh-8-tau-dau-hormuz-brent-89-66.html</guid>
-<description>Ít nhất 8 tàu dầu bị đánh trong 24 giờ, Brent tăng 4,04% lên 89,66 USD/thùng. Giá xăng trong nước vừa giảm, kỳ tới có đảo chiều?</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/iran-danh-8-tau-dau-hormuz-brent-89-66-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
