@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 14:53:11 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:10:33 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Tối nay Sơn Tùng ở Đà Nẵng, Tùng Dương hát Mỹ Đình</title>
+<link>https://viettuongtac.cloud/son-tung-da-nang-tung-duong-my-dinh-toi-19-12.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/son-tung-da-nang-tung-duong-my-dinh-toi-19-12.html</guid>
+<description>Giới trẻ Đà Nẵng xếp hàng từ rạng sáng chờ Sơn Tùng, trong khi Tùng Dương hát concert lớn nhất sự nghiệp tại Mỹ Đình tối 19/12.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/son-tung-da-nang-tung-duong-my-dinh-toi-19-12-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Anthropic vượt 2.000 tỷ USD, qua mặt Meta và TSMC</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/iran-danh-8-tau-dau-hormuz-brent-89-66-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Honda vượt Toyota xe đáng tin cậy nhất, 64 so 63</title>
-<link>https://viettuongtac.cloud/honda-vuot-toyota-xe-dang-tin-cay-nhat-64-63.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/honda-vuot-toyota-xe-dang-tin-cay-nhat-64-63.html</guid>
-<description>Honda lần đầu đứng đầu bảng độ tin cậy Consumer Reports với 64 điểm, Toyota 63. Vì sao chỉ 1 điểm mà đổi ngôi, người mua xe nên nhìn vào đâu?</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/honda-vuot-toyota-xe-dang-tin-cay-nhat-64-63-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
