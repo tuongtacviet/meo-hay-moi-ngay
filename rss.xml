@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sat, 19 Dec 2026 09:37:50 +0700</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 10:04:44 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Một lời xin lỗi kịp lúc, nhẹ hơn ngàn lời giải thích</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-loi-xin-loi-kip-luc-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Huế tính dời biệt thự 100 năm, báo giá 2,8 tỷ</title>
+<link>https://viettuongtac.cloud/hue-than-den-di-doi-biet-thu-100-nam-2-8-ty.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/hue-than-den-di-doi-biet-thu-100-nam-2-8-ty.html</guid>
+<description>Sáng 19/12, Huế cho biết đang tìm nguồn xã hội hóa để dời nguyên trạng biệt thự Pháp cổ hơn 100 năm ở 26 Lê Lợi, đơn vị di dời báo giá khoảng 2,8 tỷ đồng.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/hue-than-den-di-doi-biet-thu-100-nam-2-8-ty-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Cháy chợ Trung An: 6 căn nhà, 1 người chết</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/lao-cai-593-tay-dua-xuyen-bien-gioi-80-km-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>MU hỏi mua đồng đội Ronaldo giá 45 triệu bảng</title>
-<link>https://viettuongtac.cloud/mu-hoi-mua-simakan-dong-doi-ronaldo-45-trieu-bang.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/mu-hoi-mua-simakan-dong-doi-ronaldo-45-trieu-bang.html</guid>
-<description>MU đàm phán mượn Mohamed Simakan, đồng đội của Ronaldo ở Al-Nassr, kèm quyền mua đứt khoảng 45 triệu bảng để vá hàng thủ thủng 32 bàn sau 15 trận.</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/mu-hoi-mua-simakan-dong-doi-ronaldo-45-trieu-bang-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
