@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 20 Dec 2026 07:04:58 +0700</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 07:38:22 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Thử một ngày không than phiền, lòng nhẹ hơn hẳn</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-mot-ngay-khong-than-phien-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>V Concert tối nay: 32.000 khán giả, pháo hoa 22h30</title>
+<link>https://viettuongtac.cloud/v-concert-vung-tau-32000-khan-gia-phao-hoa-toi-nay.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/v-concert-vung-tau-32000-khan-gia-phao-hoa-toi-nay.html</guid>
+<description>Tối 20/12, V Concert ở Quảng trường Tam Thắng, Vũng Tàu đón khoảng 32.000 khán giả, mở cổng 15h, diễn 19h-22h30, pháo hoa 10 phút, xem trực tiếp VTV9.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/v-concert-vung-tau-32000-khan-gia-phao-hoa-toi-nay-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Vé Tết chênh 57 lần: 49.000 đồng đến 3,54 triệu</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/san-bay-long-thanh-lui-khai-thac-thang-10-2027-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>1.808 sinh viên sư phạm phải trả lại 80,7 tỷ đồng</title>
-<link>https://viettuongtac.cloud/1808-sinh-vien-su-pham-tra-lai-80-7-ty.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/1808-sinh-vien-su-pham-tra-lai-80-7-ty.html</guid>
-<description>1.808 sinh viên sư phạm thuộc diện trả lại khoảng 80,7 tỷ đồng học phí và sinh hoạt phí, mới thu hồi 34%. Nhận hỗ trợ rồi, vì sao vẫn phải bồi hoàn?</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/1808-sinh-vien-su-pham-tra-lai-80-7-ty-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
