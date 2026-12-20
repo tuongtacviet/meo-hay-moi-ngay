@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 20 Dec 2026 11:26:03 +0700</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 11:35:11 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Thử một ngày không than phiền, lòng nhẹ hơn hẳn</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-mot-ngay-khong-than-phien-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Quốc Anh phủ nhận yêu Tiểu Vy trước Trấn Thành</title>
+<link>https://viettuongtac.cloud/quoc-anh-phu-nhan-yeu-tieu-vy.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/quoc-anh-phu-nhan-yeu-tieu-vy.html</guid>
+<description>Bị cả dàn cast trêu chuyện phim giả tình thật với Tiểu Vy, Quốc Anh quay sang bạn diễn hỏi một câu rồi khẳng định tin đồn yêu đương là không có thật.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/quoc-anh-phu-nhan-yeu-tieu-vy-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Lọ Lem con gái Quyền Linh đi học Mercedes 9 tỷ</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/hue-than-den-di-doi-biet-thu-100-nam-2-8-ty-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Cháy chợ Trung An: 6 căn nhà, 1 người chết</title>
-<link>https://viettuongtac.cloud/chay-cho-trung-an-can-tho-6-can-nha-1-nguoi-chet.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/chay-cho-trung-an-can-tho-6-can-nha-1-nguoi-chet.html</guid>
-<description>Rạng sáng 19/12, cháy dãy nhà ở chợ Trung An, Cần Thơ làm ít nhất 6 căn thiệt hại, 1 người chết, lực lượng chức năng còn tìm người mất tích.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/chay-cho-trung-an-can-tho-6-can-nha-1-nguoi-chet-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
