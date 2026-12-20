@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 20 Dec 2026 13:16:19 +0700</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 13:43:45 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Thử một ngày không than phiền, lòng nhẹ hơn hẳn</title>
@@ -33,6 +33,15 @@
 <category>🤖 AI</category>
 <pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/prompt-khach-kho-tinh-10-cau-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>GPT-6.3 Astra đoán chữ viết tay Putin: clip viral thật?</title>
+<link>https://viettuongtac.cloud/gpt-6-3-astra-doan-chu-viet-tay-putin-clip-viral.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/gpt-6-3-astra-doan-chu-viet-tay-putin-clip-viral.html</guid>
+<description>Clip viral nói GPT-6.3 Astra đoán chữ viết tay của Tổng thống Putin. Clip chưa rõ nguồn, nhưng đoán chữ từ chuyển động bút đã được The Verge thử đúng.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/gpt-6-3-astra-doan-chu-viet-tay-putin-clip-viral-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Huy Hoàng khoe cô dâu Lâm Oanh, cưới đầu năm 2027</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/chay-can-tho-tim-thay-5-nguoi-trong-mot-gia-dinh-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Haaland hóa ông già Noel, trêu fan nhí Man Utd</title>
-<link>https://viettuongtac.cloud/haaland-hoa-ong-gia-noel-treu-fan-nhi-man-utd.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/haaland-hoa-ong-gia-noel-treu-fan-nhi-man-utd.html</guid>
-<description>Haaland hóa ông già Noel phát quà, gặp fan nhí Man Utd liền trêu đội này dạo này bết bát, rồi tháo râu giả khiến cậu bé sững sờ.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/haaland-hoa-ong-gia-noel-treu-fan-nhi-man-utd-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
