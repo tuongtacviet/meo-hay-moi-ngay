@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 20 Dec 2026 10:45:15 +0700</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 10:59:11 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Thử một ngày không than phiền, lòng nhẹ hơn hẳn</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-mot-ngay-khong-than-phien-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>AI Astra 6.3 quét mắt bằng laser: thật hay hiểu nhầm?</title>
+<link>https://viettuongtac.cloud/ai-astra-6-3-quet-mat-bang-laser-that-hay-hieu-nham.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/ai-astra-6-3-quet-mat-bang-laser-that-hay-hieu-nham.html</guid>
+<description>Video lan truyền nói AI Astra 6.3 quét mắt lấy mật khẩu. Kiểm chứng: không có tia laser nào, chỉ là phân tích video quay cận với độ tin cậy rất thấp.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/ai-astra-6-3-quet-mat-bang-laser-that-hay-hieu-nham-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Tăng Duy Tân gọi Bích Phương là “gia đình nhỏ”</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/bau-thuy-pho-chu-tich-olympic-viet-nam-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>AI chạm 11,5 triệu việc, 5 ngành được săn đón 2027</title>
-<link>https://viettuongtac.cloud/ai-viec-lam-2027-5-nganh-duoc-san-don.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/ai-viec-lam-2027-5-nganh-duoc-san-don.html</guid>
-<description>Sáng 19/12, dự báo lao động 2027 cho thấy AI có thể chạm 11,5 triệu việc làm ở Việt Nam, nhưng 5 nhóm ngành vẫn được săn đón. Ai dễ bị ép, ai có lợi thế?</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/ai-viec-lam-2027-5-nganh-duoc-san-don-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
