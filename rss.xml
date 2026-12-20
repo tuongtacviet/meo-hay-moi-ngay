@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 20 Dec 2026 07:38:22 +0700</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 08:06:28 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Thử một ngày không than phiền, lòng nhẹ hơn hẳn</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-mot-ngay-khong-than-phien-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Phan Hiển, Thu Hương vô địch thế giới ở Ninh Bình</title>
+<link>https://viettuongtac.cloud/phan-hien-thu-huong-vo-dich-the-gioi-showdance-latin.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/phan-hien-thu-huong-vo-dich-the-gioi-showdance-latin.html</guid>
+<description>Tối 19/12 tại Ninh Bình, Phan Hiển và Thu Hương giành huy chương vàng Showdance Latin thế giới 2026, vượt cặp Czech và Hong Kong sau một năm chuẩn bị.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/phan-hien-thu-huong-vo-dich-the-gioi-showdance-latin-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>V Concert tối nay: 32.000 khán giả, pháo hoa 22h30</title>
@@ -447,15 +456,6 @@
 <category>🪷 Tâm An</category>
 <pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-cham-chau-cay-hoc-kien-nhan-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Sân bay Long Thành lùi khai thác tới tháng 10/2027</title>
-<link>https://viettuongtac.cloud/san-bay-long-thanh-lui-khai-thac-thang-10-2027.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/san-bay-long-thanh-lui-khai-thac-thang-10-2027.html</guid>
-<description>Sân bay Long Thành được đề xuất lùi khai thác thương mại từ 24/12/2026 sang tháng 10/2027. Vì sao phải chờ thêm gần một năm nữa?</description>
-<category>📰 Tin tức</category>
-<pubDate>Fri, 18 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/san-bay-long-thanh-lui-khai-thac-thang-10-2027-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
