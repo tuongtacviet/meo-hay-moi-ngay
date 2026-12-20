@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 20 Dec 2026 08:56:35 +0700</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 09:26:44 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Thử một ngày không than phiền, lòng nhẹ hơn hẳn</title>
@@ -15,6 +15,15 @@
 <category>🪷 Tâm An</category>
 <pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/tam-an-mot-ngay-khong-than-phien-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Shayne Ward đội mũ cối, hát Sao Nhập Ngũ tối nay</title>
+<link>https://viettuongtac.cloud/shayne-ward-doi-mu-coi-hat-sao-nhap-ngu-toi-nay.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/shayne-ward-doi-mu-coi-hat-sao-nhap-ngu-toi-nay.html</guid>
+<description>Sau 12 năm, Shayne Ward trở lại Việt Nam, vui vẻ đội mũ cối fan tặng và hát cùng 17 nghệ sĩ Việt trong Sao Nhập Ngũ Concert tối 20/12.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/shayne-ward-doi-mu-coi-hat-sao-nhap-ngu-toi-nay-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Trump dọa rút quân Hàn Quốc nếu không đạt thỏa thuận</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/bayern-thang-2-0-giu-ky-luc-42-nam-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Sáng 19/12: miền Bắc rét hại, vàng SJC 136 triệu</title>
-<link>https://viettuongtac.cloud/sang-19-12-mien-bac-ret-hai-vang-sjc-136-trieu.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/sang-19-12-mien-bac-ret-hai-vang-sjc-136-trieu.html</guid>
-<description>Sáng 19/12 miền Bắc rét đậm, rét hại, vùng núi có nơi dưới 6 độ, nguy cơ băng giá. Lào Cai khoảng 13–20 độ; vàng SJC lên 132–136 triệu/lượng.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/sang-19-12-mien-bac-ret-hai-vang-sjc-136-trieu-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
