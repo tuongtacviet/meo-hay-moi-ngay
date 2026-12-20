@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 20 Dec 2026 16:02:44 +0700</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 21:27:58 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Thử một ngày không than phiền, lòng nhẹ hơn hẳn</title>
@@ -33,6 +33,15 @@
 <category>🤖 AI</category>
 <pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/prompt-khach-kho-tinh-10-cau-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Dương Hoàng Yến khóc khi nhắc Hậu Hoàng ở Sao Nhập Ngũ</title>
+<link>https://viettuongtac.cloud/duong-hoang-yen-khoc-nhac-hau-hoang-sao-nhap-ngu.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/duong-hoang-yen-khoc-nhac-hau-hoang-sao-nhap-ngu.html</guid>
+<description>Ngày 20/12 tại Sao Nhập Ngũ Concert, Dương Hoàng Yến bật khóc khi nhớ về Hậu Hoàng. Khoảnh khắc ôm hoa hướng dương khiến nhiều khán giả lặng đi.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/duong-hoang-yen-khoc-nhac-hau-hoang-sao-nhap-ngu-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Mỹ Tâm hát Đà Lạt tối nay cùng 120 người dân</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/chieu-19-12-vang-sjc-mat-moc-136-trieu-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Tối nay Sơn Tùng ở Đà Nẵng, Tùng Dương hát Mỹ Đình</title>
-<link>https://viettuongtac.cloud/son-tung-da-nang-tung-duong-my-dinh-toi-19-12.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/son-tung-da-nang-tung-duong-my-dinh-toi-19-12.html</guid>
-<description>Giới trẻ Đà Nẵng xếp hàng từ rạng sáng chờ Sơn Tùng, trong khi Tùng Dương hát concert lớn nhất sự nghiệp tại Mỹ Đình tối 19/12.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/son-tung-da-nang-tung-duong-my-dinh-toi-19-12-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
