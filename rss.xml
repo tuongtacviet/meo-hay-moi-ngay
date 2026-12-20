@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 20 Dec 2026 21:27:58 +0700</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 21:55:09 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Thử một ngày không than phiền, lòng nhẹ hơn hẳn</title>
@@ -33,6 +33,24 @@
 <category>🤖 AI</category>
 <pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/prompt-khach-kho-tinh-10-cau-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>JD Vance bị la ó ở AmericaFest, sân nhà bảo thủ</title>
+<link>https://viettuongtac.cloud/jd-vance-bi-la-o-americafest-san-nha-bao-thu.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/jd-vance-bi-la-o-americafest-san-nha-bao-thu.html</guid>
+<description>Phó Tổng thống Mỹ JD Vance bị nhóm thanh niên la ó tại AmericaFest ở Phoenix, nhưng người ủng hộ hô vang át tiếng phản đối.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/jd-vance-bi-la-o-americafest-san-nha-bao-thu-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Hồng Ngọc tái xuất Ca sĩ mặt nạ, Trấn Thành khóc</title>
+<link>https://viettuongtac.cloud/hong-ngoc-tai-xuat-ca-si-mat-na-tran-thanh-khoc.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/hong-ngoc-tai-xuat-ca-si-mat-na-tran-thanh-khoc.html</guid>
+<description>Hồng Ngọc tái xuất Ca sĩ mặt nạ tối 19/12 trong mascot Ngựa Rosé, Trấn Thành khóc nghẹn: “Chị đẹp nhất khi chị đứng trên sân khấu”.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/hong-ngoc-tai-xuat-ca-si-mat-na-tran-thanh-khoc-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Dương Hoàng Yến khóc khi nhắc Hậu Hoàng ở Sao Nhập Ngũ</title>
@@ -438,24 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/de-xuat-canh-cao-khong-doi-mu-bao-hiem-lan-dau-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Hà Nội thêm 57 xe buýt điện, 6 tuyến bỏ hẳn diesel</title>
-<link>https://viettuongtac.cloud/ha-noi-57-xe-buyt-dien-6-tuyen.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/ha-noi-57-xe-buyt-dien-6-tuyen.html</guid>
-<description>Từ 19/12, Hà Nội đưa 57 xe buýt điện 30 chỗ vào 6 tuyến 13, 23, 97, 104, 105, 106, thay toàn bộ xe diesel, sàn thấp hỗ trợ người khuyết tật.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/ha-noi-57-xe-buyt-dien-6-tuyen-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Chiều 19/12: vàng SJC mất mốc 136 triệu/lượng</title>
-<link>https://viettuongtac.cloud/chieu-19-12-vang-sjc-mat-moc-136-trieu.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/chieu-19-12-vang-sjc-mat-moc-136-trieu.html</guid>
-<description>Chiều 19/12, vàng miếng SJC còn 131,5–135,5 triệu/lượng, giảm 500.000 đồng; nhẫn PNJ ở 125,5–130 triệu, thấp hơn nhẫn SJC 5,3 triệu chiều bán.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/chieu-19-12-vang-sjc-mat-moc-136-trieu-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
