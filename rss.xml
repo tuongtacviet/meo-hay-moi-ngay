@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 20 Dec 2026 13:43:45 +0700</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 15:27:56 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Thử một ngày không than phiền, lòng nhẹ hơn hẳn</title>
@@ -33,6 +33,15 @@
 <category>🤖 AI</category>
 <pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/prompt-khach-kho-tinh-10-cau-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Phóng viên Brazil bị cướp điện thoại trên sóng trực tiếp</title>
+<link>https://viettuongtac.cloud/phong-vien-brazil-bi-cuop-dien-thoai-truc-tiep.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/phong-vien-brazil-bi-cuop-dien-thoai-truc-tiep.html</guid>
+<description>Đang đưa tin về tội phạm ở Rio, nữ phóng viên Bruna Carvalho bị giật điện thoại. Máy vẫn phát trực tiếp và quay rõ mặt nghi phạm khi bỏ chạy.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/phong-vien-brazil-bi-cuop-dien-thoai-truc-tiep-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>GPT-6.3 Astra đoán chữ viết tay Putin: clip viral thật?</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/anthropic-vuot-2000-ty-usd-qua-mat-meta-tsmc-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Cháy Cần Thơ: tìm thấy 5 người trong một gia đình</title>
-<link>https://viettuongtac.cloud/chay-can-tho-tim-thay-5-nguoi-trong-mot-gia-dinh.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/chay-can-tho-tim-thay-5-nguoi-trong-mot-gia-dinh.html</guid>
-<description>Tới trưa 19/12, lực lượng chức năng đã tìm thấy 5 người trong một gia đình sau vụ cháy dãy nhà ở chợ Trung An, Cần Thơ.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/chay-can-tho-tim-thay-5-nguoi-trong-mot-gia-dinh-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
