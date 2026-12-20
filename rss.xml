@@ -5,7 +5,7 @@
 <link>https://viettuongtac.cloud/</link>
 <description>Mẹo đời sống, tin tức mới và Tâm An mỗi ngày — đọc 3 phút, dùng được ngay.</description>
 <language>vi</language>
-<lastBuildDate>Sun, 20 Dec 2026 15:27:56 +0700</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 16:02:44 +0700</lastBuildDate>
 <atom:link href="https://viettuongtac.cloud/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Thử một ngày không than phiền, lòng nhẹ hơn hẳn</title>
@@ -33,6 +33,15 @@
 <category>🤖 AI</category>
 <pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/prompt-khach-kho-tinh-10-cau-cover.jpg" medium="image"/>
+</item>
+<item>
+<title>Mỹ Tâm hát Đà Lạt tối nay cùng 120 người dân</title>
+<link>https://viettuongtac.cloud/my-tam-hat-da-lat-cung-120-nguoi-dan.html</link>
+<guid isPermaLink="true">https://viettuongtac.cloud/my-tam-hat-da-lat-cung-120-nguoi-dan.html</guid>
+<description>Tối 20/12, Mỹ Tâm hát “Điều tuyệt vời” cùng 120 người dân tại khai mạc Festival Hoa Đà Lạt, trực tiếp 20 giờ trên VTV1, VTV8 và VTVgo.</description>
+<category>📰 Tin tức</category>
+<pubDate>Sun, 20 Dec 2026 05:00:00 +0700</pubDate>
+<media:content url="https://viettuongtac.cloud/assets/bai/my-tam-hat-da-lat-cung-120-nguoi-dan-cover.jpg" medium="image"/>
 </item>
 <item>
 <title>Phóng viên Brazil bị cướp điện thoại trên sóng trực tiếp</title>
@@ -447,15 +456,6 @@
 <category>📰 Tin tức</category>
 <pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
 <media:content url="https://viettuongtac.cloud/assets/bai/son-tung-da-nang-tung-duong-my-dinh-toi-19-12-cover.jpg" medium="image"/>
-</item>
-<item>
-<title>Anthropic vượt 2.000 tỷ USD, qua mặt Meta và TSMC</title>
-<link>https://viettuongtac.cloud/anthropic-vuot-2000-ty-usd-qua-mat-meta-tsmc.html</link>
-<guid isPermaLink="true">https://viettuongtac.cloud/anthropic-vuot-2000-ty-usd-qua-mat-meta-tsmc.html</guid>
-<description>Cổ phiếu Anthropic tăng 12,78% lên 155,07 USD, đưa vốn hóa công ty mẹ Claude lên khoảng 2.070 tỷ USD chỉ sau một tháng niêm yết.</description>
-<category>📰 Tin tức</category>
-<pubDate>Sat, 19 Dec 2026 05:00:00 +0700</pubDate>
-<media:content url="https://viettuongtac.cloud/assets/bai/anthropic-vuot-2000-ty-usd-qua-mat-meta-tsmc-cover.jpg" medium="image"/>
 </item>
 </channel>
 </rss>
