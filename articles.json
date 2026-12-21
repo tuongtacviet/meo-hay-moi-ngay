@@ -5184,6 +5184,15 @@
   "local": "assets/bai/prompt-khach-kho-tinh-10-cau-cover.jpg"
  },
  {
+  "title": "Prompt viết 3 caption bán hàng trong 1 phút",
+  "desc": "Một prompt copy dùng ngay: điền tên sản phẩm, giá, 3 điểm mạnh và khách của bạn, AI viết 3 caption bán hàng — hài, tin cậy, hỏi đáp — trong 1 phút.",
+  "date": "21/12/2026",
+  "cat": "🤖 AI",
+  "link": "prompt-3-caption-ban-hang-1-phut.html",
+  "img": "assets/bai/prompt-3-caption-ban-hang-1-phut-cover.jpg",
+  "local": "assets/bai/prompt-3-caption-ban-hang-1-phut-cover.jpg"
+ },
+ {
   "title": "Sống cả đời, mình đang sống vì điều gì?",
   "desc": "Nhiều người bận rộn cả đời mà vẫn thấy trống rỗng vì mải gồng để được công nhận. Quay về chính mình, bớt chứng minh, lòng sẽ dần bình an hơn.",
   "date": "12/12/2026",
@@ -5425,15 +5434,14 @@
   "link": "tam-an-mot-ngay-khong-than-phien.html",
   "img": "assets/bai/tam-an-mot-ngay-khong-than-phien-cover.jpg",
   "local": "assets/bai/tam-an-mot-ngay-khong-than-phien-cover.jpg"
+ },
+ {
+  "title": "Miền Bắc rét đậm, rét hại 21/12: Hà Nội 10–12 độ, vùng núi có nơi dưới 5 độ",
+  "desc": "Ngày 21/12, Bắc Bộ rét đậm, rét hại đến 22/12. Hà Nội thấp nhất 10–12 độ, vùng núi cao 6–8 độ, có nơi dưới 5 độ, cần đề phòng băng giá.",
+  "date": "21/12/2026",
+  "cat": "📰 Tin tức",
+  "link": "mien-bac-ret-dam-ret-hai-21-12-ha-noi-10-12-do.html",
+  "img": "assets/bai/mien-bac-ret-dam-tu-dem-19-12-cover.jpg",
+  "local": "assets/bai/mien-bac-ret-dam-tu-dem-19-12-cover.jpg"
  }
-,
-{
-"title":"Miền Bắc rét đậm, rét hại 21/12: Hà Nội 10–12 độ, vùng núi có nơi dưới 5 độ",
-"desc":"Ngày 21/12, Bắc Bộ rét đậm, rét hại đến 22/12. Hà Nội thấp nhất 10–12 độ, vùng núi cao 6–8 độ, có nơi dưới 5 độ, cần đề phòng băng giá.",
-"date":"21/12/2026",
-"cat":"📰 Tin tức",
-"link":"mien-bac-ret-dam-ret-hai-21-12-ha-noi-10-12-do.html",
-"img":"assets/bai/mien-bac-ret-dam-tu-dem-19-12-cover.jpg",
-"local":"assets/bai/mien-bac-ret-dam-tu-dem-19-12-cover.jpg"
-}
 ]
