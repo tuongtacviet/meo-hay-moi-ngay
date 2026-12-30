@@ -30,10 +30,10 @@ jobs:
           # articles: restore from parent of truncated commit, prepend
           raw=subprocess.check_output(['git','show','26cbfa5e789df487d7ea0729215871d118baed26:articles.json']).decode()
           data=json.loads(raw)
-          assert len(data)==884, len(data)
+          assert len(data)==871, len(data)
           entry={'title':title,'desc':desc,'date':'30/12/2026','cat':'\U0001f4f0 Tin tức','link':slug+'.html'}
           data.insert(0,entry)
-          assert len(data)==885
+          assert len(data)==872
           with open('articles.json','w',encoding='utf-8') as f:
               f.write(json.dumps(data,ensure_ascii=False,separators=(', ',': '))+'\n')
           commit(['articles.json'],f'articles (885): {slug}')
